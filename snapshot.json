@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-11-28T08:58:34.794504+00:00",
-  "observed_to": "2026-11-28T08:59:49.998238+00:00",
-  "updated": "28 Nov 2026 08:59 UTC",
+  "observed_from": "2026-11-29T08:52:57.359505+00:00",
+  "observed_to": "2026-11-29T08:54:14.912500+00:00",
+  "updated": "29 Nov 2026 08:54 UTC",
   "counts": [
-    1017,
-    980,
-    862
+    1042,
+    1004,
+    901
   ],
   "calendar_start": "2026-07-01",
-  "calendar_end": "2026-11-28",
+  "calendar_end": "2026-11-29",
   "calendar_days": {
     "2026-07-26": 59,
     "2026-07-25": 94,
@@ -100,9 +100,11 @@
     "2026-11-12": 10,
     "2026-11-09": 4,
     "2026-11-07": 3,
+    "2026-11-29": 39,
     "2026-11-24": 12,
     "2026-11-23": 2,
     "2026-11-22": 25,
+    "2026-11-28": 51,
     "2026-11-21": 8,
     "2026-11-16": 1,
     "2026-11-10": 7,
@@ -124,9 +126,9 @@
     "2026-07-24": 37
   },
   "calendar_kinds": {
-    "commits": 1342,
-    "issues": 1137,
-    "pull_requests": 1017,
+    "commits": 1366,
+    "issues": 1178,
+    "pull_requests": 1042,
     "reviews": 15,
     "repositories": 11
   },
@@ -135,7 +137,7 @@
     "2026-08": 255,
     "2026-09": 280,
     "2026-10": 332,
-    "2026-11": 78
+    "2026-11": 102
   },
   "projects": [
     {
@@ -276,19 +278,20 @@
       "repository_url": "https://github.com/Jerome-Group/academic-os",
       "default_branch": "main",
       "head": {
-        "oid": "85e78d926897d95363f8201884194f01e728bf81",
-        "committed_at": "2026-11-24T12:22:09Z",
-        "url": "https://github.com/Jerome-Group/academic-os/commit/85e78d926897d95363f8201884194f01e728bf81"
+        "oid": "53e35699facb78b8a9e90275bac223f225d366ff",
+        "committed_at": "2026-11-29T03:46:55Z",
+        "url": "https://github.com/Jerome-Group/academic-os/commit/53e35699facb78b8a9e90275bac223f225d366ff"
       },
       "release": null,
       "language_bytes": {
-        "TypeScript": 5923472,
-        "JavaScript": 743711,
-        "TeX": 116452,
+        "TypeScript": 6211572,
+        "JavaScript": 1109451,
+        "TLA": 128635,
+        "TeX": 118858,
         "C++": 81586,
-        "TLA": 81335,
+        "Mermaid": 25012,
         "C": 23250,
-        "Shell": 15722,
+        "Shell": 15974,
         "Java": 1533
       }
     },
@@ -873,35 +876,41 @@
       },
       {
         "repo": "Jerome-Group/academic-os",
-        "head": "85e78d926897d95363f8201884194f01e728bf81",
-        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/85e78d926897d95363f8201884194f01e728bf81",
-        "archive_files": 1132,
+        "head": "53e35699facb78b8a9e90275bac223f225d366ff",
+        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/53e35699facb78b8a9e90275bac223f225d366ff",
+        "archive_files": 1374,
         "skipped_links": 1,
-        "uncounted_files": 33,
+        "uncounted_files": 130,
         "by_language": {
           "TypeScript": {
-            "files": 824,
-            "code": 184824,
-            "comment": 2231,
-            "blank": 6802
+            "files": 867,
+            "code": 192975,
+            "comment": 2234,
+            "blank": 7012
+          },
+          "JavaScript": {
+            "files": 79,
+            "code": 30364,
+            "comment": 737,
+            "blank": 529
           },
           "JSON": {
-            "files": 26,
-            "code": 23762,
+            "files": 54,
+            "code": 24534,
             "comment": 0,
             "blank": 0
           },
-          "JavaScript": {
-            "files": 46,
-            "code": 20794,
-            "comment": 539,
-            "blank": 325
-          },
           "Markdown": {
-            "files": 148,
-            "code": 11483,
+            "files": 167,
+            "code": 12538,
             "comment": 0,
-            "blank": 3027
+            "blank": 3316
+          },
+          "TLA+": {
+            "files": 36,
+            "code": 2229,
+            "comment": 0,
+            "blank": 228
           },
           "C++": {
             "files": 5,
@@ -909,16 +918,10 @@
             "comment": 0,
             "blank": 5
           },
-          "TLA+": {
-            "files": 8,
-            "code": 1230,
-            "comment": 0,
-            "blank": 35
-          },
           "TeX": {
             "files": 18,
-            "code": 1228,
-            "comment": 98,
+            "code": 1299,
+            "comment": 99,
             "blank": 118
           },
           "C": {
@@ -933,23 +936,23 @@
             "comment": 34,
             "blank": 42
           },
-          "YAML": {
-            "files": 13,
-            "code": 168,
-            "comment": 201,
-            "blank": 34
-          },
           "C/C++ Header": {
             "files": 2,
             "code": 158,
             "comment": 2,
             "blank": 8
           },
+          "YAML": {
+            "files": 7,
+            "code": 120,
+            "comment": 197,
+            "blank": 34
+          },
           "zsh": {
             "files": 2,
-            "code": 42,
+            "code": 54,
             "comment": 0,
-            "blank": 10
+            "blank": 11
           },
           "Java": {
             "files": 1,
@@ -971,10 +974,10 @@
           }
         },
         "totals": {
-          "files": 1099,
-          "code": 245794,
-          "comment": 3106,
-          "blank": 10437
+          "files": 1244,
+          "code": 266376,
+          "comment": 3304,
+          "blank": 11334
         }
       },
       {
@@ -1162,8 +1165,8 @@
         "blank": 32
       },
       "JSON": {
-        "files": 202,
-        "code": 416598,
+        "files": 230,
+        "code": 417370,
         "comment": 0,
         "blank": 0
       },
@@ -1174,16 +1177,16 @@
         "blank": 1
       },
       "JavaScript": {
-        "files": 717,
-        "code": 163067,
-        "comment": 1344,
-        "blank": 4189
+        "files": 750,
+        "code": 172637,
+        "comment": 1542,
+        "blank": 4393
       },
       "Markdown": {
-        "files": 605,
-        "code": 38568,
+        "files": 624,
+        "code": 39623,
         "comment": 5,
-        "blank": 12790
+        "blank": 13079
       },
       "Python": {
         "files": 53,
@@ -1204,10 +1207,10 @@
         "blank": 0
       },
       "TLA+": {
-        "files": 22,
-        "code": 2561,
+        "files": 50,
+        "code": 3560,
         "comment": 9,
-        "blank": 168
+        "blank": 361
       },
       "TOML": {
         "files": 3,
@@ -1217,8 +1220,8 @@
       },
       "TeX": {
         "files": 18,
-        "code": 1228,
-        "comment": 98,
+        "code": 1299,
+        "comment": 99,
         "blank": 118
       },
       "Text": {
@@ -1228,10 +1231,10 @@
         "blank": 769
       },
       "TypeScript": {
-        "files": 1464,
-        "code": 333981,
-        "comment": 4820,
-        "blank": 10471
+        "files": 1507,
+        "code": 342132,
+        "comment": 4823,
+        "blank": 10681
       },
       "XML": {
         "files": 8,
@@ -1240,9 +1243,9 @@
         "blank": 22
       },
       "YAML": {
-        "files": 52,
-        "code": 8437,
-        "comment": 1536,
+        "files": 46,
+        "code": 8389,
+        "comment": 1532,
         "blank": 1826
       },
       "diff": {
@@ -1253,33 +1256,33 @@
       },
       "zsh": {
         "files": 2,
-        "code": 42,
+        "code": 54,
         "comment": 0,
-        "blank": 10
+        "blank": 11
       }
     },
     "totals": {
-      "files": 3246,
-      "code": 998353,
-      "comment": 9210,
-      "blank": 32116
+      "files": 3391,
+      "code": 1018935,
+      "comment": 9408,
+      "blank": 33013
     }
   },
   "recent_events": [
     {
-      "url": "https://github.com/Jerome-Group/academic-os/issues/542",
-      "title": "Make the morning curation handoff deterministic",
+      "url": "https://github.com/Jerome-Group/academic-os/issues/610",
+      "title": "Make full verification work in the installed repair sandbox",
       "repo": "Jerome-Group/academic-os",
-      "number": 542,
-      "date": "2026-11-24",
-      "action": "opened"
+      "number": 610,
+      "date": "2026-11-29",
+      "action": "closed"
     },
     {
-      "url": "https://github.com/Jerome-Group/ntulearn/issues/352",
-      "title": "Stop retrying NTULearn identity-provider stalls",
-      "repo": "Jerome-Group/ntulearn",
-      "number": 352,
-      "date": "2026-11-24",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/611",
+      "title": "Exercise native and Operations fixtures within the repair sandbox",
+      "repo": "Jerome-Group/academic-os",
+      "number": 611,
+      "date": "2026-11-29",
       "action": "opened"
     }
   ],
@@ -1664,7 +1667,7 @@
       "deletions": 2,
       "changed_files": 2,
       "created_at": "2026-10-31T15:08:45Z",
-      "updated_at": "2026-11-05T00:29:56Z",
+      "updated_at": "2026-11-29T08:36:47Z",
       "merged_at": null,
       "closed_at": null,
       "id": "PR_kwDOS4xLO88AAAABL-j8vw",

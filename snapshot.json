@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-11-30T09:57:57.431723+00:00",
-  "observed_to": "2026-11-30T09:59:18.401466+00:00",
-  "updated": "30 Nov 2026 09:59 UTC",
+  "observed_from": "2026-12-01T17:30:22.450762+00:00",
+  "observed_to": "2026-12-01T17:32:03.079549+00:00",
+  "updated": "01 Dec 2026 17:32 UTC",
   "counts": [
-    1053,
-    1015,
-    912
+    1097,
+    1059,
+    956
   ],
   "calendar_start": "2026-07-01",
-  "calendar_end": "2026-11-30",
+  "calendar_end": "2026-12-01",
   "calendar_days": {
     "2026-07-26": 59,
     "2026-07-25": 94,
@@ -100,7 +100,8 @@
     "2026-11-12": 10,
     "2026-11-09": 4,
     "2026-11-07": 3,
-    "2026-11-30": 15,
+    "2026-12-01": 108,
+    "2026-11-30": 30,
     "2026-11-29": 58,
     "2026-11-24": 12,
     "2026-11-23": 2,
@@ -127,9 +128,9 @@
     "2026-07-24": 37
   },
   "calendar_kinds": {
-    "commits": 1377,
-    "issues": 1190,
-    "pull_requests": 1053,
+    "commits": 1418,
+    "issues": 1231,
+    "pull_requests": 1094,
     "reviews": 15,
     "repositories": 11
   },
@@ -138,7 +139,8 @@
     "2026-08": 255,
     "2026-09": 280,
     "2026-10": 332,
-    "2026-11": 113
+    "2026-11": 117,
+    "2026-12": 40
   },
   "projects": [
     {
@@ -279,19 +281,19 @@
       "repository_url": "https://github.com/Jerome-Group/academic-os",
       "default_branch": "main",
       "head": {
-        "oid": "a9f7563ede0ddae60771ecc935d67bea60631e7a",
-        "committed_at": "2026-11-30T03:30:59Z",
-        "url": "https://github.com/Jerome-Group/academic-os/commit/a9f7563ede0ddae60771ecc935d67bea60631e7a"
+        "oid": "c75a9c043a663afab5bbecf96c2202f80f3c7667",
+        "committed_at": "2026-12-01T17:19:20Z",
+        "url": "https://github.com/Jerome-Group/academic-os/commit/c75a9c043a663afab5bbecf96c2202f80f3c7667"
       },
       "release": null,
       "language_bytes": {
-        "TypeScript": 6504008,
-        "JavaScript": 1572082,
+        "TypeScript": 7000165,
+        "JavaScript": 1707333,
         "TeX": 375594,
-        "TLA": 135282,
+        "TLA": 170843,
         "C++": 81586,
-        "Mermaid": 27505,
-        "C": 23250,
+        "Mermaid": 41435,
+        "C": 23695,
         "Shell": 16242,
         "Java": 1533
       }
@@ -877,47 +879,47 @@
       },
       {
         "repo": "Jerome-Group/academic-os",
-        "head": "a9f7563ede0ddae60771ecc935d67bea60631e7a",
-        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/a9f7563ede0ddae60771ecc935d67bea60631e7a",
-        "archive_files": 1419,
+        "head": "c75a9c043a663afab5bbecf96c2202f80f3c7667",
+        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/c75a9c043a663afab5bbecf96c2202f80f3c7667",
+        "archive_files": 1666,
         "skipped_links": 1,
-        "uncounted_files": 141,
+        "uncounted_files": 243,
         "by_language": {
           "TypeScript": {
-            "files": 882,
-            "code": 197136,
-            "comment": 2239,
-            "blank": 7077
+            "files": 956,
+            "code": 212889,
+            "comment": 2251,
+            "blank": 7536
           },
           "JavaScript": {
-            "files": 83,
-            "code": 39753,
-            "comment": 805,
-            "blank": 572
+            "files": 110,
+            "code": 43151,
+            "comment": 928,
+            "blank": 660
           },
           "JSON": {
-            "files": 57,
-            "code": 24618,
+            "files": 66,
+            "code": 25204,
             "comment": 0,
             "blank": 0
           },
           "Markdown": {
-            "files": 168,
-            "code": 12810,
+            "files": 181,
+            "code": 13718,
             "comment": 0,
-            "blank": 3376
+            "blank": 3576
+          },
+          "TLA+": {
+            "files": 60,
+            "code": 3095,
+            "comment": 0,
+            "blank": 401
           },
           "TeX": {
             "files": 26,
             "code": 2927,
             "comment": 122,
             "blank": 130
-          },
-          "TLA+": {
-            "files": 39,
-            "code": 2318,
-            "comment": 0,
-            "blank": 228
           },
           "C++": {
             "files": 5,
@@ -926,10 +928,10 @@
             "blank": 5
           },
           "C": {
-            "files": 3,
-            "code": 417,
+            "files": 4,
+            "code": 428,
             "comment": 1,
-            "blank": 19
+            "blank": 21
           },
           "Bourne Shell": {
             "files": 1,
@@ -975,10 +977,10 @@
           }
         },
         "totals": {
-          "files": 1278,
-          "code": 282003,
-          "comment": 3400,
-          "blank": 11514
+          "files": 1423,
+          "code": 303436,
+          "comment": 3535,
+          "blank": 12436
         }
       },
       {
@@ -1124,10 +1126,10 @@
         "blank": 206
       },
       "C": {
-        "files": 4,
-        "code": 470,
+        "files": 5,
+        "code": 481,
         "comment": 1,
-        "blank": 20
+        "blank": 22
       },
       "C++": {
         "files": 5,
@@ -1166,8 +1168,8 @@
         "blank": 32
       },
       "JSON": {
-        "files": 233,
-        "code": 417454,
+        "files": 242,
+        "code": 418040,
         "comment": 0,
         "blank": 0
       },
@@ -1178,16 +1180,16 @@
         "blank": 1
       },
       "JavaScript": {
-        "files": 754,
-        "code": 182026,
-        "comment": 1610,
-        "blank": 4436
+        "files": 781,
+        "code": 185424,
+        "comment": 1733,
+        "blank": 4524
       },
       "Markdown": {
-        "files": 625,
-        "code": 39895,
+        "files": 638,
+        "code": 40803,
         "comment": 5,
-        "blank": 13139
+        "blank": 13339
       },
       "Python": {
         "files": 53,
@@ -1208,10 +1210,10 @@
         "blank": 0
       },
       "TLA+": {
-        "files": 53,
-        "code": 3649,
+        "files": 74,
+        "code": 4426,
         "comment": 9,
-        "blank": 361
+        "blank": 534
       },
       "TOML": {
         "files": 3,
@@ -1232,10 +1234,10 @@
         "blank": 769
       },
       "TypeScript": {
-        "files": 1522,
-        "code": 346293,
-        "comment": 4828,
-        "blank": 10746
+        "files": 1596,
+        "code": 362046,
+        "comment": 4840,
+        "blank": 11205
       },
       "XML": {
         "files": 8,
@@ -1263,27 +1265,27 @@
       }
     },
     "totals": {
-      "files": 3425,
-      "code": 1034562,
-      "comment": 9504,
-      "blank": 33193
+      "files": 3570,
+      "code": 1055995,
+      "comment": 9639,
+      "blank": 34115
     }
   },
   "recent_events": [
     {
-      "url": "https://github.com/Jerome-Group/academic-os/issues/633",
-      "title": "Use the finals legend throughout the worked specimen",
+      "url": "https://github.com/Jerome-Group/academic-os/issues/722",
+      "title": "Retain confirmed Finder mount artifacts in native migration plans",
       "repo": "Jerome-Group/academic-os",
-      "number": 633,
-      "date": "2026-11-30",
+      "number": 722,
+      "date": "2026-12-01",
       "action": "closed"
     },
     {
-      "url": "https://github.com/Jerome-Group/academic-os/pull/634",
-      "title": "Use finals legend roles and inline native mathematics",
+      "url": "https://github.com/Jerome-Group/academic-os/issues/722",
+      "title": "Retain confirmed Finder mount artifacts in native migration plans",
       "repo": "Jerome-Group/academic-os",
-      "number": 634,
-      "date": "2026-11-30",
+      "number": 722,
+      "date": "2026-12-01",
       "action": "opened"
     }
   ],

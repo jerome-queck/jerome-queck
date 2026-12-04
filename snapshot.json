@@ -1,24 +1,23 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-12-02T22:50:05.021972+00:00",
-  "observed_to": "2026-12-02T22:51:29.054283+00:00",
-  "updated": "02 Dec 2026 22:51 UTC",
+  "observed_from": "2026-12-04T02:04:02.117153+00:00",
+  "observed_to": "2026-12-04T02:05:30.634911+00:00",
+  "updated": "04 Dec 2026 02:05 UTC",
   "counts": [
-    1151,
-    1112,
-    1014
+    1125,
+    1092,
+    991
   ],
   "calendar_start": "2026-07-01",
-  "calendar_end": "2026-12-02",
+  "calendar_end": "2026-12-04",
   "calendar_days": {
-    "2026-07-26": 59,
-    "2026-07-25": 94,
+    "2026-07-26": 25,
+    "2026-07-25": 72,
     "2026-07-20": 5,
     "2026-07-11": 7,
     "2026-07-06": 7,
     "2026-07-04": 3,
     "2026-07-03": 4,
-    "2026-07-27": 6,
     "2026-07-16": 1,
     "2026-07-15": 1,
     "2026-07-10": 1,
@@ -31,9 +30,9 @@
     "2026-08-24": 17,
     "2026-08-23": 38,
     "2026-08-22": 40,
-    "2026-08-21": 44,
+    "2026-08-21": 32,
     "2026-08-20": 19,
-    "2026-08-19": 43,
+    "2026-08-19": 37,
     "2026-08-18": 65,
     "2026-08-17": 60,
     "2026-08-16": 56,
@@ -41,11 +40,10 @@
     "2026-08-14": 73,
     "2026-08-13": 54,
     "2026-08-12": 34,
-    "2026-08-11": 69,
-    "2026-08-10": 77,
-    "2026-08-09": 21,
+    "2026-08-11": 68,
+    "2026-08-10": 58,
+    "2026-08-09": 16,
     "2026-08-08": 14,
-    "2026-08-04": 3,
     "2026-07-29": 2,
     "2026-09-22": 112,
     "2026-09-21": 60,
@@ -56,7 +54,7 @@
     "2026-09-16": 48,
     "2026-09-15": 27,
     "2026-09-14": 7,
-    "2026-09-10": 60,
+    "2026-09-10": 54,
     "2026-08-26": 48,
     "2026-09-09": 17,
     "2026-09-08": 10,
@@ -66,12 +64,12 @@
     "2026-09-02": 3,
     "2026-08-29": 3,
     "2026-10-18": 43,
-    "2026-10-03": 138,
+    "2026-10-03": 137,
     "2026-09-24": 67,
     "2026-09-23": 209,
     "2026-10-10": 8,
     "2026-10-04": 23,
-    "2026-10-02": 128,
+    "2026-10-02": 126,
     "2026-09-27": 2,
     "2026-09-26": 92,
     "2026-10-11": 2,
@@ -100,7 +98,9 @@
     "2026-11-12": 10,
     "2026-11-09": 4,
     "2026-11-07": 3,
-    "2026-12-02": 152,
+    "2026-12-04": 10,
+    "2026-12-03": 42,
+    "2026-12-02": 163,
     "2026-12-01": 115,
     "2026-11-30": 30,
     "2026-11-29": 58,
@@ -129,19 +129,19 @@
     "2026-07-24": 37
   },
   "calendar_kinds": {
-    "commits": 1471,
-    "issues": 1284,
-    "pull_requests": 1147,
+    "commits": 1466,
+    "issues": 1257,
+    "pull_requests": 1125,
     "reviews": 15,
     "repositories": 11
   },
   "merge_months": {
-    "2026-07": 35,
-    "2026-08": 255,
-    "2026-09": 280,
-    "2026-10": 332,
+    "2026-07": 17,
+    "2026-08": 243,
+    "2026-09": 278,
+    "2026-10": 331,
     "2026-11": 117,
-    "2026-12": 93
+    "2026-12": 106
   },
   "projects": [
     {
@@ -153,16 +153,16 @@
       "repository_url": "https://github.com/Jerome-Group/algebra",
       "default_branch": "main",
       "head": {
-        "oid": "18ac0c01ab03a6d2c3dc89c0ab8ff7402bbaa7f3",
-        "committed_at": "2026-11-02T08:07:18Z",
-        "url": "https://github.com/Jerome-Group/algebra/commit/18ac0c01ab03a6d2c3dc89c0ab8ff7402bbaa7f3"
+        "oid": "7e5af5e955c5220d61c28f0e3dc4ff424e20cc29",
+        "committed_at": "2026-12-03T16:11:08Z",
+        "url": "https://github.com/Jerome-Group/algebra/commit/7e5af5e955c5220d61c28f0e3dc4ff424e20cc29"
       },
       "release": null,
       "language_bytes": {
         "TypeScript": 2105077,
         "JavaScript": 772850,
         "CSS": 103068,
-        "Shell": 9473,
+        "Shell": 10876,
         "TLA": 7064
       }
     },
@@ -175,17 +175,17 @@
       "repository_url": "https://github.com/Jerome-Group/calculus",
       "default_branch": "main",
       "head": {
-        "oid": "9b2c492bebac94e0ae5545676de642b1358b4c01",
-        "committed_at": "2026-10-23T20:01:16Z",
-        "url": "https://github.com/Jerome-Group/calculus/commit/9b2c492bebac94e0ae5545676de642b1358b4c01"
+        "oid": "8e1fa0cae8742753a8ecd746e4a0540e9d90759d",
+        "committed_at": "2026-12-03T18:08:57Z",
+        "url": "https://github.com/Jerome-Group/calculus/commit/8e1fa0cae8742753a8ecd746e4a0540e9d90759d"
       },
       "release": null,
       "language_bytes": {
-        "JavaScript": 1154187,
+        "JavaScript": 1154555,
         "TypeScript": 637829,
         "CSS": 72130,
         "TLA": 12748,
-        "Shell": 9548
+        "Shell": 10951
       }
     },
     {
@@ -218,16 +218,17 @@
       "repository_url": "https://github.com/Jerome-Group/numbertheory",
       "default_branch": "main",
       "head": {
-        "oid": "9a31939697b7e6cacb34006cbed40b43eb03c183",
-        "committed_at": "2026-11-03T00:02:40Z",
-        "url": "https://github.com/Jerome-Group/numbertheory/commit/9a31939697b7e6cacb34006cbed40b43eb03c183"
+        "oid": "082d86c741bbe8134f6e33900c27f0ccc92fe99e",
+        "committed_at": "2026-12-03T15:22:46Z",
+        "url": "https://github.com/Jerome-Group/numbertheory/commit/082d86c741bbe8134f6e33900c27f0ccc92fe99e"
       },
       "release": null,
       "language_bytes": {
         "TypeScript": 543757,
         "JavaScript": 480133,
         "CSS": 100032,
-        "TLA": 6004
+        "TLA": 6004,
+        "Shell": 1403
       }
     },
     {
@@ -239,9 +240,9 @@
       "repository_url": "https://github.com/Jerome-Group/calculator",
       "default_branch": "main",
       "head": {
-        "oid": "1c206c01a878a488a4adbd854457cc23106a000c",
-        "committed_at": "2026-11-02T08:28:59Z",
-        "url": "https://github.com/Jerome-Group/calculator/commit/1c206c01a878a488a4adbd854457cc23106a000c"
+        "oid": "e244e4ebaee6a3bd61bd5fec39e2bea51d4f3da2",
+        "committed_at": "2026-12-03T15:03:28Z",
+        "url": "https://github.com/Jerome-Group/calculator/commit/e244e4ebaee6a3bd61bd5fec39e2bea51d4f3da2"
       },
       "release": null,
       "language_bytes": {
@@ -249,7 +250,7 @@
         "TypeScript": 531635,
         "Python": 205056,
         "CSS": 51849,
-        "Shell": 17998,
+        "Shell": 19401,
         "HTML": 17391,
         "TLA": 5600
       }
@@ -263,14 +264,15 @@
       "repository_url": "https://github.com/Jerome-Group/ntulearn",
       "default_branch": "main",
       "head": {
-        "oid": "f9e0c722fb34b4cc5a7a21eb2b9cafbb9165ce13",
-        "committed_at": "2026-11-24T11:51:37Z",
-        "url": "https://github.com/Jerome-Group/ntulearn/commit/f9e0c722fb34b4cc5a7a21eb2b9cafbb9165ce13"
+        "oid": "7c90a45dca3bdff3393724a06ddbe9249918c822",
+        "committed_at": "2026-12-03T15:27:21Z",
+        "url": "https://github.com/Jerome-Group/ntulearn/commit/7c90a45dca3bdff3393724a06ddbe9249918c822"
       },
       "release": null,
       "language_bytes": {
-        "JavaScript": 704616,
-        "TLA": 3644
+        "JavaScript": 704422,
+        "TLA": 3644,
+        "Shell": 1403
       }
     },
     {
@@ -282,17 +284,17 @@
       "repository_url": "https://github.com/Jerome-Group/academic-os",
       "default_branch": "main",
       "head": {
-        "oid": "abc010952a682b95f6c7714b0e076f3e6cb81ab3",
-        "committed_at": "2026-12-02T19:22:19Z",
-        "url": "https://github.com/Jerome-Group/academic-os/commit/abc010952a682b95f6c7714b0e076f3e6cb81ab3"
+        "oid": "abe4eb0c6d92cef2748e9fd5ef47c9d4c5b4cb7f",
+        "committed_at": "2026-12-03T16:37:04Z",
+        "url": "https://github.com/Jerome-Group/academic-os/commit/abe4eb0c6d92cef2748e9fd5ef47c9d4c5b4cb7f"
       },
       "release": null,
       "language_bytes": {
-        "TypeScript": 8166920,
-        "JavaScript": 1778813,
+        "TypeScript": 8167129,
+        "JavaScript": 1778604,
         "TeX": 375594,
         "C++": 257780,
-        "TLA": 220529,
+        "TLA": 220513,
         "Mermaid": 55371,
         "C": 35957,
         "Shell": 16242,
@@ -308,15 +310,15 @@
       "repository_url": "https://github.com/Jerome-Group/syrax",
       "default_branch": "main",
       "head": {
-        "oid": "d9fdec0d3ae5c4855387fe3cb5de12b76a3d3f9e",
-        "committed_at": "2026-11-02T08:30:55Z",
-        "url": "https://github.com/Jerome-Group/syrax/commit/d9fdec0d3ae5c4855387fe3cb5de12b76a3d3f9e"
+        "oid": "9d17c56edaf408517abe7c50aa740b62bff8ac0e",
+        "committed_at": "2026-12-03T15:26:58Z",
+        "url": "https://github.com/Jerome-Group/syrax/commit/9d17c56edaf408517abe7c50aa740b62bff8ac0e"
       },
       "release": null,
       "language_bytes": {
         "TypeScript": 652436,
         "Python": 227818,
-        "Shell": 11986
+        "Shell": 13389
       }
     },
     {
@@ -376,15 +378,15 @@
     "repositories": [
       {
         "repo": "Jerome-Group/algebra",
-        "head": "18ac0c01ab03a6d2c3dc89c0ab8ff7402bbaa7f3",
-        "source_url": "https://codeload.github.com/Jerome-Group/algebra/tar.gz/18ac0c01ab03a6d2c3dc89c0ab8ff7402bbaa7f3",
-        "archive_files": 451,
-        "skipped_links": 1,
+        "head": "7e5af5e955c5220d61c28f0e3dc4ff424e20cc29",
+        "source_url": "https://codeload.github.com/Jerome-Group/algebra/tar.gz/7e5af5e955c5220d61c28f0e3dc4ff424e20cc29",
+        "archive_files": 429,
+        "skipped_links": 0,
         "uncounted_files": 11,
         "by_language": {
           "JSON": {
             "files": 29,
-            "code": 164447,
+            "code": 164401,
             "comment": 0,
             "blank": 0
           },
@@ -407,28 +409,28 @@
             "blank": 19
           },
           "Markdown": {
-            "files": 70,
-            "code": 4402,
+            "files": 50,
+            "code": 3553,
             "comment": 0,
-            "blank": 1349
+            "blank": 1039
           },
           "Bourne Shell": {
-            "files": 3,
-            "code": 249,
+            "files": 4,
+            "code": 289,
             "comment": 7,
-            "blank": 33
-          },
-          "YAML": {
-            "files": 5,
-            "code": 234,
-            "comment": 204,
-            "blank": 39
+            "blank": 36
           },
           "CSV": {
             "files": 4,
             "code": 188,
             "comment": 0,
             "blank": 0
+          },
+          "YAML": {
+            "files": 2,
+            "code": 136,
+            "comment": 3,
+            "blank": 6
           },
           "TLA+": {
             "files": 1,
@@ -462,29 +464,29 @@
           }
         },
         "totals": {
-          "files": 440,
-          "code": 274663,
-          "comment": 293,
-          "blank": 2902
+          "files": 418,
+          "code": 273710,
+          "comment": 92,
+          "blank": 2562
         }
       },
       {
         "repo": "Jerome-Group/calculus",
-        "head": "9b2c492bebac94e0ae5545676de642b1358b4c01",
-        "source_url": "https://codeload.github.com/Jerome-Group/calculus/tar.gz/9b2c492bebac94e0ae5545676de642b1358b4c01",
-        "archive_files": 492,
-        "skipped_links": 1,
+        "head": "8e1fa0cae8742753a8ecd746e4a0540e9d90759d",
+        "source_url": "https://codeload.github.com/Jerome-Group/calculus/tar.gz/8e1fa0cae8742753a8ecd746e4a0540e9d90759d",
+        "archive_files": 474,
+        "skipped_links": 0,
         "uncounted_files": 118,
         "by_language": {
           "JSON": {
-            "files": 27,
-            "code": 135425,
+            "files": 28,
+            "code": 135682,
             "comment": 0,
             "blank": 0
           },
           "JavaScript": {
             "files": 131,
-            "code": 33344,
+            "code": 33352,
             "comment": 91,
             "blank": 872
           },
@@ -501,16 +503,16 @@
             "blank": 14
           },
           "Markdown": {
-            "files": 75,
-            "code": 3467,
+            "files": 58,
+            "code": 2703,
             "comment": 0,
-            "blank": 1829
+            "blank": 1510
           },
           "Bourne Shell": {
-            "files": 3,
-            "code": 251,
+            "files": 4,
+            "code": 291,
             "comment": 7,
-            "blank": 33
+            "blank": 36
           },
           "TLA+": {
             "files": 2,
@@ -519,10 +521,10 @@
             "blank": 31
           },
           "YAML": {
-            "files": 6,
-            "code": 223,
-            "comment": 215,
-            "blank": 47
+            "files": 3,
+            "code": 126,
+            "comment": 4,
+            "blank": 10
           },
           "Text": {
             "files": 1,
@@ -550,10 +552,10 @@
           }
         },
         "totals": {
-          "files": 374,
-          "code": 196133,
-          "comment": 343,
-          "blank": 3165
+          "files": 356,
+          "code": 195577,
+          "comment": 132,
+          "blank": 2812
         }
       },
       {
@@ -640,10 +642,10 @@
       },
       {
         "repo": "Jerome-Group/numbertheory",
-        "head": "9a31939697b7e6cacb34006cbed40b43eb03c183",
-        "source_url": "https://codeload.github.com/Jerome-Group/numbertheory/tar.gz/9a31939697b7e6cacb34006cbed40b43eb03c183",
-        "archive_files": 233,
-        "skipped_links": 1,
+        "head": "082d86c741bbe8134f6e33900c27f0ccc92fe99e",
+        "source_url": "https://codeload.github.com/Jerome-Group/numbertheory/tar.gz/082d86c741bbe8134f6e33900c27f0ccc92fe99e",
+        "archive_files": 213,
+        "skipped_links": 0,
         "uncounted_files": 6,
         "by_language": {
           "TypeScript": {
@@ -671,22 +673,28 @@
             "blank": 98
           },
           "Markdown": {
-            "files": 46,
-            "code": 1597,
+            "files": 28,
+            "code": 860,
             "comment": 0,
-            "blank": 645
+            "blank": 357
           },
           "YAML": {
-            "files": 5,
-            "code": 324,
-            "comment": 200,
-            "blank": 51
+            "files": 2,
+            "code": 227,
+            "comment": 3,
+            "blank": 15
           },
           "TLA+": {
             "files": 1,
             "code": 116,
             "comment": 0,
             "blank": 21
+          },
+          "Bourne Shell": {
+            "files": 1,
+            "code": 40,
+            "comment": 0,
+            "blank": 3
           },
           "INI": {
             "files": 1,
@@ -708,18 +716,18 @@
           }
         },
         "totals": {
-          "files": 227,
-          "code": 51573,
-          "comment": 219,
-          "blank": 1373
+          "files": 207,
+          "code": 50779,
+          "comment": 22,
+          "blank": 1052
         }
       },
       {
         "repo": "Jerome-Group/calculator",
-        "head": "1c206c01a878a488a4adbd854457cc23106a000c",
-        "source_url": "https://codeload.github.com/Jerome-Group/calculator/tar.gz/1c206c01a878a488a4adbd854457cc23106a000c",
-        "archive_files": 283,
-        "skipped_links": 1,
+        "head": "e244e4ebaee6a3bd61bd5fec39e2bea51d4f3da2",
+        "source_url": "https://codeload.github.com/Jerome-Group/calculator/tar.gz/e244e4ebaee6a3bd61bd5fec39e2bea51d4f3da2",
+        "archive_files": 262,
+        "skipped_links": 0,
         "uncounted_files": 38,
         "by_language": {
           "JSON": {
@@ -741,10 +749,10 @@
             "blank": 177
           },
           "YAML": {
-            "files": 7,
-            "code": 6948,
-            "comment": 225,
-            "blank": 1541
+            "files": 4,
+            "code": 6851,
+            "comment": 6,
+            "blank": 1503
           },
           "Text": {
             "files": 11,
@@ -765,16 +773,16 @@
             "blank": 30
           },
           "Markdown": {
-            "files": 44,
-            "code": 1396,
+            "files": 25,
+            "code": 714,
             "comment": 0,
-            "blank": 667
+            "blank": 362
           },
           "Bourne Shell": {
-            "files": 4,
-            "code": 418,
+            "files": 5,
+            "code": 458,
             "comment": 24,
-            "blank": 45
+            "blank": 48
           },
           "diff": {
             "files": 2,
@@ -814,31 +822,31 @@
           }
         },
         "totals": {
-          "files": 245,
-          "code": 104074,
-          "comment": 719,
-          "blank": 3499
+          "files": 224,
+          "code": 103335,
+          "comment": 500,
+          "blank": 3159
         }
       },
       {
         "repo": "Jerome-Group/ntulearn",
-        "head": "f9e0c722fb34b4cc5a7a21eb2b9cafbb9165ce13",
-        "source_url": "https://codeload.github.com/Jerome-Group/ntulearn/tar.gz/f9e0c722fb34b4cc5a7a21eb2b9cafbb9165ce13",
-        "archive_files": 181,
-        "skipped_links": 1,
+        "head": "7c90a45dca3bdff3393724a06ddbe9249918c822",
+        "source_url": "https://codeload.github.com/Jerome-Group/ntulearn/tar.gz/7c90a45dca3bdff3393724a06ddbe9249918c822",
+        "archive_files": 140,
+        "skipped_links": 0,
         "uncounted_files": 6,
         "by_language": {
           "JavaScript": {
             "files": 99,
-            "code": 16877,
+            "code": 16866,
             "comment": 520,
             "blank": 1077
           },
           "Markdown": {
-            "files": 61,
-            "code": 4262,
+            "files": 22,
+            "code": 1421,
             "comment": 0,
-            "blank": 1075
+            "blank": 385
           },
           "JSON": {
             "files": 7,
@@ -846,17 +854,23 @@
             "comment": 0,
             "blank": 0
           },
-          "YAML": {
-            "files": 5,
-            "code": 168,
-            "comment": 233,
-            "blank": 49
-          },
           "TLA+": {
             "files": 1,
             "code": 75,
             "comment": 0,
             "blank": 12
+          },
+          "YAML": {
+            "files": 2,
+            "code": 71,
+            "comment": 7,
+            "blank": 12
+          },
+          "Bourne Shell": {
+            "files": 1,
+            "code": 40,
+            "comment": 0,
+            "blank": 3
           },
           "XML": {
             "files": 1,
@@ -872,29 +886,29 @@
           }
         },
         "totals": {
-          "files": 175,
-          "code": 22621,
-          "comment": 753,
-          "blank": 2217
+          "files": 134,
+          "code": 19712,
+          "comment": 527,
+          "blank": 1493
         }
       },
       {
         "repo": "Jerome-Group/academic-os",
-        "head": "abc010952a682b95f6c7714b0e076f3e6cb81ab3",
-        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/abc010952a682b95f6c7714b0e076f3e6cb81ab3",
-        "archive_files": 1852,
-        "skipped_links": 1,
+        "head": "abe4eb0c6d92cef2748e9fd5ef47c9d4c5b4cb7f",
+        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/abe4eb0c6d92cef2748e9fd5ef47c9d4c5b4cb7f",
+        "archive_files": 1790,
+        "skipped_links": 0,
         "uncounted_files": 308,
         "by_language": {
           "TypeScript": {
             "files": 1030,
-            "code": 246135,
+            "code": 246150,
             "comment": 2348,
             "blank": 8221
           },
           "JavaScript": {
             "files": 125,
-            "code": 44554,
+            "code": 44549,
             "comment": 929,
             "blank": 716
           },
@@ -905,10 +919,10 @@
             "blank": 0
           },
           "Markdown": {
-            "files": 185,
-            "code": 14466,
+            "files": 127,
+            "code": 11186,
             "comment": 0,
-            "blank": 3728
+            "blank": 2835
           },
           "C++": {
             "files": 10,
@@ -946,12 +960,6 @@
             "comment": 34,
             "blank": 42
           },
-          "YAML": {
-            "files": 7,
-            "code": 120,
-            "comment": 197,
-            "blank": 34
-          },
           "zsh": {
             "files": 2,
             "code": 58,
@@ -975,21 +983,27 @@
             "code": 18,
             "comment": 0,
             "blank": 4
+          },
+          "YAML": {
+            "files": 3,
+            "code": 15,
+            "comment": 0,
+            "blank": 0
           }
         },
         "totals": {
-          "files": 1544,
-          "code": 349475,
-          "comment": 3635,
-          "blank": 13574
+          "files": 1482,
+          "code": 346100,
+          "comment": 3438,
+          "blank": 12647
         }
       },
       {
         "repo": "Jerome-Group/syrax",
-        "head": "d9fdec0d3ae5c4855387fe3cb5de12b76a3d3f9e",
-        "source_url": "https://codeload.github.com/Jerome-Group/syrax/tar.gz/d9fdec0d3ae5c4855387fe3cb5de12b76a3d3f9e",
-        "archive_files": 252,
-        "skipped_links": 1,
+        "head": "9d17c56edaf408517abe7c50aa740b62bff8ac0e",
+        "source_url": "https://codeload.github.com/Jerome-Group/syrax/tar.gz/9d17c56edaf408517abe7c50aa740b62bff8ac0e",
+        "archive_files": 206,
+        "skipped_links": 0,
         "uncounted_files": 3,
         "by_language": {
           "TypeScript": {
@@ -997,12 +1011,6 @@
             "code": 11971,
             "comment": 2436,
             "blank": 1682
-          },
-          "Markdown": {
-            "files": 65,
-            "code": 8505,
-            "comment": 0,
-            "blank": 2083
           },
           "JSON": {
             "files": 8,
@@ -1016,11 +1024,17 @@
             "comment": 836,
             "blank": 1195
           },
+          "Markdown": {
+            "files": 21,
+            "code": 3451,
+            "comment": 0,
+            "blank": 791
+          },
           "Bourne Shell": {
-            "files": 4,
-            "code": 244,
+            "files": 5,
+            "code": 284,
             "comment": 39,
-            "blank": 53
+            "blank": 56
           },
           "XML": {
             "files": 7,
@@ -1028,17 +1042,17 @@
             "comment": 0,
             "blank": 22
           },
-          "YAML": {
-            "files": 5,
-            "code": 178,
-            "comment": 251,
-            "blank": 52
-          },
           "Text": {
             "files": 2,
             "code": 92,
             "comment": 0,
             "blank": 0
+          },
+          "YAML": {
+            "files": 2,
+            "code": 81,
+            "comment": 17,
+            "blank": 15
           },
           "TOML": {
             "files": 2,
@@ -1054,10 +1068,10 @@
           }
         },
         "totals": {
-          "files": 249,
-          "code": 30549,
-          "comment": 3626,
-          "blank": 5104
+          "files": 203,
+          "code": 25438,
+          "comment": 3392,
+          "blank": 3778
         }
       },
       {
@@ -1121,10 +1135,10 @@
     ],
     "by_language": {
       "Bourne Shell": {
-        "files": 15,
-        "code": 1443,
+        "files": 21,
+        "code": 1683,
         "comment": 111,
-        "blank": 206
+        "blank": 224
       },
       "C": {
         "files": 5,
@@ -1169,8 +1183,8 @@
         "blank": 32
       },
       "JSON": {
-        "files": 246,
-        "code": 424026,
+        "files": 247,
+        "code": 424237,
         "comment": 0,
         "blank": 0
       },
@@ -1182,15 +1196,15 @@
       },
       "JavaScript": {
         "files": 796,
-        "code": 186827,
+        "code": 186819,
         "comment": 1734,
         "blank": 4580
       },
       "Markdown": {
-        "files": 642,
-        "code": 41551,
+        "files": 427,
+        "code": 27344,
         "comment": 5,
-        "blank": 13491
+        "blank": 9394
       },
       "Python": {
         "files": 53,
@@ -1236,7 +1250,7 @@
       },
       "TypeScript": {
         "files": 1670,
-        "code": 395292,
+        "code": 395307,
         "comment": 4937,
         "blank": 11890
       },
@@ -1247,10 +1261,10 @@
         "blank": 22
       },
       "YAML": {
-        "files": 46,
-        "code": 8389,
-        "comment": 1532,
-        "blank": 1826
+        "files": 24,
+        "code": 7701,
+        "comment": 47,
+        "blank": 1574
       },
       "diff": {
         "files": 2,
@@ -1266,27 +1280,27 @@
       }
     },
     "totals": {
-      "files": 3691,
-      "code": 1102034,
-      "comment": 9739,
-      "blank": 35253
+      "files": 3461,
+      "code": 1087597,
+      "comment": 8254,
+      "blank": 30922
     }
   },
   "recent_events": [
     {
-      "url": "https://github.com/Jerome-Group/academic-os/issues/823",
-      "title": "Read bounded large placement approvals",
-      "repo": "Jerome-Group/academic-os",
-      "number": 823,
-      "date": "2026-12-02",
-      "action": "opened"
+      "url": "https://github.com/Jerome-Group/calculus/issues/290",
+      "title": "Move engineering guidance and checks into the repository",
+      "repo": "Jerome-Group/calculus",
+      "number": 290,
+      "date": "2026-12-03",
+      "action": "closed"
     },
     {
-      "url": "https://github.com/Jerome-Group/academic-os/issues/829",
-      "title": "Restore formatting conformance in the Full profile",
+      "url": "https://github.com/Jerome-Group/academic-os/issues/839",
+      "title": "Document the native local verification gate",
       "repo": "Jerome-Group/academic-os",
-      "number": 829,
-      "date": "2026-12-02",
+      "number": 839,
+      "date": "2026-12-03",
       "action": "opened"
     }
   ],

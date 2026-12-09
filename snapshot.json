@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-12-08T11:56:46.798130+00:00",
-  "observed_to": "2026-12-08T11:58:12.392920+00:00",
-  "updated": "08 Dec 2026 11:58 UTC",
+  "observed_from": "2026-12-09T12:55:34.339321+00:00",
+  "observed_to": "2026-12-09T12:57:00.420561+00:00",
+  "updated": "09 Dec 2026 12:57 UTC",
   "counts": [
     1128,
     1094,
     992
   ],
   "calendar_start": "2026-07-01",
-  "calendar_end": "2026-12-08",
+  "calendar_end": "2026-12-09",
   "calendar_days": {
     "2026-07-26": 25,
     "2026-07-25": 72,

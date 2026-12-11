@@ -13,7 +13,7 @@ Jerome Queck’s GitHub profile: mathematics and software, selected public proje
 
 ## Getting it running
 
-Python 3 collects public facts and generates contribution/repository panels in GitHub Actions. `data/projects.json` controls the three authored selections. Install the pinned typography dependencies with `python3 -m pip install -r requirements.txt`. Run `python3 -m unittest discover -s tests` and Ruff format/check. Review Markdown and image assets directly. Before publication, validate relative links, image rendering, light/dark appearance and mobile readability on GitHub.
+Python 3 collects public facts and generates contribution/repository panels in GitHub Actions. `data/projects.json` controls the two authored selections. Install the pinned typography dependencies with `python3 -m pip install -r requirements.txt`. Run `python3 -m unittest discover -s tests` and Ruff format/check. Review Markdown and image assets directly. Before publication, validate relative links, image rendering, light/dark appearance and mobile readability on GitHub.
 
 ## Conventions
 

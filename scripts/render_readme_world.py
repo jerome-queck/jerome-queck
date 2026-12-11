@@ -10,7 +10,6 @@ OUT = ROOT / "assets/pixel-world"
 ROOMS = {
     "Jerome-Group/ntulearn": (1, "Course pages and original attachments."),
     "Jerome-Group/academic-os": (2, "Sources, tasks and freshness."),
-    "jerome-queck/emmy": (4, "ChatGPT Dot operating kit."),
 }
 
 
@@ -64,13 +63,11 @@ def master(mobile, motion):
     views = [f'<view id="hero" viewBox="0 0 {width} {height}"/>']
     for slug, name, description, _, row in PROJECTS:
         y = row * height
-        narrow = row == 4
-        panel_x = width * 0.05 if narrow else 12
-        panel_width = width * ((0.44 if mobile else 0.33) if narrow else 0.64)
-        label_x = panel_x + 13
+        panel_width = width * 0.64
+        label_x = 25
         views.append(f'<view id="{slug}" viewBox="0 {y} {width} {height}"/>')
         body += [
-            f'<path d="M{panel_x} {y + 5}h{panel_width}v{height - 10}H{panel_x}z" fill="#1c1722" fill-opacity=".82"/>',
+            f'<path d="M12 {y + 5}h{panel_width}v{height - 10}H12z" fill="#1c1722" fill-opacity=".82"/>',
             text(
                 name,
                 label_x,
@@ -81,9 +78,7 @@ def master(mobile, motion):
                 minimum=23 if mobile else None,
             ),
         ]
-        for index, line in enumerate(
-            wrap(description, 17 if narrow else 23 if mobile else 40)
-        ):
+        for index, line in enumerate(wrap(description, 23 if mobile else 40)):
             body.append(
                 text(
                     line,

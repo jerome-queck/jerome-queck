@@ -11,6 +11,7 @@ RETIRED_REPOSITORIES = frozenset(
         "jerome-group/calculus",
         "jerome-group/numbertheory",
         "jerome-group/syrax",
+        "jerome-queck/emmy",
         "jerome-queck/probability",
     }
 )

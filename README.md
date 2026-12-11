@@ -1,12 +1,12 @@
 # Public work snapshot
 
-Collected 11 Dec 2026 11:13 UTC.
+Collected 11 Dec 2026 11:20 UTC.
 
-Observation interval: 2026-12-11T11:12:32.769101+00:00 to 2026-12-11T11:13:15.126546+00:00. GitHub queries are separate observations, not a transaction at one instant. [Reproducible public input](snapshot.json).
+Observation interval: 2026-12-11T11:19:25.758956+00:00 to 2026-12-11T11:20:10.596895+00:00. GitHub queries are separate observations, not a transaction at one instant. [Reproducible public input](snapshot.json).
 
-- Authored public PRs opened, all time: 722
-- Authored public PRs merged, all time: 699
-- Distinct currently closed public issues linked to those merged PRs: 608
+- Authored public PRs opened, all time: 687
+- Authored public PRs merged, all time: 668
+- Distinct currently closed public issues linked to those merged PRs: 588
 
 Linked issues must close at or after the PR merge. This measures linked resolution, not who clicked Close or proof that a PR alone caused closure; GitHub can change links retrospectively.
 
@@ -17,13 +17,13 @@ Authored public PRs merged by UTC calendar month, 2026-07 through 2026-12. Curre
 - 2026-07: 17, including 0 upstream
 - 2026-08: 153, including 1 upstream
 - 2026-09: 133, including 0 upstream
-- 2026-10: 174, including 2 upstream
-- 2026-11: 117, including 13 upstream
-- 2026-12: 105, including 0 upstream
+- 2026-10: 152, including 2 upstream
+- 2026-11: 107, including 13 upstream
+- 2026-12: 106, including 0 upstream
 
 ## Upstream PR records
 
-Public PRs authored by jerome-queck outside repositories owned by jerome-queck or Jerome-Group. Closed without merge is separate from merged. Open means current state, not an outcome. Observed 2026-12-11T11:13:15.126546+00:00. Search is complete within GitHub's 1000-result bound; a larger result aborts refresh.
+Public PRs authored by jerome-queck outside repositories owned by jerome-queck or Jerome-Group. Closed without merge is separate from merged. Open means current state, not an outcome. Observed 2026-12-11T11:20:10.596895+00:00. Search is complete within GitHub's 1000-result bound; a larger result aborts refresh.
 
 16 merged, 7 open, 4 closed without merge, across 4 repositories with PRs in any state.
 
@@ -39,8 +39,8 @@ Merged PR patch footprint, all time: 16 PRs, 2034 added lines, 560 deleted lines
 Open proposal ages count completed 24-hour periods since creation as of the observation endpoint, not review waiting time.
 
 - [openclaw/openclaw#189881](https://github.com/openclaw/openclaw/pull/189881): 40 completed days open
+- [openclaw/openclaw#190269](https://github.com/openclaw/openclaw/pull/190269): 40 completed days open
 - [vorssaint/vorssaint-utils#3734](https://github.com/vorssaint/vorssaint-utils/pull/3734): 40 completed days open
-- [openclaw/openclaw#190269](https://github.com/openclaw/openclaw/pull/190269): 39 completed days open
 - [openclaw/openclaw#190799](https://github.com/openclaw/openclaw/pull/190799): 39 completed days open
 - [openclaw/openclaw#193128](https://github.com/openclaw/openclaw/pull/193128): 36 completed days open
 - [openclaw/openclaw#194440](https://github.com/openclaw/openclaw/pull/194440): 34 completed days open
@@ -86,10 +86,6 @@ Selected public repositories. Default-branch tip commit and its Git committer da
   - Default-branch tip commit: [main · 2026-12-11T09:20:18Z](https://github.com/Jerome-Group/academic-os/commit/0ae641cabeee6b66d5ee896e187acb7c44dbbba1)
   - No published GitHub release
   - GitHub language bytes: TypeScript 8,226,231, JavaScript 1,787,829, TeX 375,594, C++ 257,780, TLA 224,242, Mermaid 56,844, C 35,957, Python 29,695, Shell 18,052, Java 1,533
-- **Emmy** ([repository](https://github.com/jerome-queck/emmy))
-  - Default-branch tip commit: [main · 2026-11-12T05:28:27Z](https://github.com/jerome-queck/emmy/commit/1530f6de762c6ade133124d0aba3998ccbaf0088)
-  - No published GitHub release
-  - GitHub language bytes: JavaScript 2,546,300, TLA 31,445, Mermaid 4,978
 
 
 ## Classified source lines
@@ -99,34 +95,32 @@ Physical lines at the selected public repositories’ recorded commits, across a
 Counter: [cloc 2.10](https://raw.githubusercontent.com/AlDanial/cloc/eb5cef64db2b2d4380f501568cc584b7cab4ba50/cloc), SHA-256 `bf59272455172108072a0a106379f7509fd4349bdcfd85203bac038ccd286d83`.
 Rules SHA-256: `e891733e8327cf99f3c36ab0b834ca587217b7b0769f4c1b41e7ecc592d7afb4`. Excluded directories: `.git`, `.hg`, `.svn`, `.bzr`, `.cvs`, `.snapshot`, `node_modules`, `vendor`, `dist`, `build`, `.next`, `.open-next`, `.venv`, `venv`, `coverage`, `__pycache__`, `.terraform`, `site-packages`.
 
-Totals: 1,950 files, 412,918 code, 3,973 comment, 16,988 blank.
+Totals: 1,648 files, 370,620 code, 3,971 comment, 14,447 blank.
 
 | Language | Files | Code | Comments | Blanks |
 | --- | ---: | ---: | ---: | ---: |
 | TypeScript | 1,035 | 247,818 | 2,348 | 8,270 |
-| JavaScript | 417 | 85,802 | 1,452 | 2,533 |
-| JSON | 115 | 48,745 | 0 | 0 |
-| Markdown | 225 | 15,845 | 0 | 5,127 |
-| TLA+ | 86 | 4,840 | 0 | 652 |
+| JavaScript | 228 | 61,705 | 1,450 | 1,802 |
+| JSON | 82 | 33,948 | 0 | 0 |
+| Markdown | 156 | 13,148 | 0 | 3,353 |
 | C++ | 10 | 4,344 | 1 | 49 |
+| TLA+ | 80 | 4,327 | 0 | 625 |
 | TeX | 26 | 2,927 | 122 | 130 |
 | C | 4 | 678 | 1 | 22 |
 | Python | 6 | 601 | 5 | 93 |
 | C/C++ Header | 5 | 479 | 3 | 15 |
 | Bourne Shell | 4 | 369 | 34 | 49 |
-| YAML | 8 | 204 | 7 | 19 |
-| Text | 2 | 103 | 0 | 8 |
+| YAML | 5 | 86 | 7 | 12 |
 | zsh | 2 | 59 | 0 | 11 |
 | INI | 2 | 36 | 0 | 8 |
 | Java | 1 | 36 | 0 | 1 |
+| Text | 1 | 32 | 0 | 7 |
 | XML | 1 | 27 | 0 | 0 |
-| TOML | 1 | 5 | 0 | 1 |
 
 ### Source commits
 
 - [Jerome-Group/ntulearn @ 7c90a45dca3bdff3393724a06ddbe9249918c822](https://codeload.github.com/Jerome-Group/ntulearn/tar.gz/7c90a45dca3bdff3393724a06ddbe9249918c822): 134 files, 19,712 code, 527 comment, 1,493 blank; 6 uncounted files; 0 skipped links.
 - [Jerome-Group/academic-os @ 0ae641cabeee6b66d5ee896e187acb7c44dbbba1](https://codeload.github.com/Jerome-Group/academic-os/tar.gz/0ae641cabeee6b66d5ee896e187acb7c44dbbba1): 1,514 files, 350,908 code, 3,444 comment, 12,954 blank; 322 uncounted files; 0 skipped links.
-- [jerome-queck/emmy @ 1530f6de762c6ade133124d0aba3998ccbaf0088](https://codeload.github.com/jerome-queck/emmy/tar.gz/1530f6de762c6ade133124d0aba3998ccbaf0088): 302 files, 42,298 code, 2 comment, 2,541 blank; 45 uncounted files; 0 skipped links.
 
 ## Public contribution calendar
 
@@ -207,27 +201,24 @@ Totals: 1,950 files, 412,918 code, 3,973 comment, 16,988 blank.
 - 2026-10-17: 12
 - 2026-10-18: 10
 - 2026-10-20: 1
-- 2026-10-22: 98
-- 2026-10-23: 151
-- 2026-10-24: 34
-- 2026-10-25: 116
+- 2026-10-22: 54
+- 2026-10-23: 95
+- 2026-10-24: 21
+- 2026-10-25: 51
 - 2026-10-26: 1
-- 2026-10-27: 2
-- 2026-10-28: 18
-- 2026-10-29: 8
-- 2026-10-30: 10
-- 2026-10-31: 36
-- 2026-11-01: 21
-- 2026-11-02: 9
+- 2026-10-27: 1
+- 2026-10-31: 29
+- 2026-11-01: 17
+- 2026-11-02: 5
 - 2026-11-03: 9
 - 2026-11-04: 5
 - 2026-11-05: 45
 - 2026-11-06: 42
 - 2026-11-07: 3
 - 2026-11-09: 4
-- 2026-11-10: 7
-- 2026-11-11: 15
-- 2026-11-12: 10
+- 2026-11-10: 6
+- 2026-11-11: 1
+- 2026-11-12: 6
 - 2026-11-13: 26
 - 2026-11-14: 9
 - 2026-11-16: 1
@@ -244,36 +235,36 @@ Totals: 1,950 files, 412,918 code, 3,973 comment, 16,988 blank.
 - 2026-12-04: 22
 - 2026-12-05: 1
 - 2026-12-10: 3
-- 2026-12-11: 10
+- 2026-12-11: 11
 
 ### Activity mix
 
 Same public records, 2026-07-01 through 2026-12-11. Commits count commitCount; issues, pull requests, reviews and repository creations count contribution records. Private and restricted records are excluded.
 
-- commits: 1088
-- issues: 773
-- pull_requests: 722
+- commits: 898
+- issues: 751
+- pull_requests: 687
 - reviews: 11
-- repositories: 10
-- Total: 2604
+- repositories: 9
+- Total: 2356
 
 
 ### Weekday frequency
 
 Same calendar records grouped by UTC weekday. Counts are frequency, not effort.
 
-- Mon: 255
-- Tue: 369
-- Wed: 321
-- Thu: 316
-- Fri: 480
-- Sat: 511
-- Sun: 352
+- Mon: 251
+- Tue: 367
+- Wed: 289
+- Thu: 260
+- Fri: 415
+- Sat: 491
+- Sun: 283
 
 ## Recent issue and PR events
 
-- 2026-12-11 · opened · [jerome-queck/jerome-queck#18: Retire Emmy from the personal profile](https://github.com/jerome-queck/jerome-queck/issues/18)
-- 2026-12-11 · closed · [jerome-queck/jerome-queck#16: Retire six personal profile showcases](https://github.com/jerome-queck/jerome-queck/issues/16)
+- 2026-12-11 · closed · [jerome-queck/jerome-queck#18: Retire Emmy from the personal profile](https://github.com/jerome-queck/jerome-queck/issues/18)
+- 2026-12-11 · opened · [jerome-queck/jerome-queck#19: Retire Emmy from the personal profile](https://github.com/jerome-queck/jerome-queck/pull/19)
 
 The profile shows two matching issue/PR events sampled from the latest 300 public GitHub events. GitHub retains at most 30 days of public events. This is not a complete history. Aggregate counts and the calendar include all public projects. Featured exclusions apply to selected projects and the feed. Every source must succeed before publication. Failed refreshes retain the previous published snapshot and timestamp. Scheduled runs can be delayed or disabled by GitHub. One Git commit publishes the payload; CDN caches can refresh separately.
 

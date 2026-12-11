@@ -1,12 +1,12 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-12-11T11:12:32.769101+00:00",
-  "observed_to": "2026-12-11T11:13:15.126546+00:00",
-  "updated": "11 Dec 2026 11:13 UTC",
+  "observed_from": "2026-12-11T11:19:25.758956+00:00",
+  "observed_to": "2026-12-11T11:20:10.596895+00:00",
+  "updated": "11 Dec 2026 11:20 UTC",
   "counts": [
-    722,
-    699,
-    608
+    687,
+    668,
+    588
   ],
   "calendar_start": "2026-07-01",
   "calendar_end": "2026-12-11",
@@ -71,27 +71,22 @@
     "2026-09-26": 16,
     "2026-09-23": 1,
     "2026-10-20": 1,
-    "2026-11-11": 15,
-    "2026-11-02": 9,
-    "2026-11-01": 21,
-    "2026-10-31": 36,
-    "2026-10-30": 10,
-    "2026-10-29": 8,
-    "2026-10-28": 18,
-    "2026-10-27": 2,
-    "2026-10-25": 116,
-    "2026-10-24": 34,
-    "2026-10-23": 151,
-    "2026-10-22": 98,
     "2026-11-14": 9,
     "2026-11-13": 26,
     "2026-11-06": 42,
     "2026-11-05": 45,
     "2026-11-03": 9,
-    "2026-11-12": 10,
+    "2026-11-01": 17,
+    "2026-10-25": 51,
+    "2026-10-24": 21,
+    "2026-10-23": 95,
+    "2026-10-22": 54,
+    "2026-11-12": 6,
     "2026-11-09": 4,
     "2026-11-07": 3,
-    "2026-12-11": 10,
+    "2026-11-02": 5,
+    "2026-10-31": 29,
+    "2026-12-11": 11,
     "2026-12-10": 3,
     "2026-12-05": 1,
     "2026-12-04": 22,
@@ -106,8 +101,9 @@
     "2026-11-28": 51,
     "2026-11-21": 8,
     "2026-11-16": 1,
-    "2026-11-10": 7,
+    "2026-11-10": 6,
     "2026-11-04": 5,
+    "2026-10-27": 1,
     "2026-10-26": 1,
     "2026-10-17": 12,
     "2026-10-05": 1,
@@ -123,22 +119,23 @@
     "2026-09-01": 3,
     "2026-08-30": 4,
     "2026-08-28": 1,
-    "2026-07-24": 37
+    "2026-07-24": 37,
+    "2026-11-11": 1
   },
   "calendar_kinds": {
-    "commits": 1088,
-    "issues": 773,
-    "pull_requests": 722,
+    "commits": 898,
+    "issues": 751,
+    "pull_requests": 687,
     "reviews": 11,
-    "repositories": 10
+    "repositories": 9
   },
   "merge_months": {
     "2026-07": 17,
     "2026-08": 153,
     "2026-09": 133,
-    "2026-10": 174,
-    "2026-11": 117,
-    "2026-12": 105
+    "2026-10": 152,
+    "2026-11": 107,
+    "2026-12": 106
   },
   "projects": [
     {
@@ -186,26 +183,6 @@
         "Python": 29695,
         "Shell": 18052,
         "Java": 1533
-      }
-    },
-    {
-      "repo": "jerome-queck/emmy",
-      "name": "Emmy",
-      "group": "software",
-      "url": "https://github.com/jerome-queck/emmy",
-      "summary": "My operating kit for ChatGPT Dot.",
-      "repository_url": "https://github.com/jerome-queck/emmy",
-      "default_branch": "main",
-      "head": {
-        "oid": "1530f6de762c6ade133124d0aba3998ccbaf0088",
-        "committed_at": "2026-11-12T05:28:27Z",
-        "url": "https://github.com/jerome-queck/emmy/commit/1530f6de762c6ade133124d0aba3998ccbaf0088"
-      },
-      "release": null,
-      "language_bytes": {
-        "JavaScript": 2546300,
-        "TLA": 31445,
-        "Mermaid": 4978
       }
     }
   ],
@@ -418,64 +395,6 @@
           "comment": 3444,
           "blank": 12954
         }
-      },
-      {
-        "repo": "jerome-queck/emmy",
-        "head": "1530f6de762c6ade133124d0aba3998ccbaf0088",
-        "source_url": "https://codeload.github.com/jerome-queck/emmy/tar.gz/1530f6de762c6ade133124d0aba3998ccbaf0088",
-        "archive_files": 347,
-        "skipped_links": 0,
-        "uncounted_files": 45,
-        "by_language": {
-          "JavaScript": {
-            "files": 189,
-            "code": 24097,
-            "comment": 2,
-            "blank": 731
-          },
-          "JSON": {
-            "files": 33,
-            "code": 14797,
-            "comment": 0,
-            "blank": 0
-          },
-          "Markdown": {
-            "files": 69,
-            "code": 2697,
-            "comment": 0,
-            "blank": 1774
-          },
-          "TLA+": {
-            "files": 6,
-            "code": 513,
-            "comment": 0,
-            "blank": 27
-          },
-          "YAML": {
-            "files": 3,
-            "code": 118,
-            "comment": 0,
-            "blank": 7
-          },
-          "Text": {
-            "files": 1,
-            "code": 71,
-            "comment": 0,
-            "blank": 1
-          },
-          "TOML": {
-            "files": 1,
-            "code": 5,
-            "comment": 0,
-            "blank": 1
-          }
-        },
-        "totals": {
-          "files": 302,
-          "code": 42298,
-          "comment": 2,
-          "blank": 2541
-        }
       }
     ],
     "by_language": {
@@ -510,8 +429,8 @@
         "blank": 8
       },
       "JSON": {
-        "files": 115,
-        "code": 48745,
+        "files": 82,
+        "code": 33948,
         "comment": 0,
         "blank": 0
       },
@@ -522,16 +441,16 @@
         "blank": 1
       },
       "JavaScript": {
-        "files": 417,
-        "code": 85802,
-        "comment": 1452,
-        "blank": 2533
+        "files": 228,
+        "code": 61705,
+        "comment": 1450,
+        "blank": 1802
       },
       "Markdown": {
-        "files": 225,
-        "code": 15845,
+        "files": 156,
+        "code": 13148,
         "comment": 0,
-        "blank": 5127
+        "blank": 3353
       },
       "Python": {
         "files": 6,
@@ -540,16 +459,10 @@
         "blank": 93
       },
       "TLA+": {
-        "files": 86,
-        "code": 4840,
+        "files": 80,
+        "code": 4327,
         "comment": 0,
-        "blank": 652
-      },
-      "TOML": {
-        "files": 1,
-        "code": 5,
-        "comment": 0,
-        "blank": 1
+        "blank": 625
       },
       "TeX": {
         "files": 26,
@@ -558,10 +471,10 @@
         "blank": 130
       },
       "Text": {
-        "files": 2,
-        "code": 103,
+        "files": 1,
+        "code": 32,
         "comment": 0,
-        "blank": 8
+        "blank": 7
       },
       "TypeScript": {
         "files": 1035,
@@ -576,10 +489,10 @@
         "blank": 0
       },
       "YAML": {
-        "files": 8,
-        "code": 204,
+        "files": 5,
+        "code": 86,
         "comment": 7,
-        "blank": 19
+        "blank": 12
       },
       "zsh": {
         "files": 2,
@@ -589,10 +502,10 @@
       }
     },
     "totals": {
-      "files": 1950,
-      "code": 412918,
-      "comment": 3973,
-      "blank": 16988
+      "files": 1648,
+      "code": 370620,
+      "comment": 3971,
+      "blank": 14447
     }
   },
   "recent_events": [
@@ -602,15 +515,15 @@
       "repo": "jerome-queck/jerome-queck",
       "number": 18,
       "date": "2026-12-11",
-      "action": "opened"
+      "action": "closed"
     },
     {
-      "url": "https://github.com/jerome-queck/jerome-queck/issues/16",
-      "title": "Retire six personal profile showcases",
+      "url": "https://github.com/jerome-queck/jerome-queck/pull/19",
+      "title": "Retire Emmy from the personal profile",
       "repo": "jerome-queck/jerome-queck",
-      "number": 16,
+      "number": 19,
       "date": "2026-12-11",
-      "action": "closed"
+      "action": "opened"
     }
   ],
   "upstream_prs": [

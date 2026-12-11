@@ -28,11 +28,11 @@ def release(tag, published, url, draft=False, prerelease=False):
 def page(releases=(), next_cursor=None):
     return {
         "repository": {
-            "nameWithOwner": "Jerome-Group/algebra",
+            "nameWithOwner": "Jerome-Group/ntulearn",
             "visibility": "PUBLIC",
             "isPrivate": False,
             "isEmpty": False,
-            "url": "https://github.com/Jerome-Group/algebra",
+            "url": "https://github.com/Jerome-Group/ntulearn",
             "languages": {
                 "totalSize": 10,
                 "totalCount": 1,
@@ -45,7 +45,7 @@ def page(releases=(), next_cursor=None):
                     "__typename": "Commit",
                     "oid": "abc",
                     "committedDate": "2026-01-02T00:00:00Z",
-                    "url": "https://github.com/Jerome-Group/algebra/commit/abc",
+                    "url": "https://github.com/Jerome-Group/ntulearn/commit/abc",
                 },
             },
             "releases": {
@@ -65,11 +65,15 @@ class RepoPulseTests(unittest.TestCase):
         self.project = self.projects[0]
 
     def test_catalogue_and_invalid_variants(self):
-        self.assertEqual(len(self.projects), 9)
-        self.assertEqual(self.projects[0]["summary"], "Structure and symmetry.")
+        self.assertEqual(len(self.projects), 3)
+        self.assertEqual(
+            {row["repo"] for row in self.projects},
+            {"Jerome-Group/ntulearn", "Jerome-Group/academic-os", "jerome-queck/emmy"},
+        )
         for invalid in (
             "Jerome-Group/clarifold",
-            "other/algebra",
+            "other/project",
+            "jerome-group/ALGEBRA",
             "Jerome-Group/a/b",
             self.projects[1]["repo"],
         ):

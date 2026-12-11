@@ -124,12 +124,10 @@ class WorldTests(unittest.TestCase):
         links = Links()
         links.feed(readme)
         self.assertIn("Text edition, links and sources", readme)
-        for _, name, description, repo, site in PROJECTS:
-            self.assertIn("[" + name + "](", readme)
+        self.assertEqual(links.hrefs, [url for _, _, _, url, _ in PROJECTS])
+        for _, name, description, url, _ in PROJECTS:
+            self.assertIn(f"[{name}]({url})", readme)
             self.assertIn(description, readme)
-            self.assertIn(repo, links.hrefs)
-            if site:
-                self.assertIn(site, links.hrefs)
         self.assertIn("(prefers-reduced-motion: reduce)", readme)
         self.assertIn("## Open-source contributions", readme)
         for number in ("189784", "189855", "189960", "189993", "130275", "71474"):

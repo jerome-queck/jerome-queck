@@ -1,8 +1,8 @@
 # Midnight workshop
 
-The profile moves through one cutaway workshop. Each project has a title and short caption. Website titles open their sites, with a separate repository action. Software titles open their repositories. Native text retains all project links and descriptions when images are unavailable.
+The profile moves through one cutaway workshop. Each project has a title and short caption. Project titles open their repositories. Native text retains all project links and descriptions when images are unavailable.
 
-Wide and narrow SVG masters compose the scene separately. Desktop uses 135-unit rows so the full 900 by 1350 artwork remains visible. Each master contains named views for the hero and nine rooms. The `full`, `title`, and `source` masters have different intrinsic widths so adjacent native image links meet without a gap on GitHub. A view fragment selects the visible room. Browser verification needs the actual image URL, crop, and rendered pixels. Chrome's `currentSrc` alone did not reliably distinguish fragment views during testing.
+Wide and narrow SVG masters compose the scene separately. Desktop uses 135-unit rows at the original artwork scale. Each master contains full-width named views for the hero and three rooms. The rooms keep their original artwork crops. A view fragment selects the visible room. Browser verification needs the actual image URL, crop, and rendered pixels. Chrome's `currentSrc` alone did not reliably distinguish fragment views during testing.
 
 Native `<picture>` sources select still masters for reduced motion. Embedded SVG CSS media queries did not honor that preference in the tested GitHub image path. The still and ambient masters share a resting frame. Only small decorative lights animate.
 
@@ -16,7 +16,7 @@ The [poteto process post](https://x.com/poteto/status/2117043478140276847) and [
 
 ## Catalogue and snapshot boundaries
 
-`data/projects.json` owns selected project names, repository identities, website destinations, and native descriptions. `scripts/render_readme_world.py` owns room order and shorter captions suited to the image layout. Its loader validates the canonical catalogue and requires an exact room match. Four software rooms precede five mathematics rooms.
+`data/projects.json` owns selected project names, repository identities, website destinations, and native descriptions. `scripts/render_readme_world.py` owns room order and shorter captions suited to the image layout. Its loader validates the canonical catalogue and requires an exact room match. The rooms feature NTULearn Sync, Academic OS, and Emmy.
 
 The root README and workshop masters are authored assets. Scheduled snapshot publication updates the separate `profile-data` branch. A catalogue edit needs regenerated workshop masters and corresponding authored README links. Snapshot refreshes do not rewrite the root README.
 

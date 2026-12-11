@@ -273,7 +273,7 @@ def _languages(snapshot, width, y):
     parts = [
         text("Languages / code lines", 28, y + 48, 32, "display", max_width=width - 56),
         text(
-            "9 public projects / all authors / cloc 2.10",
+            f"{len(source['repositories'])} public projects / all authors / cloc 2.10",
             28,
             y + 80,
             18,

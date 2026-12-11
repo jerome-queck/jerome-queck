@@ -142,8 +142,13 @@ class ProfileDataTests(unittest.TestCase):
         self.assertEqual(rows[0]["url"], "https://github.com/owner/project/pull/3")
         ET.fromstring(render_activity(rows))
         self.assertIn("&#91;", markdown_activity(rows))
-        event["repo"]["name"] = "jerome-queck/doomsday-protocol"
-        self.assertEqual(select_activity([[event]], fetch), [])
+        from scripts.recent_activity import RETIRED_REPOSITORIES
+
+        for repo in sorted(RETIRED_REPOSITORIES | {"jerome-queck/doomsday-protocol"}):
+            event["repo"]["name"] = repo.upper()
+            self.assertEqual(select_activity([[event]], self.fail), [])
+        event["repo"]["name"] = "unrelated-owner/algebra"
+        self.assertEqual(len(select_activity([[event]], fetch)), 1)
         event["repo"]["name"] = "owner/project"
         event["public"] = False
         self.assertEqual(select_activity([[event]], fetch), [])

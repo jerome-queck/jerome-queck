@@ -149,6 +149,7 @@ async function run(config) {
   const report = {url: config.url, started: new Date().toISOString(), sourceHead: execFileSync('git', ['rev-parse', 'HEAD'], {encoding: 'utf8'}).trim(), harnessSHA256: createHash('sha256').update(fs.readFileSync(__filename)).digest('hex'), sourceStatus: execFileSync('git', ['status', '--porcelain'], {encoding: 'utf8'}), playwright: require('playwright/package.json').version, mode: config.mode, failures: [], variants: [], navigation: [], assets: []};
   const browser = await chromium.launch({headless: true, ...(config.channel === 'chromium' ? {} : {channel: config.channel})});
   report.browser = browser.version();
+  const projects = JSON.parse(fs.readFileSync(path.join(__dirname, '../../../../data/projects.json'), 'utf8'));
   let counter = 0;
   const fail = (kind, message) => report.failures.push({kind, message});
   try {
@@ -225,7 +226,7 @@ async function run(config) {
           const geometry = canvasRows(canvasImages, after.canvas);
           write(`${name}-canvas.json`, geometry);
           geometry.errors.forEach(error => fail('canvas-geometry', `${name}: ${error}`));
-          if (canvasImages.length !== 16 || geometry.rows.length !== 11 || geometry.rows.filter(row => row.images.length === 2).length !== 5) fail('canvas-contract', `${name}: expected hero, nine projects with five source pairs, data world`);
+          if (canvasImages.length !== projects.length + 2 || geometry.rows.length !== canvasImages.length) fail('canvas-contract', `${name}: expected hero, three full-width projects, data world`);
           if (size === 'mobile') for (const image of canvasImages.filter(image => image.href)) {
             if (!image.hitArea || image.hitArea.height < 44 || image.hitArea.width < 44) fail('mobile-hit-area', `${name}: image link smaller than 44 CSS pixels ${image.alt}`);
           }
@@ -296,23 +297,17 @@ async function run(config) {
             const fallbackState = await inspect(fallbackArticle);
             write('images-blocked.json', fallbackState);
             await fallback.screenshot({path: path.join(config.output, 'images-blocked.png'), fullPage: true});
-            for (const project of JSON.parse(fs.readFileSync(path.join(__dirname, '../../../../data/projects.json'), 'utf8'))) {
+            for (const project of projects) {
               if (!fallbackState.text.includes(project.name) || !fallbackState.links.some(link => link.href.toLowerCase().includes(project.repo.toLowerCase()))) fail('images-blocked', `Missing native fallback for ${project.name}`);
             }
             if (!fallbackState.text.includes('Open proposals') || !fallbackState.links.some(link => /public records|definitions/i.test(link.text))) fail('images-blocked', 'Public records and exact-source fallback missing');
             await fallback.close();
 
-            const projects = JSON.parse(fs.readFileSync(path.join(__dirname, '../../../../data/projects.json'), 'utf8'));
             const targets = [];
             for (const project of projects) {
               const title = after.links.find(link => link.image && link.href.replace(/\/$/, '') === project.url.replace(/\/$/, '') && link.alt?.startsWith(project.name + '.'));
               if (!title) fail('projects', `Missing image title destination for ${project.name}`);
               else targets.push({...title, role: 'project-title'});
-              if (project.group === 'mathematics') {
-                const source = after.links.find(link => link.image && link.href.toLowerCase().replace(/\/$/, '') === `https://github.com/${project.repo}`.toLowerCase() && link.alt === `Repository for ${project.name}`);
-                if (!source) fail('sources', `Missing secondary image repository button ${project.name}`);
-                else targets.push({...source, role: 'project-source'});
-              }
             }
             const mergedIDs = ['189784', '189855', '189960', '189993', '130275', '71474'];
             for (const id of mergedIDs) {

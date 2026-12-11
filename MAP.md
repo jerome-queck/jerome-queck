@@ -2,9 +2,9 @@
 
 Jerome Queck's personal GitHub profile and its public-data pipeline.
 
-- `README.md` is the profile, with nine selected projects and graphical navigation.
+- `README.md` is the profile, with three selected projects and graphical navigation.
 - `AGENTS.md`, `CONTRIBUTING.md`, `docs/agents/` carry contributor rules; `CONTEXT.md` carries vocabulary.
-- `data/projects.json` is the authored nine-project catalogue, separate from fetched facts.
+- `data/projects.json` is the authored three-project catalogue, separate from fetched facts.
 - `assets/` contains original artwork and authored interface/diagram assets; provenance is in `assets/README.md`.
 - `scripts/render_readme_world.py` composes native linked workshop views; `scripts/readme_world.py` composes the snapshot data ledger. Older interface studies remain documented prototypes.
 - `scripts/profile_data.py` collects the complete snapshot; `scripts/upstream_prs.py` owns the scoped upstream search; `scripts/profile_style.py` owns measured outlined type.

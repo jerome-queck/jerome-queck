@@ -9,7 +9,7 @@ The introduction and project showcase displayed on Jerome Queck’s GitHub accou
 _Avoid_: Personal website
 
 **Mathematical notes website**:
-A hosted project presenting mathematical notes with visual explanations, such as Algebra or Calculus.
+A hosted project presenting mathematical notes with visual explanations.
 _Avoid_: Course file archive
 
 **Featured project**:

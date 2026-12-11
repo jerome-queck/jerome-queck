@@ -378,11 +378,11 @@ def render_snapshot(snapshot):
         + "\n\n## Upstream PR records\n\n"
         + markdown_upstream(upstream, snapshot["observed_to"])
         + "\n\n## Selected repository pulse\n\n"
-        "Nine authored selections. Default-branch tip commit and its Git committer date, by any author. "
+        "Selected public repositories. Default-branch tip commit and its Git committer date, by any author. "
         "Latest published GitHub release includes prereleases, explicitly labelled. "
         "Commits and releases do not establish deployment status or Jerome's personal contribution. "
         "No published release is a valid empty state, not a failed request. "
-        "GitHub language bytes cover these nine repositories only, including any author and generated or vendored code as classified by GitHub. They are not expertise or a measure of personal work.\n\n"
+        "GitHub language bytes cover these repositories only, including any author and generated or vendored code as classified by GitHub. They are not expertise or a measure of personal work.\n\n"
         + markdown_pulse(snapshot["projects"])
         + "\n\n"
         + markdown_source_lines(snapshot["source_lines"])

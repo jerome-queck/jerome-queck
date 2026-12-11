@@ -8,10 +8,11 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from scripts.repo_pulse import load_projects
 from scripts.source_lines import (
+    CATALOGUE,
     FIELDS,
     RULES,
-    SELECTED,
     TOOL,
     collect_source_lines,
     count_directory,
@@ -71,7 +72,8 @@ class SourceLinesTests(unittest.TestCase):
         from urllib.error import HTTPError
 
         projects = [
-            {"repo": repo, "head": {"oid": "a" * 40}} for repo in sorted(SELECTED)
+            {"repo": project["repo"], "head": {"oid": "a" * 40}}
+            for project in load_projects(CATALOGUE)
         ]
         with (
             patch("scripts.source_lines.counter_path", return_value=Path("counter")),
@@ -131,7 +133,7 @@ class SourceLinesTests(unittest.TestCase):
             ):
                 count_directory(Path("fixture"), Path("counter"))
 
-    def test_source_snapshot_refuses_identity_provenance_and_aggregate_drift(self):
+    def test_historical_source_snapshot_validates_against_its_recorded_projects(self):
         source = empty_source()
         repo, head = "Jerome-Group/algebra", "a" * 40
         languages = parse_report(report())

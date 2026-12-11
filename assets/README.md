@@ -2,10 +2,10 @@
 
 Captured directly from the live public sites on 2026-09-10 using the in-app browser. No image generation, compositing, or retouching. The captures contain rendered site content, not course PDFs or private account pages.
 
-- `algebra.jpg`: [Four cube actions](https://algebra.jeromegroup.org/#cube-four-actions), Understand tab; four diagonal action, full group, identity transformation.
-- `calculus.jpg`: [The gradient points uphill and across contours](https://calculus.jeromegroup.org/#gradient-normals-and-steepest-ascent), default gradient experiment after resetting the camera. The live course overview also shows Calculus I, II and III.
+- `algebra.jpg`: Four cube actions, Understand tab; four diagonal action, full group, identity transformation.
+- `calculus.jpg`: The gradient points uphill and across contours, default gradient experiment after resetting the camera. The course overview at capture showed Calculus I, II and III.
 
-Both captures use the same desktop viewport. The README links each screenshot to the depicted lesson; descriptions remain ordinary text. Screenshots are snapshots, not a claim that the live interface stays unchanged. No blanket reuse licence is selected.
+Both captures use the same desktop viewport. The screenshots document historical profile designs. Screenshots are snapshots, not a claim that the live interface stays unchanged. No blanket reuse licence is selected.
 
 ## Superseded profile assets, 31 October 2026
 
@@ -43,7 +43,7 @@ The field-journal composition was a rejected prototype. Its proposed masthead an
 
 `pixel-world/workshop-original.png` is the original built-in OpenAI ImageGen environment for the active cutaway workshop. Its SHA256 is `9fe259a2184042445935f4dfdf34725e52faebf45d50dc903c248f9915507158`. `pixel-world/workshop.jpg` is its mechanical 900-pixel, quality-55 JPEG conversion.
 
-`scripts/render_readme_world.py` embeds that JPEG in twelve SVG masters. Wide and narrow layouts each have full, title, and source views in ambient and still variants. Code supplies outlined typography, overlays, light animation, and view geometry. The root README supplies native image links. The environment's pixels come from ImageGen.
+`scripts/render_readme_world.py` embeds that JPEG in four SVG masters. Wide and narrow layouts each have ambient and still variants with full-width views. Code supplies outlined typography, overlays, light animation, and view geometry. The root README supplies native image links. The environment's pixels come from ImageGen.
 
 The [poteto process post](https://x.com/poteto/status/2117043478140276847) and [tibo.dog](https://tibo.dog/) were research references. Their artwork is not included in these assets. See [workshop provenance and regeneration](../docs/design/midnight-workshop.md). Historical assets above are retained separately from the active workshop. No blanket reuse licence has been selected.
 

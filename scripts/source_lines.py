@@ -12,6 +12,8 @@ import time
 import urllib.request
 from pathlib import Path, PurePosixPath
 
+from scripts.repo_pulse import load_projects
+
 TOOL = {
     "name": "cloc",
     "version": "2.10",
@@ -46,19 +48,7 @@ RULES = {
 }
 RULES["sha256"] = hashlib.sha256(json.dumps(RULES, sort_keys=True).encode()).hexdigest()
 FIELDS = ("files", "code", "comment", "blank")
-SELECTED = frozenset(
-    (
-        "Jerome-Group/algebra",
-        "Jerome-Group/calculus",
-        "jerome-queck/probability",
-        "Jerome-Group/numbertheory",
-        "Jerome-Group/calculator",
-        "Jerome-Group/ntulearn",
-        "Jerome-Group/academic-os",
-        "Jerome-Group/syrax",
-        "jerome-queck/emmy",
-    )
-)
+CATALOGUE = Path(__file__).resolve().parents[1] / "data/projects.json"
 
 
 def download(url, target, limit):
@@ -214,10 +204,12 @@ def combine(records):
 
 
 def collect_source_lines(projects):
-    if len(projects) != len(SELECTED) or {p["repo"] for p in projects} != SELECTED:
-        raise ValueError(
-            "Source counting requires the nine selected public repositories"
-        )
+    selected = {project["repo"].casefold() for project in load_projects(CATALOGUE)}
+    if (
+        len(projects) != len(selected)
+        or {p["repo"].casefold() for p in projects} != selected
+    ):
+        raise ValueError("Source counting requires all selected public repositories")
     tool = counter_path()
     records = []
     for project in projects:
@@ -268,11 +260,7 @@ def validate_source_lines(source, projects):
     expected = {p["repo"]: p["head"]["oid"] for p in projects}
     for record in records:
         repo, head = record["repo"], record["head"]
-        if (
-            repo not in SELECTED
-            or expected.get(repo) != head
-            or not re.fullmatch(r"[0-9a-f]{40}", head)
-        ):
+        if expected.get(repo) != head or not re.fullmatch(r"[0-9a-f]{40}", head):
             raise ValueError("Source repository identity or commit mismatch")
         if record["source_url"] != f"https://codeload.github.com/{repo}/tar.gz/{head}":
             raise ValueError("Source archive provenance mismatch")
@@ -306,7 +294,7 @@ def markdown_source_lines(source):
         "## Classified source lines",
         "",
         (
-            "Physical lines at the nine recorded public project commits, across all authors. "
+            "Physical lines at the selected public repositories’ recorded commits, across all authors. "
             "cloc classifies code, comments and blanks; plain text, markup and configuration may count as code. "
             "These are repository contents, not lines written by Jerome or expertise. "
             "Declared dependency/build directories and cloc's known generated files are excluded; "

@@ -4,6 +4,17 @@ import html
 import json
 import subprocess
 
+RETIRED_REPOSITORIES = frozenset(
+    {
+        "jerome-group/algebra",
+        "jerome-group/calculator",
+        "jerome-group/calculus",
+        "jerome-group/numbertheory",
+        "jerome-group/syrax",
+        "jerome-queck/probability",
+    }
+)
+
 
 def rest(endpoint):
     return json.loads(subprocess.check_output(["gh", "api", endpoint], text=True))
@@ -14,8 +25,10 @@ def select_activity(pages, fetch=rest):
     for page in pages:
         for event in page:
             repo = event["repo"]["name"]
-            if not event.get("public") or any(
-                word in repo.lower() for word in ("clarifold", "doomsday")
+            if (
+                not event.get("public")
+                or repo.casefold() in RETIRED_REPOSITORIES
+                or any(word in repo.casefold() for word in ("clarifold", "doomsday"))
             ):
                 continue
             if event["type"] not in ("IssuesEvent", "PullRequestEvent") or event[

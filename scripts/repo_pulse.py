@@ -4,6 +4,8 @@ import re
 from pathlib import Path
 from urllib.parse import urlparse
 
+from scripts.recent_activity import RETIRED_REPOSITORIES
+
 QUERY = """query($owner:String!, $name:String!, $cursor:String) {
   repository(owner:$owner, name:$name) {
     nameWithOwner url visibility isPrivate isEmpty
@@ -19,8 +21,8 @@ QUERY = """query($owner:String!, $name:String!, $cursor:String) {
 
 def load_projects(path: Path) -> tuple[dict, ...]:
     projects = json.loads(path.read_text())
-    if not isinstance(projects, list) or len(projects) != 9:
-        raise ValueError("Expected nine selected projects")
+    if not isinstance(projects, list) or not projects:
+        raise ValueError("Expected at least one selected project")
     seen = set()
     for project in projects:
         if not isinstance(project, dict) or set(project) != {
@@ -41,10 +43,15 @@ def load_projects(path: Path) -> tuple[dict, ...]:
         ):
             raise ValueError("Invalid selected repository")
         key = repo.casefold()
-        if key in seen or repo.split("/")[1].casefold() in {
-            "clarifold",
-            "doomsday-protocol",
-        }:
+        if (
+            key in seen
+            or key in RETIRED_REPOSITORIES
+            or repo.split("/")[1].casefold()
+            in {
+                "clarifold",
+                "doomsday-protocol",
+            }
+        ):
             raise ValueError("Duplicate or excluded repository")
         if (
             project["group"] not in {"mathematics", "software"}
@@ -277,7 +284,7 @@ def render_pulse(projects, updated, mobile=False):
     y += 105
     parts += [
         text("GitHub language bytes", 28, y, 34, "display", max_width=width - 56),
-        text("Nine selected repos / not expertise", 28, y + 40, 24, color=BLUE),
+        text(f"{len(projects)} selected repositories", 28, y + 40, 24, color=BLUE),
     ]
     colors = [COBALT, BLUE, INK, CITRON, RULE]
     total = sum(totals.values())
@@ -317,7 +324,7 @@ def render_pulse(projects, updated, mobile=False):
         width,
         height,
         "".join(parts),
-        "Selected repository pulse. Default-branch tips by any author and latest published release dates. Exact tags and source links in native snapshot. GitHub language bytes aggregate nine selected repositories, not expertise. Top four languages plus Other, with exact full bytes in native snapshot.",
+        f"Selected repository pulse. Default-branch tips by any author and latest published release dates. Exact tags and source links in native snapshot. GitHub language bytes aggregate {len(projects)} selected repositories, not expertise. Top four languages plus Other, with exact full bytes in native snapshot.",
     )
 
 

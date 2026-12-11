@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-12-11T11:19:25.758956+00:00",
-  "observed_to": "2026-12-11T11:20:10.596895+00:00",
-  "updated": "11 Dec 2026 11:20 UTC",
+  "observed_from": "2026-12-11T16:30:56.848447+00:00",
+  "observed_to": "2026-12-11T16:31:49.289006+00:00",
+  "updated": "11 Dec 2026 16:31 UTC",
   "counts": [
-    687,
+    688,
     668,
     588
   ],
@@ -86,7 +86,7 @@
     "2026-11-07": 3,
     "2026-11-02": 5,
     "2026-10-31": 29,
-    "2026-12-11": 11,
+    "2026-12-11": 13,
     "2026-12-10": 3,
     "2026-12-05": 1,
     "2026-12-04": 22,
@@ -123,9 +123,9 @@
     "2026-11-11": 1
   },
   "calendar_kinds": {
-    "commits": 898,
+    "commits": 899,
     "issues": 751,
-    "pull_requests": 687,
+    "pull_requests": 688,
     "reviews": 11,
     "repositories": 9
   },
@@ -510,20 +510,20 @@
   },
   "recent_events": [
     {
+      "url": "https://github.com/Jerome-Group/academic-os/pull/851",
+      "title": "Enforce Academic OS model and runtime proof",
+      "repo": "Jerome-Group/academic-os",
+      "number": 851,
+      "date": "2026-12-11",
+      "action": "opened"
+    },
+    {
       "url": "https://github.com/jerome-queck/jerome-queck/issues/18",
       "title": "Retire Emmy from the personal profile",
       "repo": "jerome-queck/jerome-queck",
       "number": 18,
       "date": "2026-12-11",
       "action": "closed"
-    },
-    {
-      "url": "https://github.com/jerome-queck/jerome-queck/pull/19",
-      "title": "Retire Emmy from the personal profile",
-      "repo": "jerome-queck/jerome-queck",
-      "number": 19,
-      "date": "2026-12-11",
-      "action": "opened"
     }
   ],
   "upstream_prs": [

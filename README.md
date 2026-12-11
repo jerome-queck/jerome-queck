@@ -1,10 +1,10 @@
 # Public work snapshot
 
-Collected 11 Dec 2026 11:20 UTC.
+Collected 11 Dec 2026 16:31 UTC.
 
-Observation interval: 2026-12-11T11:19:25.758956+00:00 to 2026-12-11T11:20:10.596895+00:00. GitHub queries are separate observations, not a transaction at one instant. [Reproducible public input](snapshot.json).
+Observation interval: 2026-12-11T16:30:56.848447+00:00 to 2026-12-11T16:31:49.289006+00:00. GitHub queries are separate observations, not a transaction at one instant. [Reproducible public input](snapshot.json).
 
-- Authored public PRs opened, all time: 687
+- Authored public PRs opened, all time: 688
 - Authored public PRs merged, all time: 668
 - Distinct currently closed public issues linked to those merged PRs: 588
 
@@ -23,7 +23,7 @@ Authored public PRs merged by UTC calendar month, 2026-07 through 2026-12. Curre
 
 ## Upstream PR records
 
-Public PRs authored by jerome-queck outside repositories owned by jerome-queck or Jerome-Group. Closed without merge is separate from merged. Open means current state, not an outcome. Observed 2026-12-11T11:20:10.596895+00:00. Search is complete within GitHub's 1000-result bound; a larger result aborts refresh.
+Public PRs authored by jerome-queck outside repositories owned by jerome-queck or Jerome-Group. Closed without merge is separate from merged. Open means current state, not an outcome. Observed 2026-12-11T16:31:49.289006+00:00. Search is complete within GitHub's 1000-result bound; a larger result aborts refresh.
 
 16 merged, 7 open, 4 closed without merge, across 4 repositories with PRs in any state.
 
@@ -38,13 +38,13 @@ Merged PR patch footprint, all time: 16 PRs, 2034 added lines, 560 deleted lines
 
 Open proposal ages count completed 24-hour periods since creation as of the observation endpoint, not review waiting time.
 
+- [vorssaint/vorssaint-utils#3734](https://github.com/vorssaint/vorssaint-utils/pull/3734): 41 completed days open
 - [openclaw/openclaw#189881](https://github.com/openclaw/openclaw/pull/189881): 40 completed days open
 - [openclaw/openclaw#190269](https://github.com/openclaw/openclaw/pull/190269): 40 completed days open
-- [vorssaint/vorssaint-utils#3734](https://github.com/vorssaint/vorssaint-utils/pull/3734): 40 completed days open
 - [openclaw/openclaw#190799](https://github.com/openclaw/openclaw/pull/190799): 39 completed days open
 - [openclaw/openclaw#193128](https://github.com/openclaw/openclaw/pull/193128): 36 completed days open
 - [openclaw/openclaw#194440](https://github.com/openclaw/openclaw/pull/194440): 34 completed days open
-- [openclaw/openclaw#196719](https://github.com/openclaw/openclaw/pull/196719): 30 completed days open
+- [openclaw/openclaw#196719](https://github.com/openclaw/openclaw/pull/196719): 31 completed days open
 
 - **MERGED** · [freeCodeCamp/freeCodeCamp#71474: fix(curriculum): align callback review definitions](https://github.com/freeCodeCamp/freeCodeCamp/pull/71474) · merged 2026-10-31T11:09:15Z · patch +2/−2, 2 file changes
 - **MERGED** · [freeCodeCamp/freeCodeCamp#71484: fix(curriculum): handle weather data edge cases](https://github.com/freeCodeCamp/freeCodeCamp/pull/71484) · merged 2026-11-03T09:21:45Z · patch +228/−60, 2 file changes
@@ -235,18 +235,18 @@ Totals: 1,648 files, 370,620 code, 3,971 comment, 14,447 blank.
 - 2026-12-04: 22
 - 2026-12-05: 1
 - 2026-12-10: 3
-- 2026-12-11: 11
+- 2026-12-11: 13
 
 ### Activity mix
 
 Same public records, 2026-07-01 through 2026-12-11. Commits count commitCount; issues, pull requests, reviews and repository creations count contribution records. Private and restricted records are excluded.
 
-- commits: 898
+- commits: 899
 - issues: 751
-- pull_requests: 687
+- pull_requests: 688
 - reviews: 11
 - repositories: 9
-- Total: 2356
+- Total: 2358
 
 
 ### Weekday frequency
@@ -257,14 +257,14 @@ Same calendar records grouped by UTC weekday. Counts are frequency, not effort.
 - Tue: 367
 - Wed: 289
 - Thu: 260
-- Fri: 415
+- Fri: 417
 - Sat: 491
 - Sun: 283
 
 ## Recent issue and PR events
 
+- 2026-12-11 · opened · [Jerome-Group/academic-os#851: Enforce Academic OS model and runtime proof](https://github.com/Jerome-Group/academic-os/pull/851)
 - 2026-12-11 · closed · [jerome-queck/jerome-queck#18: Retire Emmy from the personal profile](https://github.com/jerome-queck/jerome-queck/issues/18)
-- 2026-12-11 · opened · [jerome-queck/jerome-queck#19: Retire Emmy from the personal profile](https://github.com/jerome-queck/jerome-queck/pull/19)
 
 The profile shows two matching issue/PR events sampled from the latest 300 public GitHub events. GitHub retains at most 30 days of public events. This is not a complete history. Aggregate counts and the calendar include all public projects. Featured exclusions apply to selected projects and the feed. Every source must succeed before publication. Failed refreshes retain the previous published snapshot and timestamp. Scheduled runs can be delayed or disabled by GitHub. One Git commit publishes the payload; CDN caches can refresh separately.
 

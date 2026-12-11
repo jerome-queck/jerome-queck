@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-12-10T15:27:25.239461+00:00",
-  "observed_to": "2026-12-10T15:28:47.507536+00:00",
-  "updated": "10 Dec 2026 15:28 UTC",
+  "observed_from": "2026-12-11T11:12:32.769101+00:00",
+  "observed_to": "2026-12-11T11:13:15.126546+00:00",
+  "updated": "11 Dec 2026 11:13 UTC",
   "counts": [
-    1129,
-    1095,
-    993
+    722,
+    699,
+    608
   ],
   "calendar_start": "2026-07-01",
-  "calendar_end": "2026-12-10",
+  "calendar_end": "2026-12-11",
   "calendar_days": {
     "2026-07-26": 25,
     "2026-07-25": 72,
@@ -26,57 +26,50 @@
     "2026-07-05": 1,
     "2026-07-02": 1,
     "2026-07-01": 1,
-    "2026-08-25": 36,
-    "2026-08-24": 17,
-    "2026-08-23": 38,
-    "2026-08-22": 40,
-    "2026-08-21": 32,
-    "2026-08-20": 19,
-    "2026-08-19": 37,
-    "2026-08-18": 65,
-    "2026-08-17": 60,
-    "2026-08-16": 56,
-    "2026-08-15": 46,
-    "2026-08-14": 73,
-    "2026-08-13": 54,
+    "2026-08-25": 18,
+    "2026-08-24": 9,
+    "2026-08-23": 11,
+    "2026-08-22": 32,
+    "2026-08-21": 4,
+    "2026-08-20": 10,
+    "2026-08-19": 20,
+    "2026-08-18": 19,
+    "2026-08-17": 36,
+    "2026-08-16": 27,
+    "2026-08-15": 31,
+    "2026-08-14": 51,
+    "2026-08-13": 51,
     "2026-08-12": 34,
     "2026-08-11": 68,
     "2026-08-10": 58,
     "2026-08-09": 16,
     "2026-08-08": 14,
     "2026-07-29": 2,
-    "2026-09-22": 112,
+    "2026-09-22": 80,
     "2026-09-21": 60,
     "2026-09-20": 12,
     "2026-09-19": 42,
-    "2026-09-18": 31,
-    "2026-09-17": 30,
-    "2026-09-16": 48,
-    "2026-09-15": 27,
+    "2026-09-18": 29,
+    "2026-09-17": 26,
+    "2026-09-16": 46,
+    "2026-09-15": 22,
     "2026-09-14": 7,
-    "2026-09-10": 54,
-    "2026-08-26": 48,
-    "2026-09-09": 17,
+    "2026-09-10": 32,
     "2026-09-08": 10,
     "2026-09-06": 2,
     "2026-08-31": 6,
     "2026-08-27": 3,
+    "2026-08-26": 11,
     "2026-09-02": 3,
     "2026-08-29": 3,
-    "2026-10-18": 43,
-    "2026-10-03": 137,
-    "2026-09-24": 67,
-    "2026-09-23": 209,
+    "2026-10-18": 10,
     "2026-10-10": 8,
-    "2026-10-04": 23,
-    "2026-10-02": 126,
-    "2026-09-27": 2,
-    "2026-09-26": 92,
+    "2026-10-04": 21,
+    "2026-10-03": 126,
+    "2026-10-02": 91,
     "2026-10-11": 2,
-    "2026-10-16": 2,
-    "2026-10-15": 10,
-    "2026-10-14": 11,
-    "2026-10-13": 18,
+    "2026-09-26": 16,
+    "2026-09-23": 1,
     "2026-10-20": 1,
     "2026-11-11": 15,
     "2026-11-02": 9,
@@ -86,10 +79,10 @@
     "2026-10-29": 8,
     "2026-10-28": 18,
     "2026-10-27": 2,
-    "2026-10-25": 121,
-    "2026-10-24": 58,
-    "2026-10-23": 356,
-    "2026-10-22": 232,
+    "2026-10-25": 116,
+    "2026-10-24": 34,
+    "2026-10-23": 151,
+    "2026-10-22": 98,
     "2026-11-14": 9,
     "2026-11-13": 26,
     "2026-11-06": 42,
@@ -98,10 +91,11 @@
     "2026-11-12": 10,
     "2026-11-09": 4,
     "2026-11-07": 3,
+    "2026-12-11": 10,
     "2026-12-10": 3,
     "2026-12-05": 1,
-    "2026-12-04": 24,
-    "2026-12-03": 42,
+    "2026-12-04": 22,
+    "2026-12-03": 25,
     "2026-12-02": 163,
     "2026-12-01": 115,
     "2026-11-30": 30,
@@ -115,12 +109,13 @@
     "2026-11-10": 7,
     "2026-11-04": 5,
     "2026-10-26": 1,
-    "2026-10-17": 74,
+    "2026-10-17": 12,
     "2026-10-05": 1,
     "2026-10-01": 1,
     "2026-09-30": 1,
     "2026-09-29": 1,
     "2026-09-28": 3,
+    "2026-09-27": 1,
     "2026-09-07": 16,
     "2026-09-05": 3,
     "2026-09-04": 1,
@@ -131,132 +126,21 @@
     "2026-07-24": 37
   },
   "calendar_kinds": {
-    "commits": 1478,
-    "issues": 1259,
-    "pull_requests": 1129,
-    "reviews": 15,
-    "repositories": 11
+    "commits": 1088,
+    "issues": 773,
+    "pull_requests": 722,
+    "reviews": 11,
+    "repositories": 10
   },
   "merge_months": {
     "2026-07": 17,
-    "2026-08": 243,
-    "2026-09": 278,
-    "2026-10": 331,
+    "2026-08": 153,
+    "2026-09": 133,
+    "2026-10": 174,
     "2026-11": 117,
-    "2026-12": 109
+    "2026-12": 105
   },
   "projects": [
-    {
-      "repo": "Jerome-Group/algebra",
-      "name": "Algebra",
-      "group": "mathematics",
-      "url": "https://algebra.jeromegroup.org",
-      "summary": "Structure and symmetry.",
-      "repository_url": "https://github.com/Jerome-Group/algebra",
-      "default_branch": "main",
-      "head": {
-        "oid": "7e5af5e955c5220d61c28f0e3dc4ff424e20cc29",
-        "committed_at": "2026-12-03T16:11:08Z",
-        "url": "https://github.com/Jerome-Group/algebra/commit/7e5af5e955c5220d61c28f0e3dc4ff424e20cc29"
-      },
-      "release": null,
-      "language_bytes": {
-        "TypeScript": 2105077,
-        "JavaScript": 772850,
-        "CSS": 103068,
-        "Shell": 10876,
-        "TLA": 7064
-      }
-    },
-    {
-      "repo": "Jerome-Group/calculus",
-      "name": "Calculus",
-      "group": "mathematics",
-      "url": "https://calculus.jeromegroup.org",
-      "summary": "Change and geometry.",
-      "repository_url": "https://github.com/Jerome-Group/calculus",
-      "default_branch": "main",
-      "head": {
-        "oid": "8e1fa0cae8742753a8ecd746e4a0540e9d90759d",
-        "committed_at": "2026-12-03T18:08:57Z",
-        "url": "https://github.com/Jerome-Group/calculus/commit/8e1fa0cae8742753a8ecd746e4a0540e9d90759d"
-      },
-      "release": null,
-      "language_bytes": {
-        "JavaScript": 1154555,
-        "TypeScript": 637829,
-        "CSS": 72130,
-        "TLA": 12748,
-        "Shell": 10951
-      }
-    },
-    {
-      "repo": "jerome-queck/probability",
-      "name": "Probability",
-      "group": "mathematics",
-      "url": "https://probability.jeromegroup.org",
-      "summary": "Reasoning about uncertainty.",
-      "repository_url": "https://github.com/jerome-queck/probability",
-      "default_branch": "main",
-      "head": {
-        "oid": "7473d4e60f1bcf6d165b9ac4f2461f419b3102a9",
-        "committed_at": "2026-10-24T01:31:24Z",
-        "url": "https://github.com/jerome-queck/probability/commit/7473d4e60f1bcf6d165b9ac4f2461f419b3102a9"
-      },
-      "release": null,
-      "language_bytes": {
-        "JavaScript": 323207,
-        "TypeScript": 274420,
-        "CSS": 44917,
-        "TLA": 7770
-      }
-    },
-    {
-      "repo": "Jerome-Group/numbertheory",
-      "name": "Number theory",
-      "group": "mathematics",
-      "url": "https://numbertheory.jeromegroup.org",
-      "summary": "Patterns in the integers.",
-      "repository_url": "https://github.com/Jerome-Group/numbertheory",
-      "default_branch": "main",
-      "head": {
-        "oid": "082d86c741bbe8134f6e33900c27f0ccc92fe99e",
-        "committed_at": "2026-12-03T15:22:46Z",
-        "url": "https://github.com/Jerome-Group/numbertheory/commit/082d86c741bbe8134f6e33900c27f0ccc92fe99e"
-      },
-      "release": null,
-      "language_bytes": {
-        "TypeScript": 543757,
-        "JavaScript": 480133,
-        "CSS": 100032,
-        "TLA": 6004,
-        "Shell": 1403
-      }
-    },
-    {
-      "repo": "Jerome-Group/calculator",
-      "name": "Calculator",
-      "group": "mathematics",
-      "url": "https://calculator.jeromegroup.org",
-      "summary": "Mathematical notebooks with exact computation, graphs and reusable definitions. Sign-in required.",
-      "repository_url": "https://github.com/Jerome-Group/calculator",
-      "default_branch": "main",
-      "head": {
-        "oid": "e244e4ebaee6a3bd61bd5fec39e2bea51d4f3da2",
-        "committed_at": "2026-12-03T15:03:28Z",
-        "url": "https://github.com/Jerome-Group/calculator/commit/e244e4ebaee6a3bd61bd5fec39e2bea51d4f3da2"
-      },
-      "release": null,
-      "language_bytes": {
-        "JavaScript": 714829,
-        "TypeScript": 531635,
-        "Python": 205056,
-        "CSS": 51849,
-        "Shell": 19401,
-        "HTML": 17391,
-        "TLA": 5600
-      }
-    },
     {
       "repo": "Jerome-Group/ntulearn",
       "name": "NTULearn Sync",
@@ -286,42 +170,22 @@
       "repository_url": "https://github.com/Jerome-Group/academic-os",
       "default_branch": "main",
       "head": {
-        "oid": "1240d70064a9ebf0c898c6514a81271fed003b48",
-        "committed_at": "2026-12-10T08:57:20Z",
-        "url": "https://github.com/Jerome-Group/academic-os/commit/1240d70064a9ebf0c898c6514a81271fed003b48"
+        "oid": "0ae641cabeee6b66d5ee896e187acb7c44dbbba1",
+        "committed_at": "2026-12-11T09:20:18Z",
+        "url": "https://github.com/Jerome-Group/academic-os/commit/0ae641cabeee6b66d5ee896e187acb7c44dbbba1"
       },
       "release": null,
       "language_bytes": {
-        "TypeScript": 8225341,
-        "JavaScript": 1782001,
+        "TypeScript": 8226231,
+        "JavaScript": 1787829,
         "TeX": 375594,
         "C++": 257780,
-        "TLA": 224213,
-        "Mermaid": 56728,
+        "TLA": 224242,
+        "Mermaid": 56844,
         "C": 35957,
-        "Python": 19692,
-        "Shell": 17740,
+        "Python": 29695,
+        "Shell": 18052,
         "Java": 1533
-      }
-    },
-    {
-      "repo": "Jerome-Group/syrax",
-      "name": "Syrax",
-      "group": "software",
-      "url": "https://github.com/Jerome-Group/syrax",
-      "summary": "My Telegram assistant, built on OpenClaw.",
-      "repository_url": "https://github.com/Jerome-Group/syrax",
-      "default_branch": "main",
-      "head": {
-        "oid": "9d17c56edaf408517abe7c50aa740b62bff8ac0e",
-        "committed_at": "2026-12-03T15:26:58Z",
-        "url": "https://github.com/Jerome-Group/syrax/commit/9d17c56edaf408517abe7c50aa740b62bff8ac0e"
-      },
-      "release": null,
-      "language_bytes": {
-        "TypeScript": 652436,
-        "Python": 227818,
-        "Shell": 13389
       }
     },
     {
@@ -379,458 +243,6 @@
       "sha256": "e891733e8327cf99f3c36ab0b834ca587217b7b0769f4c1b41e7ecc592d7afb4"
     },
     "repositories": [
-      {
-        "repo": "Jerome-Group/algebra",
-        "head": "7e5af5e955c5220d61c28f0e3dc4ff424e20cc29",
-        "source_url": "https://codeload.github.com/Jerome-Group/algebra/tar.gz/7e5af5e955c5220d61c28f0e3dc4ff424e20cc29",
-        "archive_files": 429,
-        "skipped_links": 0,
-        "uncounted_files": 11,
-        "by_language": {
-          "JSON": {
-            "files": 29,
-            "code": 164401,
-            "comment": 0,
-            "blank": 0
-          },
-          "TypeScript": {
-            "files": 204,
-            "code": 77387,
-            "comment": 17,
-            "blank": 860
-          },
-          "JavaScript": {
-            "files": 109,
-            "code": 22196,
-            "comment": 49,
-            "blank": 577
-          },
-          "CSS": {
-            "files": 7,
-            "code": 5334,
-            "comment": 5,
-            "blank": 19
-          },
-          "Markdown": {
-            "files": 50,
-            "code": 3553,
-            "comment": 0,
-            "blank": 1039
-          },
-          "Bourne Shell": {
-            "files": 4,
-            "code": 289,
-            "comment": 7,
-            "blank": 36
-          },
-          "CSV": {
-            "files": 4,
-            "code": 188,
-            "comment": 0,
-            "blank": 0
-          },
-          "YAML": {
-            "files": 2,
-            "code": 136,
-            "comment": 3,
-            "blank": 6
-          },
-          "TLA+": {
-            "files": 1,
-            "code": 123,
-            "comment": 9,
-            "blank": 20
-          },
-          "C": {
-            "files": 1,
-            "code": 53,
-            "comment": 0,
-            "blank": 1
-          },
-          "SQL": {
-            "files": 2,
-            "code": 28,
-            "comment": 2,
-            "blank": 0
-          },
-          "INI": {
-            "files": 1,
-            "code": 18,
-            "comment": 0,
-            "blank": 4
-          },
-          "SVG": {
-            "files": 4,
-            "code": 4,
-            "comment": 0,
-            "blank": 0
-          }
-        },
-        "totals": {
-          "files": 418,
-          "code": 273710,
-          "comment": 92,
-          "blank": 2562
-        }
-      },
-      {
-        "repo": "Jerome-Group/calculus",
-        "head": "8e1fa0cae8742753a8ecd746e4a0540e9d90759d",
-        "source_url": "https://codeload.github.com/Jerome-Group/calculus/tar.gz/8e1fa0cae8742753a8ecd746e4a0540e9d90759d",
-        "archive_files": 474,
-        "skipped_links": 0,
-        "uncounted_files": 118,
-        "by_language": {
-          "JSON": {
-            "files": 28,
-            "code": 135682,
-            "comment": 0,
-            "blank": 0
-          },
-          "JavaScript": {
-            "files": 131,
-            "code": 33352,
-            "comment": 91,
-            "blank": 872
-          },
-          "TypeScript": {
-            "files": 121,
-            "code": 19156,
-            "comment": 29,
-            "blank": 317
-          },
-          "CSS": {
-            "files": 2,
-            "code": 3919,
-            "comment": 1,
-            "blank": 14
-          },
-          "Markdown": {
-            "files": 58,
-            "code": 2703,
-            "comment": 0,
-            "blank": 1510
-          },
-          "Bourne Shell": {
-            "files": 4,
-            "code": 291,
-            "comment": 7,
-            "blank": 36
-          },
-          "TLA+": {
-            "files": 2,
-            "code": 242,
-            "comment": 0,
-            "blank": 31
-          },
-          "YAML": {
-            "files": 3,
-            "code": 126,
-            "comment": 4,
-            "blank": 10
-          },
-          "Text": {
-            "files": 1,
-            "code": 75,
-            "comment": 0,
-            "blank": 18
-          },
-          "INI": {
-            "files": 1,
-            "code": 18,
-            "comment": 0,
-            "blank": 4
-          },
-          "SQL": {
-            "files": 1,
-            "code": 9,
-            "comment": 0,
-            "blank": 0
-          },
-          "SVG": {
-            "files": 4,
-            "code": 4,
-            "comment": 0,
-            "blank": 0
-          }
-        },
-        "totals": {
-          "files": 356,
-          "code": 195577,
-          "comment": 132,
-          "blank": 2812
-        }
-      },
-      {
-        "repo": "jerome-queck/probability",
-        "head": "7473d4e60f1bcf6d165b9ac4f2461f419b3102a9",
-        "source_url": "https://codeload.github.com/jerome-queck/probability/tar.gz/7473d4e60f1bcf6d165b9ac4f2461f419b3102a9",
-        "archive_files": 244,
-        "skipped_links": 1,
-        "uncounted_files": 109,
-        "by_language": {
-          "JSON": {
-            "files": 23,
-            "code": 10148,
-            "comment": 0,
-            "blank": 0
-          },
-          "JavaScript": {
-            "files": 31,
-            "code": 9217,
-            "comment": 69,
-            "blank": 199
-          },
-          "TypeScript": {
-            "files": 44,
-            "code": 7843,
-            "comment": 57,
-            "blank": 293
-          },
-          "CSS": {
-            "files": 1,
-            "code": 2399,
-            "comment": 11,
-            "blank": 13
-          },
-          "Markdown": {
-            "files": 27,
-            "code": 759,
-            "comment": 5,
-            "blank": 341
-          },
-          "TLA+": {
-            "files": 2,
-            "code": 171,
-            "comment": 0,
-            "blank": 22
-          },
-          "YAML": {
-            "files": 3,
-            "code": 76,
-            "comment": 7,
-            "blank": 6
-          },
-          "INI": {
-            "files": 1,
-            "code": 18,
-            "comment": 0,
-            "blank": 4
-          },
-          "SQL": {
-            "files": 1,
-            "code": 14,
-            "comment": 0,
-            "blank": 0
-          },
-          "Text": {
-            "files": 1,
-            "code": 2,
-            "comment": 0,
-            "blank": 0
-          },
-          "SVG": {
-            "files": 1,
-            "code": 1,
-            "comment": 0,
-            "blank": 0
-          }
-        },
-        "totals": {
-          "files": 135,
-          "code": 30648,
-          "comment": 149,
-          "blank": 878
-        }
-      },
-      {
-        "repo": "Jerome-Group/numbertheory",
-        "head": "082d86c741bbe8134f6e33900c27f0ccc92fe99e",
-        "source_url": "https://codeload.github.com/Jerome-Group/numbertheory/tar.gz/082d86c741bbe8134f6e33900c27f0ccc92fe99e",
-        "archive_files": 213,
-        "skipped_links": 0,
-        "uncounted_files": 6,
-        "by_language": {
-          "TypeScript": {
-            "files": 94,
-            "code": 16052,
-            "comment": 15,
-            "blank": 340
-          },
-          "JavaScript": {
-            "files": 43,
-            "code": 14122,
-            "comment": 3,
-            "blank": 214
-          },
-          "JSON": {
-            "files": 27,
-            "code": 13785,
-            "comment": 0,
-            "blank": 0
-          },
-          "CSS": {
-            "files": 8,
-            "code": 5551,
-            "comment": 1,
-            "blank": 98
-          },
-          "Markdown": {
-            "files": 28,
-            "code": 860,
-            "comment": 0,
-            "blank": 357
-          },
-          "YAML": {
-            "files": 2,
-            "code": 227,
-            "comment": 3,
-            "blank": 15
-          },
-          "TLA+": {
-            "files": 1,
-            "code": 116,
-            "comment": 0,
-            "blank": 21
-          },
-          "Bourne Shell": {
-            "files": 1,
-            "code": 40,
-            "comment": 0,
-            "blank": 3
-          },
-          "INI": {
-            "files": 1,
-            "code": 18,
-            "comment": 0,
-            "blank": 4
-          },
-          "SQL": {
-            "files": 1,
-            "code": 7,
-            "comment": 0,
-            "blank": 0
-          },
-          "SVG": {
-            "files": 1,
-            "code": 1,
-            "comment": 0,
-            "blank": 0
-          }
-        },
-        "totals": {
-          "files": 207,
-          "code": 50779,
-          "comment": 22,
-          "blank": 1052
-        }
-      },
-      {
-        "repo": "Jerome-Group/calculator",
-        "head": "e244e4ebaee6a3bd61bd5fec39e2bea51d4f3da2",
-        "source_url": "https://codeload.github.com/Jerome-Group/calculator/tar.gz/e244e4ebaee6a3bd61bd5fec39e2bea51d4f3da2",
-        "archive_files": 262,
-        "skipped_links": 0,
-        "uncounted_files": 38,
-        "by_language": {
-          "JSON": {
-            "files": 22,
-            "code": 47439,
-            "comment": 0,
-            "blank": 0
-          },
-          "JavaScript": {
-            "files": 69,
-            "code": 22420,
-            "comment": 71,
-            "blank": 194
-          },
-          "TypeScript": {
-            "files": 62,
-            "code": 16748,
-            "comment": 35,
-            "blank": 177
-          },
-          "YAML": {
-            "files": 4,
-            "code": 6851,
-            "comment": 6,
-            "blank": 1503
-          },
-          "Text": {
-            "files": 11,
-            "code": 2907,
-            "comment": 0,
-            "blank": 743
-          },
-          "Python": {
-            "files": 13,
-            "code": 2723,
-            "comment": 100,
-            "blank": 84
-          },
-          "CSS": {
-            "files": 3,
-            "code": 2577,
-            "comment": 10,
-            "blank": 30
-          },
-          "Markdown": {
-            "files": 25,
-            "code": 714,
-            "comment": 0,
-            "blank": 362
-          },
-          "Bourne Shell": {
-            "files": 5,
-            "code": 458,
-            "comment": 24,
-            "blank": 48
-          },
-          "diff": {
-            "files": 2,
-            "code": 302,
-            "comment": 254,
-            "blank": 6
-          },
-          "TLA+": {
-            "files": 1,
-            "code": 91,
-            "comment": 0,
-            "blank": 0
-          },
-          "HTML": {
-            "files": 1,
-            "code": 77,
-            "comment": 0,
-            "blank": 8
-          },
-          "INI": {
-            "files": 1,
-            "code": 18,
-            "comment": 0,
-            "blank": 4
-          },
-          "SQL": {
-            "files": 1,
-            "code": 6,
-            "comment": 0,
-            "blank": 0
-          },
-          "SVG": {
-            "files": 4,
-            "code": 4,
-            "comment": 0,
-            "blank": 0
-          }
-        },
-        "totals": {
-          "files": 224,
-          "code": 103335,
-          "comment": 500,
-          "blank": 3159
-        }
-      },
       {
         "repo": "Jerome-Group/ntulearn",
         "head": "7c90a45dca3bdff3393724a06ddbe9249918c822",
@@ -897,35 +309,35 @@
       },
       {
         "repo": "Jerome-Group/academic-os",
-        "head": "1240d70064a9ebf0c898c6514a81271fed003b48",
-        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/1240d70064a9ebf0c898c6514a81271fed003b48",
-        "archive_files": 1828,
+        "head": "0ae641cabeee6b66d5ee896e187acb7c44dbbba1",
+        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/0ae641cabeee6b66d5ee896e187acb7c44dbbba1",
+        "archive_files": 1836,
         "skipped_links": 0,
-        "uncounted_files": 319,
+        "uncounted_files": 322,
         "by_language": {
           "TypeScript": {
             "files": 1035,
-            "code": 247792,
+            "code": 247818,
             "comment": 2348,
             "blank": 8270
           },
           "JavaScript": {
-            "files": 128,
-            "code": 44631,
+            "files": 129,
+            "code": 44839,
             "comment": 930,
-            "blank": 721
+            "blank": 725
           },
           "JSON": {
-            "files": 73,
-            "code": 31279,
+            "files": 75,
+            "code": 32754,
             "comment": 0,
             "blank": 0
           },
           "Markdown": {
             "files": 134,
-            "code": 11702,
+            "code": 11727,
             "comment": 0,
-            "blank": 2963
+            "blank": 2968
           },
           "C++": {
             "files": 10,
@@ -951,23 +363,23 @@
             "comment": 1,
             "blank": 22
           },
+          "Python": {
+            "files": 6,
+            "code": 601,
+            "comment": 5,
+            "blank": 93
+          },
           "C/C++ Header": {
             "files": 5,
             "code": 479,
             "comment": 3,
             "blank": 15
           },
-          "Python": {
-            "files": 5,
-            "code": 418,
-            "comment": 4,
-            "blank": 72
-          },
           "Bourne Shell": {
-            "files": 2,
-            "code": 321,
+            "files": 3,
+            "code": 329,
             "comment": 34,
-            "blank": 45
+            "blank": 46
           },
           "zsh": {
             "files": 2,
@@ -1001,86 +413,10 @@
           }
         },
         "totals": {
-          "files": 1509,
-          "code": 348983,
-          "comment": 3443,
-          "blank": 12923
-        }
-      },
-      {
-        "repo": "Jerome-Group/syrax",
-        "head": "9d17c56edaf408517abe7c50aa740b62bff8ac0e",
-        "source_url": "https://codeload.github.com/Jerome-Group/syrax/tar.gz/9d17c56edaf408517abe7c50aa740b62bff8ac0e",
-        "archive_files": 206,
-        "skipped_links": 0,
-        "uncounted_files": 3,
-        "by_language": {
-          "TypeScript": {
-            "files": 115,
-            "code": 11971,
-            "comment": 2436,
-            "blank": 1682
-          },
-          "JSON": {
-            "files": 8,
-            "code": 5601,
-            "comment": 0,
-            "blank": 0
-          },
-          "Python": {
-            "files": 40,
-            "code": 3640,
-            "comment": 836,
-            "blank": 1195
-          },
-          "Markdown": {
-            "files": 21,
-            "code": 3451,
-            "comment": 0,
-            "blank": 791
-          },
-          "Bourne Shell": {
-            "files": 5,
-            "code": 284,
-            "comment": 39,
-            "blank": 56
-          },
-          "XML": {
-            "files": 7,
-            "code": 237,
-            "comment": 0,
-            "blank": 22
-          },
-          "Text": {
-            "files": 2,
-            "code": 92,
-            "comment": 0,
-            "blank": 0
-          },
-          "YAML": {
-            "files": 2,
-            "code": 81,
-            "comment": 17,
-            "blank": 15
-          },
-          "TOML": {
-            "files": 2,
-            "code": 63,
-            "comment": 64,
-            "blank": 13
-          },
-          "INI": {
-            "files": 1,
-            "code": 18,
-            "comment": 0,
-            "blank": 4
-          }
-        },
-        "totals": {
-          "files": 203,
-          "code": 25438,
-          "comment": 3392,
-          "blank": 3778
+          "files": 1514,
+          "code": 350908,
+          "comment": 3444,
+          "blank": 12954
         }
       },
       {
@@ -1144,16 +480,16 @@
     ],
     "by_language": {
       "Bourne Shell": {
-        "files": 22,
-        "code": 1723,
-        "comment": 111,
-        "blank": 227
+        "files": 4,
+        "code": 369,
+        "comment": 34,
+        "blank": 49
       },
       "C": {
-        "files": 5,
-        "code": 731,
+        "files": 4,
+        "code": 678,
         "comment": 1,
-        "blank": 23
+        "blank": 22
       },
       "C++": {
         "files": 10,
@@ -1167,33 +503,15 @@
         "comment": 3,
         "blank": 15
       },
-      "CSS": {
-        "files": 21,
-        "code": 19780,
-        "comment": 28,
-        "blank": 174
-      },
-      "CSV": {
-        "files": 4,
-        "code": 188,
-        "comment": 0,
-        "blank": 0
-      },
-      "HTML": {
-        "files": 1,
-        "code": 77,
+      "INI": {
+        "files": 2,
+        "code": 36,
         "comment": 0,
         "blank": 8
       },
-      "INI": {
-        "files": 8,
-        "code": 144,
-        "comment": 0,
-        "blank": 32
-      },
       "JSON": {
-        "files": 250,
-        "code": 424326,
+        "files": 115,
+        "code": 48745,
         "comment": 0,
         "blank": 0
       },
@@ -1204,46 +522,34 @@
         "blank": 1
       },
       "JavaScript": {
-        "files": 799,
-        "code": 186901,
-        "comment": 1735,
-        "blank": 4585
+        "files": 417,
+        "code": 85802,
+        "comment": 1452,
+        "blank": 2533
       },
       "Markdown": {
-        "files": 434,
-        "code": 27860,
-        "comment": 5,
-        "blank": 9522
+        "files": 225,
+        "code": 15845,
+        "comment": 0,
+        "blank": 5127
       },
       "Python": {
-        "files": 58,
-        "code": 6781,
-        "comment": 940,
-        "blank": 1351
-      },
-      "SQL": {
         "files": 6,
-        "code": 64,
-        "comment": 2,
-        "blank": 0
-      },
-      "SVG": {
-        "files": 14,
-        "code": 14,
-        "comment": 0,
-        "blank": 0
+        "code": 601,
+        "comment": 5,
+        "blank": 93
       },
       "TLA+": {
-        "files": 93,
-        "code": 5583,
-        "comment": 9,
-        "blank": 746
+        "files": 86,
+        "code": 4840,
+        "comment": 0,
+        "blank": 652
       },
       "TOML": {
-        "files": 3,
-        "code": 68,
-        "comment": 64,
-        "blank": 14
+        "files": 1,
+        "code": 5,
+        "comment": 0,
+        "blank": 1
       },
       "TeX": {
         "files": 26,
@@ -1252,34 +558,28 @@
         "blank": 130
       },
       "Text": {
-        "files": 17,
-        "code": 3179,
+        "files": 2,
+        "code": 103,
         "comment": 0,
-        "blank": 769
+        "blank": 8
       },
       "TypeScript": {
-        "files": 1675,
-        "code": 396949,
-        "comment": 4937,
-        "blank": 11939
+        "files": 1035,
+        "code": 247818,
+        "comment": 2348,
+        "blank": 8270
       },
       "XML": {
-        "files": 8,
-        "code": 264,
+        "files": 1,
+        "code": 27,
         "comment": 0,
-        "blank": 22
+        "blank": 0
       },
       "YAML": {
-        "files": 24,
-        "code": 7701,
-        "comment": 47,
-        "blank": 1574
-      },
-      "diff": {
-        "files": 2,
-        "code": 302,
-        "comment": 254,
-        "blank": 6
+        "files": 8,
+        "code": 204,
+        "comment": 7,
+        "blank": 19
       },
       "zsh": {
         "files": 2,
@@ -1289,28 +589,28 @@
       }
     },
     "totals": {
-      "files": 3488,
-      "code": 1090480,
-      "comment": 8259,
-      "blank": 31198
+      "files": 1950,
+      "code": 412918,
+      "comment": 3973,
+      "blank": 16988
     }
   },
   "recent_events": [
     {
-      "url": "https://github.com/Jerome-Group/academic-os/issues/847",
-      "title": "Migrate Research project metadata to JSON and support optional NTULearn imports",
-      "repo": "Jerome-Group/academic-os",
-      "number": 847,
-      "date": "2026-12-10",
-      "action": "closed"
+      "url": "https://github.com/jerome-queck/jerome-queck/issues/18",
+      "title": "Retire Emmy from the personal profile",
+      "repo": "jerome-queck/jerome-queck",
+      "number": 18,
+      "date": "2026-12-11",
+      "action": "opened"
     },
     {
-      "url": "https://github.com/Jerome-Group/academic-os/pull/848",
-      "title": "Select JSON Research metadata and support optional NTULearn imports",
-      "repo": "Jerome-Group/academic-os",
-      "number": 848,
-      "date": "2026-12-10",
-      "action": "opened"
+      "url": "https://github.com/jerome-queck/jerome-queck/issues/16",
+      "title": "Retire six personal profile showcases",
+      "repo": "jerome-queck/jerome-queck",
+      "number": 16,
+      "date": "2026-12-11",
+      "action": "closed"
     }
   ],
   "upstream_prs": [

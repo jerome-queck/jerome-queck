@@ -13,24 +13,26 @@ class CanonicalRooms(unittest.TestCase):
     def test_catalogue_names_and_urls_reach_rooms_without_changing_captions(self):
         path = ART.parents[1] / "data/projects.json"
         catalogue = json.loads(path.read_text())
-        emmy = next(row for row in catalogue if row["repo"] == "jerome-queck/emmy")
-        emmy["name"] = "Emmy renamed"
-        emmy["url"] = "https://github.com/jerome-queck/emmy#readme"
-        emmy["summary"] = "A longer native description."
+        academic_os = next(
+            row for row in catalogue if row["repo"] == "Jerome-Group/academic-os"
+        )
+        academic_os["name"] = "Academic OS renamed"
+        academic_os["url"] = "https://github.com/Jerome-Group/academic-os#readme"
+        academic_os["summary"] = "A longer native description."
         catalogue.reverse()
         with tempfile.TemporaryDirectory() as directory:
             changed = Path(directory) / "projects.json"
             changed.write_text(json.dumps(catalogue))
             rooms = load_room_projects(changed)
-        self.assertEqual([row[0] for row in rooms], ["ntulearn", "academic-os", "emmy"])
+        self.assertEqual([row[0] for row in rooms], ["ntulearn", "academic-os"])
         self.assertEqual(
             rooms[-1],
             (
-                "emmy",
-                "Emmy renamed",
-                "ChatGPT Dot operating kit.",
-                "https://github.com/jerome-queck/emmy#readme",
-                4,
+                "academic-os",
+                "Academic OS renamed",
+                "Sources, tasks and freshness.",
+                "https://github.com/Jerome-Group/academic-os#readme",
+                2,
             ),
         )
         self.assertEqual(len(rooms), len(catalogue))
@@ -57,7 +59,7 @@ class LinkedRooms(unittest.TestCase):
                 views = {
                     node.get("id") for node in root.iter() if node.tag.endswith("view")
                 }
-                self.assertEqual(views, {"hero", "ntulearn", "academic-os", "emmy"})
+                self.assertEqual(views, {"hero", "ntulearn", "academic-os"})
 
     def test_mobile_descriptions_fit_at_least_23_source_pixels(self):
         import re
@@ -70,7 +72,7 @@ class LinkedRooms(unittest.TestCase):
         units = face("body")[0]["head"].unitsPerEm
         for _, _, description, _, row in PROJECTS:
             top = row * 155
-            line_length = 17 if row == 4 else 23
+            line_length = 23
             self.assertLessEqual(len(wrap(description, line_length)), 2)
             for line in wrap(description, line_length):
                 matches = [
@@ -105,7 +107,7 @@ class LinkedRooms(unittest.TestCase):
         units = face("body")[0]["head"].unitsPerEm
         for _, _, description, _, row in PROJECTS:
             top = row * 135
-            for line in wrap(description, 17 if row == 4 else 40):
+            for line in wrap(description, 40):
                 matches = [
                     n
                     for n in groups

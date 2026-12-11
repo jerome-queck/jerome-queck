@@ -1,5 +1,4 @@
 [
   {"repo":"Jerome-Group/ntulearn","name":"NTULearn Sync","group":"software","url":"https://github.com/Jerome-Group/ntulearn","summary":"Turns course pages and announcements into Markdown and saves attachments in their original formats."},
-  {"repo":"Jerome-Group/academic-os","name":"Academic OS","group":"software","url":"https://github.com/Jerome-Group/academic-os","summary":"Checks source structure, freshness and missing material alongside tasks and calendars."},
-  {"repo":"jerome-queck/emmy","name":"Emmy","group":"software","url":"https://github.com/jerome-queck/emmy","summary":"My operating kit for ChatGPT Dot."}
+  {"repo":"Jerome-Group/academic-os","name":"Academic OS","group":"software","url":"https://github.com/Jerome-Group/academic-os","summary":"Checks source structure, freshness and missing material alongside tasks and calendars."}
 ]

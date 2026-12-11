@@ -2,7 +2,6 @@
 <picture><source media="(prefers-reduced-motion: reduce) and (min-width: 601px)" srcset="assets/pixel-world/full-wide-still.svg#hero"><source media="(prefers-reduced-motion: reduce)" srcset="assets/pixel-world/full-mobile-still.svg#hero"><source media="(min-width: 601px)" srcset="assets/pixel-world/full-wide-ambient.svg#hero"><img align="top" width="100%" src="assets/pixel-world/full-mobile-ambient.svg#hero" alt="Jerome Queck. A midnight workshop. Things I make."></picture><br>
 <a href="https://github.com/Jerome-Group/ntulearn"><picture><source media="(prefers-reduced-motion: reduce) and (min-width: 601px)" srcset="assets/pixel-world/full-wide-still.svg#ntulearn"><source media="(prefers-reduced-motion: reduce)" srcset="assets/pixel-world/full-mobile-still.svg#ntulearn"><source media="(min-width: 601px)" srcset="assets/pixel-world/full-wide-ambient.svg#ntulearn"><img align="top" width="100%" src="assets/pixel-world/full-mobile-ambient.svg#ntulearn" alt="NTULearn Sync. Course pages and original attachments."></picture></a><br>
 <a href="https://github.com/Jerome-Group/academic-os"><picture><source media="(prefers-reduced-motion: reduce) and (min-width: 601px)" srcset="assets/pixel-world/full-wide-still.svg#academic-os"><source media="(prefers-reduced-motion: reduce)" srcset="assets/pixel-world/full-mobile-still.svg#academic-os"><source media="(min-width: 601px)" srcset="assets/pixel-world/full-wide-ambient.svg#academic-os"><img align="top" width="100%" src="assets/pixel-world/full-mobile-ambient.svg#academic-os" alt="Academic OS. Sources, tasks and freshness."></picture></a><br>
-<a href="https://github.com/jerome-queck/emmy"><picture><source media="(prefers-reduced-motion: reduce) and (min-width: 601px)" srcset="assets/pixel-world/full-wide-still.svg#emmy"><source media="(prefers-reduced-motion: reduce)" srcset="assets/pixel-world/full-mobile-still.svg#emmy"><source media="(min-width: 601px)" srcset="assets/pixel-world/full-wide-ambient.svg#emmy"><img align="top" width="100%" src="assets/pixel-world/full-mobile-ambient.svg#emmy" alt="Emmy. ChatGPT Dot operating kit."></picture></a><br>
 <picture><source media="(prefers-reduced-motion: reduce) and (min-width: 601px)" srcset="https://raw.githubusercontent.com/jerome-queck/jerome-queck/profile-data/world-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/jerome-queck/jerome-queck/profile-data/world-mobile-still.svg"><source media="(min-width: 601px)" srcset="https://raw.githubusercontent.com/jerome-queck/jerome-queck/profile-data/world.svg"><img align="top" width="100%" src="https://raw.githubusercontent.com/jerome-queck/jerome-queck/profile-data/world-mobile.svg" alt="Public GitHub records. Exact values, definitions and sources follow."></picture>
 </p>
 
@@ -14,7 +13,6 @@
 
 - **[NTULearn Sync](https://github.com/Jerome-Group/ntulearn)** — Course pages and original attachments.
 - **[Academic OS](https://github.com/Jerome-Group/academic-os)** — Sources, tasks and freshness.
-- **[Emmy](https://github.com/jerome-queck/emmy)** — ChatGPT Dot operating kit.
 
 ## Open-source contributions
 

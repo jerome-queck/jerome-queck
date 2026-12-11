@@ -65,15 +65,16 @@ class RepoPulseTests(unittest.TestCase):
         self.project = self.projects[0]
 
     def test_catalogue_and_invalid_variants(self):
-        self.assertEqual(len(self.projects), 3)
+        self.assertEqual(len(self.projects), 2)
         self.assertEqual(
             {row["repo"] for row in self.projects},
-            {"Jerome-Group/ntulearn", "Jerome-Group/academic-os", "jerome-queck/emmy"},
+            {"Jerome-Group/ntulearn", "Jerome-Group/academic-os"},
         )
         for invalid in (
             "Jerome-Group/clarifold",
             "other/project",
             "jerome-group/ALGEBRA",
+            "JEROME-QUECK/EMMY",
             "Jerome-Group/a/b",
             self.projects[1]["repo"],
         ):

@@ -226,7 +226,7 @@ async function run(config) {
           const geometry = canvasRows(canvasImages, after.canvas);
           write(`${name}-canvas.json`, geometry);
           geometry.errors.forEach(error => fail('canvas-geometry', `${name}: ${error}`));
-          if (canvasImages.length !== projects.length + 2 || geometry.rows.length !== canvasImages.length) fail('canvas-contract', `${name}: expected hero, three full-width projects, data world`);
+          if (canvasImages.length !== projects.length + 2 || geometry.rows.length !== canvasImages.length) fail('canvas-contract', `${name}: expected hero, two full-width projects, data world`);
           if (size === 'mobile') for (const image of canvasImages.filter(image => image.href)) {
             if (!image.hitArea || image.hitArea.height < 44 || image.hitArea.width < 44) fail('mobile-hit-area', `${name}: image link smaller than 44 CSS pixels ${image.alt}`);
           }

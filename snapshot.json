@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-12-11T16:30:56.848447+00:00",
-  "observed_to": "2026-12-11T16:31:49.289006+00:00",
-  "updated": "11 Dec 2026 16:31 UTC",
+  "observed_from": "2026-12-12T15:41:22.489364+00:00",
+  "observed_to": "2026-12-12T15:42:07.758734+00:00",
+  "updated": "12 Dec 2026 15:42 UTC",
   "counts": [
-    688,
-    668,
-    588
+    701,
+    682,
+    589
   ],
   "calendar_start": "2026-07-01",
-  "calendar_end": "2026-12-11",
+  "calendar_end": "2026-12-12",
   "calendar_days": {
     "2026-07-26": 25,
     "2026-07-25": 72,
@@ -60,7 +60,6 @@
     "2026-08-31": 6,
     "2026-08-27": 3,
     "2026-08-26": 11,
-    "2026-09-02": 3,
     "2026-08-29": 3,
     "2026-10-18": 10,
     "2026-10-10": 8,
@@ -86,7 +85,8 @@
     "2026-11-07": 3,
     "2026-11-02": 5,
     "2026-10-31": 29,
-    "2026-12-11": 13,
+    "2026-12-12": 27,
+    "2026-12-11": 14,
     "2026-12-10": 3,
     "2026-12-05": 1,
     "2026-12-04": 22,
@@ -116,18 +116,19 @@
     "2026-09-05": 3,
     "2026-09-04": 1,
     "2026-09-03": 1,
-    "2026-09-01": 3,
+    "2026-09-02": 1,
+    "2026-09-01": 2,
     "2026-08-30": 4,
     "2026-08-28": 1,
     "2026-07-24": 37,
     "2026-11-11": 1
   },
   "calendar_kinds": {
-    "commits": 899,
+    "commits": 912,
     "issues": 751,
-    "pull_requests": 688,
+    "pull_requests": 701,
     "reviews": 11,
-    "repositories": 9
+    "repositories": 8
   },
   "merge_months": {
     "2026-07": 17,
@@ -135,7 +136,7 @@
     "2026-09": 133,
     "2026-10": 152,
     "2026-11": 107,
-    "2026-12": 106
+    "2026-12": 120
   },
   "projects": [
     {
@@ -147,15 +148,18 @@
       "repository_url": "https://github.com/Jerome-Group/ntulearn",
       "default_branch": "main",
       "head": {
-        "oid": "7c90a45dca3bdff3393724a06ddbe9249918c822",
-        "committed_at": "2026-12-03T15:27:21Z",
-        "url": "https://github.com/Jerome-Group/ntulearn/commit/7c90a45dca3bdff3393724a06ddbe9249918c822"
+        "oid": "7d1b8dbe593e2470dc11fa007fe40d8a5706a430",
+        "committed_at": "2026-12-12T12:19:38Z",
+        "url": "https://github.com/Jerome-Group/ntulearn/commit/7d1b8dbe593e2470dc11fa007fe40d8a5706a430"
       },
       "release": null,
       "language_bytes": {
-        "JavaScript": 704422,
+        "TypeScript": 180412,
+        "Python": 4182,
         "TLA": 3644,
-        "Shell": 1403
+        "Shell": 1477,
+        "Mermaid": 575,
+        "JavaScript": 19
       }
     },
     {
@@ -167,22 +171,19 @@
       "repository_url": "https://github.com/Jerome-Group/academic-os",
       "default_branch": "main",
       "head": {
-        "oid": "0ae641cabeee6b66d5ee896e187acb7c44dbbba1",
-        "committed_at": "2026-12-11T09:20:18Z",
-        "url": "https://github.com/Jerome-Group/academic-os/commit/0ae641cabeee6b66d5ee896e187acb7c44dbbba1"
+        "oid": "11953a8c37cc0e16ca00128ad258ad4430be5e61",
+        "committed_at": "2026-12-12T12:44:05Z",
+        "url": "https://github.com/Jerome-Group/academic-os/commit/11953a8c37cc0e16ca00128ad258ad4430be5e61"
       },
       "release": null,
       "language_bytes": {
-        "TypeScript": 8226231,
-        "JavaScript": 1787829,
+        "TypeScript": 3921147,
+        "JavaScript": 508816,
         "TeX": 375594,
-        "C++": 257780,
-        "TLA": 224242,
-        "Mermaid": 56844,
-        "C": 35957,
-        "Python": 29695,
-        "Shell": 18052,
-        "Java": 1533
+        "Python": 68238,
+        "TLA": 38420,
+        "Mermaid": 18093,
+        "Shell": 11096
       }
     }
   ],
@@ -222,29 +223,35 @@
     "repositories": [
       {
         "repo": "Jerome-Group/ntulearn",
-        "head": "7c90a45dca3bdff3393724a06ddbe9249918c822",
-        "source_url": "https://codeload.github.com/Jerome-Group/ntulearn/tar.gz/7c90a45dca3bdff3393724a06ddbe9249918c822",
-        "archive_files": 140,
+        "head": "7d1b8dbe593e2470dc11fa007fe40d8a5706a430",
+        "source_url": "https://codeload.github.com/Jerome-Group/ntulearn/tar.gz/7d1b8dbe593e2470dc11fa007fe40d8a5706a430",
+        "archive_files": 78,
         "skipped_links": 0,
-        "uncounted_files": 6,
+        "uncounted_files": 9,
         "by_language": {
-          "JavaScript": {
-            "files": 99,
-            "code": 16866,
-            "comment": 520,
-            "blank": 1077
-          },
-          "Markdown": {
-            "files": 22,
-            "code": 1421,
-            "comment": 0,
-            "blank": 385
+          "TypeScript": {
+            "files": 32,
+            "code": 4733,
+            "comment": 14,
+            "blank": 263
           },
           "JSON": {
-            "files": 7,
-            "code": 1194,
+            "files": 8,
+            "code": 678,
             "comment": 0,
             "blank": 0
+          },
+          "Markdown": {
+            "files": 17,
+            "code": 563,
+            "comment": 11,
+            "blank": 180
+          },
+          "Python": {
+            "files": 1,
+            "code": 79,
+            "comment": 1,
+            "blank": 20
           },
           "TLA+": {
             "files": 1,
@@ -254,13 +261,13 @@
           },
           "YAML": {
             "files": 2,
-            "code": 71,
-            "comment": 7,
-            "blank": 12
+            "code": 75,
+            "comment": 0,
+            "blank": 9
           },
           "Bourne Shell": {
-            "files": 1,
-            "code": 40,
+            "files": 2,
+            "code": 44,
             "comment": 0,
             "blank": 3
           },
@@ -270,63 +277,63 @@
             "comment": 0,
             "blank": 0
           },
+          "Text": {
+            "files": 3,
+            "code": 19,
+            "comment": 0,
+            "blank": 0
+          },
           "INI": {
             "files": 1,
-            "code": 18,
+            "code": 10,
             "comment": 0,
-            "blank": 4
+            "blank": 2
+          },
+          "JavaScript": {
+            "files": 1,
+            "code": 1,
+            "comment": 0,
+            "blank": 0
           }
         },
         "totals": {
-          "files": 134,
-          "code": 19712,
-          "comment": 527,
-          "blank": 1493
+          "files": 69,
+          "code": 6304,
+          "comment": 26,
+          "blank": 489
         }
       },
       {
         "repo": "Jerome-Group/academic-os",
-        "head": "0ae641cabeee6b66d5ee896e187acb7c44dbbba1",
-        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/0ae641cabeee6b66d5ee896e187acb7c44dbbba1",
-        "archive_files": 1836,
+        "head": "11953a8c37cc0e16ca00128ad258ad4430be5e61",
+        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/11953a8c37cc0e16ca00128ad258ad4430be5e61",
+        "archive_files": 967,
         "skipped_links": 0,
-        "uncounted_files": 322,
+        "uncounted_files": 112,
         "by_language": {
           "TypeScript": {
-            "files": 1035,
-            "code": 247818,
-            "comment": 2348,
-            "blank": 8270
+            "files": 592,
+            "code": 112246,
+            "comment": 215,
+            "blank": 5043
           },
           "JavaScript": {
-            "files": 129,
-            "code": 44839,
-            "comment": 930,
-            "blank": 725
-          },
-          "JSON": {
-            "files": 75,
-            "code": 32754,
-            "comment": 0,
-            "blank": 0
+            "files": 59,
+            "code": 10206,
+            "comment": 238,
+            "blank": 259
           },
           "Markdown": {
-            "files": 134,
-            "code": 11727,
-            "comment": 0,
-            "blank": 2968
+            "files": 100,
+            "code": 6086,
+            "comment": 11,
+            "blank": 1663
           },
-          "C++": {
-            "files": 10,
-            "code": 4344,
-            "comment": 1,
-            "blank": 49
-          },
-          "TLA+": {
-            "files": 79,
-            "code": 4252,
+          "JSON": {
+            "files": 42,
+            "code": 5522,
             "comment": 0,
-            "blank": 613
+            "blank": 0
           },
           "TeX": {
             "files": 26,
@@ -334,135 +341,93 @@
             "comment": 122,
             "blank": 130
           },
-          "C": {
-            "files": 4,
-            "code": 678,
-            "comment": 1,
-            "blank": 22
-          },
           "Python": {
-            "files": 6,
-            "code": 601,
+            "files": 4,
+            "code": 1190,
             "comment": 5,
-            "blank": 93
+            "blank": 128
           },
-          "C/C++ Header": {
-            "files": 5,
-            "code": 479,
-            "comment": 3,
-            "blank": 15
+          "TLA+": {
+            "files": 23,
+            "code": 789,
+            "comment": 0,
+            "blank": 160
           },
           "Bourne Shell": {
-            "files": 3,
-            "code": 329,
-            "comment": 34,
-            "blank": 46
+            "files": 2,
+            "code": 224,
+            "comment": 0,
+            "blank": 31
           },
           "zsh": {
             "files": 2,
-            "code": 59,
+            "code": 56,
             "comment": 0,
             "blank": 11
           },
-          "Java": {
-            "files": 1,
-            "code": 36,
+          "YAML": {
+            "files": 4,
+            "code": 30,
             "comment": 0,
-            "blank": 1
-          },
-          "Text": {
-            "files": 1,
-            "code": 32,
-            "comment": 0,
-            "blank": 7
+            "blank": 0
           },
           "INI": {
             "files": 1,
             "code": 18,
             "comment": 0,
             "blank": 4
-          },
-          "YAML": {
-            "files": 3,
-            "code": 15,
-            "comment": 0,
-            "blank": 0
           }
         },
         "totals": {
-          "files": 1514,
-          "code": 350908,
-          "comment": 3444,
-          "blank": 12954
+          "files": 855,
+          "code": 139294,
+          "comment": 591,
+          "blank": 7429
         }
       }
     ],
     "by_language": {
       "Bourne Shell": {
         "files": 4,
-        "code": 369,
-        "comment": 34,
-        "blank": 49
-      },
-      "C": {
-        "files": 4,
-        "code": 678,
-        "comment": 1,
-        "blank": 22
-      },
-      "C++": {
-        "files": 10,
-        "code": 4344,
-        "comment": 1,
-        "blank": 49
-      },
-      "C/C++ Header": {
-        "files": 5,
-        "code": 479,
-        "comment": 3,
-        "blank": 15
+        "code": 268,
+        "comment": 0,
+        "blank": 34
       },
       "INI": {
         "files": 2,
-        "code": 36,
+        "code": 28,
         "comment": 0,
-        "blank": 8
+        "blank": 6
       },
       "JSON": {
-        "files": 82,
-        "code": 33948,
+        "files": 50,
+        "code": 6200,
         "comment": 0,
         "blank": 0
       },
-      "Java": {
-        "files": 1,
-        "code": 36,
-        "comment": 0,
-        "blank": 1
-      },
       "JavaScript": {
-        "files": 228,
-        "code": 61705,
-        "comment": 1450,
-        "blank": 1802
+        "files": 60,
+        "code": 10207,
+        "comment": 238,
+        "blank": 259
       },
       "Markdown": {
-        "files": 156,
-        "code": 13148,
-        "comment": 0,
-        "blank": 3353
+        "files": 117,
+        "code": 6649,
+        "comment": 22,
+        "blank": 1843
       },
       "Python": {
-        "files": 6,
-        "code": 601,
-        "comment": 5,
-        "blank": 93
+        "files": 5,
+        "code": 1269,
+        "comment": 6,
+        "blank": 148
       },
       "TLA+": {
-        "files": 80,
-        "code": 4327,
+        "files": 24,
+        "code": 864,
         "comment": 0,
-        "blank": 625
+        "blank": 172
       },
       "TeX": {
         "files": 26,
@@ -471,16 +436,16 @@
         "blank": 130
       },
       "Text": {
-        "files": 1,
-        "code": 32,
+        "files": 3,
+        "code": 19,
         "comment": 0,
-        "blank": 7
+        "blank": 0
       },
       "TypeScript": {
-        "files": 1035,
-        "code": 247818,
-        "comment": 2348,
-        "blank": 8270
+        "files": 624,
+        "code": 116979,
+        "comment": 229,
+        "blank": 5306
       },
       "XML": {
         "files": 1,
@@ -489,41 +454,41 @@
         "blank": 0
       },
       "YAML": {
-        "files": 5,
-        "code": 86,
-        "comment": 7,
-        "blank": 12
+        "files": 6,
+        "code": 105,
+        "comment": 0,
+        "blank": 9
       },
       "zsh": {
         "files": 2,
-        "code": 59,
+        "code": 56,
         "comment": 0,
         "blank": 11
       }
     },
     "totals": {
-      "files": 1648,
-      "code": 370620,
-      "comment": 3971,
-      "blank": 14447
+      "files": 924,
+      "code": 145598,
+      "comment": 617,
+      "blank": 7918
     }
   },
   "recent_events": [
     {
-      "url": "https://github.com/Jerome-Group/academic-os/pull/851",
-      "title": "Enforce Academic OS model and runtime proof",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/859",
+      "title": "Recognize confirmed exclusions in offering readiness",
       "repo": "Jerome-Group/academic-os",
-      "number": 851,
-      "date": "2026-12-11",
+      "number": 859,
+      "date": "2026-12-12",
       "action": "opened"
     },
     {
-      "url": "https://github.com/jerome-queck/jerome-queck/issues/18",
-      "title": "Retire Emmy from the personal profile",
-      "repo": "jerome-queck/jerome-queck",
-      "number": 18,
-      "date": "2026-12-11",
-      "action": "closed"
+      "url": "https://github.com/Jerome-Group/academic-os/pull/858",
+      "title": "Use one JSON manifest for cheatsheet releases",
+      "repo": "Jerome-Group/academic-os",
+      "number": 858,
+      "date": "2026-12-12",
+      "action": "opened"
     }
   ],
   "upstream_prs": [
@@ -862,7 +827,7 @@
       "deletions": 22,
       "changed_files": 8,
       "created_at": "2026-11-07T03:43:12Z",
-      "updated_at": "2026-11-18T04:59:29Z",
+      "updated_at": "2026-12-11T19:28:56Z",
       "merged_at": null,
       "closed_at": null,
       "id": "PR_kwDOQb6kR88AAAABNdS1pw",

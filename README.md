@@ -1,29 +1,29 @@
 # Public work snapshot
 
-Collected 11 Dec 2026 16:31 UTC.
+Collected 12 Dec 2026 15:42 UTC.
 
-Observation interval: 2026-12-11T16:30:56.848447+00:00 to 2026-12-11T16:31:49.289006+00:00. GitHub queries are separate observations, not a transaction at one instant. [Reproducible public input](snapshot.json).
+Observation interval: 2026-12-12T15:41:22.489364+00:00 to 2026-12-12T15:42:07.758734+00:00. GitHub queries are separate observations, not a transaction at one instant. [Reproducible public input](snapshot.json).
 
-- Authored public PRs opened, all time: 688
-- Authored public PRs merged, all time: 668
-- Distinct currently closed public issues linked to those merged PRs: 588
+- Authored public PRs opened, all time: 701
+- Authored public PRs merged, all time: 682
+- Distinct currently closed public issues linked to those merged PRs: 589
 
 Linked issues must close at or after the PR merge. This measures linked resolution, not who clicked Close or proof that a PR alone caused closure; GitHub can change links retrospectively.
 
 ## Merge cadence
 
-Authored public PRs merged by UTC calendar month, 2026-07 through 2026-12. Current month is partial through 2026-12-11. Across all public repositories, not just the selected projects.
+Authored public PRs merged by UTC calendar month, 2026-07 through 2026-12. Current month is partial through 2026-12-12. Across all public repositories, not just the selected projects.
 
 - 2026-07: 17, including 0 upstream
 - 2026-08: 153, including 1 upstream
 - 2026-09: 133, including 0 upstream
 - 2026-10: 152, including 2 upstream
 - 2026-11: 107, including 13 upstream
-- 2026-12: 106, including 0 upstream
+- 2026-12: 120, including 0 upstream
 
 ## Upstream PR records
 
-Public PRs authored by jerome-queck outside repositories owned by jerome-queck or Jerome-Group. Closed without merge is separate from merged. Open means current state, not an outcome. Observed 2026-12-11T16:31:49.289006+00:00. Search is complete within GitHub's 1000-result bound; a larger result aborts refresh.
+Public PRs authored by jerome-queck outside repositories owned by jerome-queck or Jerome-Group. Closed without merge is separate from merged. Open means current state, not an outcome. Observed 2026-12-12T15:42:07.758734+00:00. Search is complete within GitHub's 1000-result bound; a larger result aborts refresh.
 
 16 merged, 7 open, 4 closed without merge, across 4 repositories with PRs in any state.
 
@@ -38,13 +38,13 @@ Merged PR patch footprint, all time: 16 PRs, 2034 added lines, 560 deleted lines
 
 Open proposal ages count completed 24-hour periods since creation as of the observation endpoint, not review waiting time.
 
-- [vorssaint/vorssaint-utils#3734](https://github.com/vorssaint/vorssaint-utils/pull/3734): 41 completed days open
-- [openclaw/openclaw#189881](https://github.com/openclaw/openclaw/pull/189881): 40 completed days open
-- [openclaw/openclaw#190269](https://github.com/openclaw/openclaw/pull/190269): 40 completed days open
-- [openclaw/openclaw#190799](https://github.com/openclaw/openclaw/pull/190799): 39 completed days open
-- [openclaw/openclaw#193128](https://github.com/openclaw/openclaw/pull/193128): 36 completed days open
-- [openclaw/openclaw#194440](https://github.com/openclaw/openclaw/pull/194440): 34 completed days open
-- [openclaw/openclaw#196719](https://github.com/openclaw/openclaw/pull/196719): 31 completed days open
+- [vorssaint/vorssaint-utils#3734](https://github.com/vorssaint/vorssaint-utils/pull/3734): 42 completed days open
+- [openclaw/openclaw#189881](https://github.com/openclaw/openclaw/pull/189881): 41 completed days open
+- [openclaw/openclaw#190269](https://github.com/openclaw/openclaw/pull/190269): 41 completed days open
+- [openclaw/openclaw#190799](https://github.com/openclaw/openclaw/pull/190799): 40 completed days open
+- [openclaw/openclaw#193128](https://github.com/openclaw/openclaw/pull/193128): 37 completed days open
+- [openclaw/openclaw#194440](https://github.com/openclaw/openclaw/pull/194440): 35 completed days open
+- [openclaw/openclaw#196719](https://github.com/openclaw/openclaw/pull/196719): 32 completed days open
 
 - **MERGED** · [freeCodeCamp/freeCodeCamp#71474: fix(curriculum): align callback review definitions](https://github.com/freeCodeCamp/freeCodeCamp/pull/71474) · merged 2026-10-31T11:09:15Z · patch +2/−2, 2 file changes
 - **MERGED** · [freeCodeCamp/freeCodeCamp#71484: fix(curriculum): handle weather data edge cases](https://github.com/freeCodeCamp/freeCodeCamp/pull/71484) · merged 2026-11-03T09:21:45Z · patch +228/−60, 2 file changes
@@ -68,7 +68,7 @@ Open proposal ages count completed 24-hour periods since creation as of the obse
 - **MERGED** · [openclaw/openclaw#192478: fix(cli): gateway restart flag conflicts print only &quot;The CLI command failed.&quot;](https://github.com/openclaw/openclaw/pull/192478) · merged 2026-11-04T17:49:59Z · patch +40/−13, 3 file changes
 - **MERGED** · [openclaw/openclaw#192745: fix(gateway): validate run flags before the startup config guard](https://github.com/openclaw/openclaw/pull/192745) · merged 2026-11-07T12:52:12Z · patch +135/−78, 4 file changes
 - **OPEN** · [openclaw/openclaw#193128: fix(a2a): return JSON 404 for unsupported /a2a/v1 paths](https://github.com/openclaw/openclaw/pull/193128) · updated 2026-11-06T18:42:46Z · patch +310/−14, 11 file changes
-- **OPEN** · [openclaw/openclaw#194440: test: cover stale quarantine hashing and Doctor cleanup](https://github.com/openclaw/openclaw/pull/194440) · updated 2026-11-18T04:59:29Z · patch +357/−22, 8 file changes
+- **OPEN** · [openclaw/openclaw#194440: test: cover stale quarantine hashing and Doctor cleanup](https://github.com/openclaw/openclaw/pull/194440) · updated 2026-12-11T19:28:56Z · patch +357/−22, 8 file changes
 - **MERGED** · [openclaw/openclaw#196709: fix(mcp): mcp serve reports invalid flags as a Gateway startup failure](https://github.com/openclaw/openclaw/pull/196709) · merged 2026-11-10T16:44:50Z · patch +45/−27, 4 file changes
 - **OPEN** · [openclaw/openclaw#196719: fix(state): CLI reads fail while another CLI holds a schema lease](https://github.com/openclaw/openclaw/pull/196719) · updated 2026-11-11T06:01:46Z · patch +101/−6, 4 file changes
 - **OPEN** · [vorssaint/vorssaint-utils#3734: fix(agents): match today&#x27;s hour bars to the local day](https://github.com/vorssaint/vorssaint-utils/pull/3734) · updated 2026-11-29T08:36:47Z · patch +46/−2, 2 file changes
@@ -79,13 +79,13 @@ Open proposal ages count completed 24-hour periods since creation as of the obse
 Selected public repositories. Default-branch tip commit and its Git committer date, by any author. Latest published GitHub release includes prereleases, explicitly labelled. Commits and releases do not establish deployment status or Jerome's personal contribution. No published release is a valid empty state, not a failed request. GitHub language bytes cover these repositories only, including any author and generated or vendored code as classified by GitHub. They are not expertise or a measure of personal work.
 
 - **NTULearn Sync** ([repository](https://github.com/Jerome-Group/ntulearn))
-  - Default-branch tip commit: [main · 2026-12-03T15:27:21Z](https://github.com/Jerome-Group/ntulearn/commit/7c90a45dca3bdff3393724a06ddbe9249918c822)
+  - Default-branch tip commit: [main · 2026-12-12T12:19:38Z](https://github.com/Jerome-Group/ntulearn/commit/7d1b8dbe593e2470dc11fa007fe40d8a5706a430)
   - No published GitHub release
-  - GitHub language bytes: JavaScript 704,422, TLA 3,644, Shell 1,403
+  - GitHub language bytes: TypeScript 180,412, Python 4,182, TLA 3,644, Shell 1,477, Mermaid 575, JavaScript 19
 - **Academic OS** ([repository](https://github.com/Jerome-Group/academic-os))
-  - Default-branch tip commit: [main · 2026-12-11T09:20:18Z](https://github.com/Jerome-Group/academic-os/commit/0ae641cabeee6b66d5ee896e187acb7c44dbbba1)
+  - Default-branch tip commit: [main · 2026-12-12T12:44:05Z](https://github.com/Jerome-Group/academic-os/commit/11953a8c37cc0e16ca00128ad258ad4430be5e61)
   - No published GitHub release
-  - GitHub language bytes: TypeScript 8,226,231, JavaScript 1,787,829, TeX 375,594, C++ 257,780, TLA 224,242, Mermaid 56,844, C 35,957, Python 29,695, Shell 18,052, Java 1,533
+  - GitHub language bytes: TypeScript 3,921,147, JavaScript 508,816, TeX 375,594, Python 68,238, TLA 38,420, Mermaid 18,093, Shell 11,096
 
 
 ## Classified source lines
@@ -95,36 +95,32 @@ Physical lines at the selected public repositories’ recorded commits, across a
 Counter: [cloc 2.10](https://raw.githubusercontent.com/AlDanial/cloc/eb5cef64db2b2d4380f501568cc584b7cab4ba50/cloc), SHA-256 `bf59272455172108072a0a106379f7509fd4349bdcfd85203bac038ccd286d83`.
 Rules SHA-256: `e891733e8327cf99f3c36ab0b834ca587217b7b0769f4c1b41e7ecc592d7afb4`. Excluded directories: `.git`, `.hg`, `.svn`, `.bzr`, `.cvs`, `.snapshot`, `node_modules`, `vendor`, `dist`, `build`, `.next`, `.open-next`, `.venv`, `venv`, `coverage`, `__pycache__`, `.terraform`, `site-packages`.
 
-Totals: 1,648 files, 370,620 code, 3,971 comment, 14,447 blank.
+Totals: 924 files, 145,598 code, 617 comment, 7,918 blank.
 
 | Language | Files | Code | Comments | Blanks |
 | --- | ---: | ---: | ---: | ---: |
-| TypeScript | 1,035 | 247,818 | 2,348 | 8,270 |
-| JavaScript | 228 | 61,705 | 1,450 | 1,802 |
-| JSON | 82 | 33,948 | 0 | 0 |
-| Markdown | 156 | 13,148 | 0 | 3,353 |
-| C++ | 10 | 4,344 | 1 | 49 |
-| TLA+ | 80 | 4,327 | 0 | 625 |
+| TypeScript | 624 | 116,979 | 229 | 5,306 |
+| JavaScript | 60 | 10,207 | 238 | 259 |
+| Markdown | 117 | 6,649 | 22 | 1,843 |
+| JSON | 50 | 6,200 | 0 | 0 |
 | TeX | 26 | 2,927 | 122 | 130 |
-| C | 4 | 678 | 1 | 22 |
-| Python | 6 | 601 | 5 | 93 |
-| C/C++ Header | 5 | 479 | 3 | 15 |
-| Bourne Shell | 4 | 369 | 34 | 49 |
-| YAML | 5 | 86 | 7 | 12 |
-| zsh | 2 | 59 | 0 | 11 |
-| INI | 2 | 36 | 0 | 8 |
-| Java | 1 | 36 | 0 | 1 |
-| Text | 1 | 32 | 0 | 7 |
+| Python | 5 | 1,269 | 6 | 148 |
+| TLA+ | 24 | 864 | 0 | 172 |
+| Bourne Shell | 4 | 268 | 0 | 34 |
+| YAML | 6 | 105 | 0 | 9 |
+| zsh | 2 | 56 | 0 | 11 |
+| INI | 2 | 28 | 0 | 6 |
 | XML | 1 | 27 | 0 | 0 |
+| Text | 3 | 19 | 0 | 0 |
 
 ### Source commits
 
-- [Jerome-Group/ntulearn @ 7c90a45dca3bdff3393724a06ddbe9249918c822](https://codeload.github.com/Jerome-Group/ntulearn/tar.gz/7c90a45dca3bdff3393724a06ddbe9249918c822): 134 files, 19,712 code, 527 comment, 1,493 blank; 6 uncounted files; 0 skipped links.
-- [Jerome-Group/academic-os @ 0ae641cabeee6b66d5ee896e187acb7c44dbbba1](https://codeload.github.com/Jerome-Group/academic-os/tar.gz/0ae641cabeee6b66d5ee896e187acb7c44dbbba1): 1,514 files, 350,908 code, 3,444 comment, 12,954 blank; 322 uncounted files; 0 skipped links.
+- [Jerome-Group/ntulearn @ 7d1b8dbe593e2470dc11fa007fe40d8a5706a430](https://codeload.github.com/Jerome-Group/ntulearn/tar.gz/7d1b8dbe593e2470dc11fa007fe40d8a5706a430): 69 files, 6,304 code, 26 comment, 489 blank; 9 uncounted files; 0 skipped links.
+- [Jerome-Group/academic-os @ 11953a8c37cc0e16ca00128ad258ad4430be5e61](https://codeload.github.com/Jerome-Group/academic-os/tar.gz/11953a8c37cc0e16ca00128ad258ad4430be5e61): 855 files, 139,294 code, 591 comment, 7,429 blank; 112 uncounted files; 0 skipped links.
 
 ## Public contribution calendar
 
-2026-07-01 through 2026-12-11, reconstructed from public commit, issue, PR, review and repository contribution records. The displayed window begins 1 July 2026. Count is records, not hours or quality. Cell levels are zero, then four nonzero levels relative to the largest daily count in this window. This is not a promise of parity with GitHub's native graph.
+2026-07-01 through 2026-12-12, reconstructed from public commit, issue, PR, review and repository contribution records. The displayed window begins 1 July 2026. Count is records, not hours or quality. Cell levels are zero, then four nonzero levels relative to the largest daily count in this window. This is not a promise of parity with GitHub's native graph.
 
 - 2026-07-01: 1
 - 2026-07-02: 1
@@ -167,8 +163,8 @@ Totals: 1,648 files, 370,620 code, 3,971 comment, 14,447 blank.
 - 2026-08-29: 3
 - 2026-08-30: 4
 - 2026-08-31: 6
-- 2026-09-01: 3
-- 2026-09-02: 3
+- 2026-09-01: 2
+- 2026-09-02: 1
 - 2026-09-03: 1
 - 2026-09-04: 1
 - 2026-09-05: 3
@@ -235,18 +231,19 @@ Totals: 1,648 files, 370,620 code, 3,971 comment, 14,447 blank.
 - 2026-12-04: 22
 - 2026-12-05: 1
 - 2026-12-10: 3
-- 2026-12-11: 13
+- 2026-12-11: 14
+- 2026-12-12: 27
 
 ### Activity mix
 
-Same public records, 2026-07-01 through 2026-12-11. Commits count commitCount; issues, pull requests, reviews and repository creations count contribution records. Private and restricted records are excluded.
+Same public records, 2026-07-01 through 2026-12-12. Commits count commitCount; issues, pull requests, reviews and repository creations count contribution records. Private and restricted records are excluded.
 
-- commits: 899
+- commits: 912
 - issues: 751
-- pull_requests: 688
+- pull_requests: 701
 - reviews: 11
-- repositories: 9
-- Total: 2358
+- repositories: 8
+- Total: 2383
 
 
 ### Weekday frequency
@@ -254,17 +251,17 @@ Same public records, 2026-07-01 through 2026-12-11. Commits count commitCount; i
 Same calendar records grouped by UTC weekday. Counts are frequency, not effort.
 
 - Mon: 251
-- Tue: 367
-- Wed: 289
+- Tue: 366
+- Wed: 287
 - Thu: 260
-- Fri: 417
-- Sat: 491
+- Fri: 418
+- Sat: 518
 - Sun: 283
 
 ## Recent issue and PR events
 
-- 2026-12-11 · opened · [Jerome-Group/academic-os#851: Enforce Academic OS model and runtime proof](https://github.com/Jerome-Group/academic-os/pull/851)
-- 2026-12-11 · closed · [jerome-queck/jerome-queck#18: Retire Emmy from the personal profile](https://github.com/jerome-queck/jerome-queck/issues/18)
+- 2026-12-12 · opened · [Jerome-Group/academic-os#859: Recognize confirmed exclusions in offering readiness](https://github.com/Jerome-Group/academic-os/pull/859)
+- 2026-12-12 · opened · [Jerome-Group/academic-os#858: Use one JSON manifest for cheatsheet releases](https://github.com/Jerome-Group/academic-os/pull/858)
 
 The profile shows two matching issue/PR events sampled from the latest 300 public GitHub events. GitHub retains at most 30 days of public events. This is not a complete history. Aggregate counts and the calendar include all public projects. Featured exclusions apply to selected projects and the feed. Every source must succeed before publication. Failed refreshes retain the previous published snapshot and timestamp. Scheduled runs can be delayed or disabled by GitHub. One Git commit publishes the payload; CDN caches can refresh separately.
 

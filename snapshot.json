@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-12-12T15:41:22.489364+00:00",
-  "observed_to": "2026-12-12T15:42:07.758734+00:00",
-  "updated": "12 Dec 2026 15:42 UTC",
+  "observed_from": "2026-12-13T14:32:08.878259+00:00",
+  "observed_to": "2026-12-13T14:32:54.164710+00:00",
+  "updated": "13 Dec 2026 14:32 UTC",
   "counts": [
-    701,
-    682,
+    709,
+    690,
     589
   ],
   "calendar_start": "2026-07-01",
-  "calendar_end": "2026-12-12",
+  "calendar_end": "2026-12-13",
   "calendar_days": {
     "2026-07-26": 25,
     "2026-07-25": 72,
@@ -85,7 +85,8 @@
     "2026-11-07": 3,
     "2026-11-02": 5,
     "2026-10-31": 29,
-    "2026-12-12": 27,
+    "2026-12-13": 14,
+    "2026-12-12": 35,
     "2026-12-11": 14,
     "2026-12-10": 3,
     "2026-12-05": 1,
@@ -124,11 +125,11 @@
     "2026-11-11": 1
   },
   "calendar_kinds": {
-    "commits": 912,
+    "commits": 925,
     "issues": 751,
-    "pull_requests": 701,
+    "pull_requests": 709,
     "reviews": 11,
-    "repositories": 8
+    "repositories": 9
   },
   "merge_months": {
     "2026-07": 17,
@@ -136,7 +137,7 @@
     "2026-09": 133,
     "2026-10": 152,
     "2026-11": 107,
-    "2026-12": 120
+    "2026-12": 128
   },
   "projects": [
     {
@@ -148,17 +149,17 @@
       "repository_url": "https://github.com/Jerome-Group/ntulearn",
       "default_branch": "main",
       "head": {
-        "oid": "7d1b8dbe593e2470dc11fa007fe40d8a5706a430",
-        "committed_at": "2026-12-12T12:19:38Z",
-        "url": "https://github.com/Jerome-Group/ntulearn/commit/7d1b8dbe593e2470dc11fa007fe40d8a5706a430"
+        "oid": "0ba7c1622dbf8ca59e17678438edf907dec22dc4",
+        "committed_at": "2026-12-12T20:43:23Z",
+        "url": "https://github.com/Jerome-Group/ntulearn/commit/0ba7c1622dbf8ca59e17678438edf907dec22dc4"
       },
       "release": null,
       "language_bytes": {
-        "TypeScript": 180412,
+        "TypeScript": 475673,
         "Python": 4182,
         "TLA": 3644,
+        "Mermaid": 1496,
         "Shell": 1477,
-        "Mermaid": 575,
         "JavaScript": 19
       }
     },
@@ -171,19 +172,19 @@
       "repository_url": "https://github.com/Jerome-Group/academic-os",
       "default_branch": "main",
       "head": {
-        "oid": "11953a8c37cc0e16ca00128ad258ad4430be5e61",
-        "committed_at": "2026-12-12T12:44:05Z",
-        "url": "https://github.com/Jerome-Group/academic-os/commit/11953a8c37cc0e16ca00128ad258ad4430be5e61"
+        "oid": "e0f2c1d0555cf39811e27fab49ca281e7b503179",
+        "committed_at": "2026-12-12T18:42:03Z",
+        "url": "https://github.com/Jerome-Group/academic-os/commit/e0f2c1d0555cf39811e27fab49ca281e7b503179"
       },
       "release": null,
       "language_bytes": {
-        "TypeScript": 3921147,
-        "JavaScript": 508816,
+        "TypeScript": 3396684,
+        "JavaScript": 491929,
         "TeX": 375594,
         "Python": 68238,
-        "TLA": 38420,
-        "Mermaid": 18093,
-        "Shell": 11096
+        "TLA": 34064,
+        "Mermaid": 16381,
+        "Shell": 10643
       }
     }
   ],
@@ -223,29 +224,29 @@
     "repositories": [
       {
         "repo": "Jerome-Group/ntulearn",
-        "head": "7d1b8dbe593e2470dc11fa007fe40d8a5706a430",
-        "source_url": "https://codeload.github.com/Jerome-Group/ntulearn/tar.gz/7d1b8dbe593e2470dc11fa007fe40d8a5706a430",
-        "archive_files": 78,
+        "head": "0ba7c1622dbf8ca59e17678438edf907dec22dc4",
+        "source_url": "https://codeload.github.com/Jerome-Group/ntulearn/tar.gz/0ba7c1622dbf8ca59e17678438edf907dec22dc4",
+        "archive_files": 113,
         "skipped_links": 0,
-        "uncounted_files": 9,
+        "uncounted_files": 12,
         "by_language": {
           "TypeScript": {
-            "files": 32,
-            "code": 4733,
+            "files": 61,
+            "code": 12142,
             "comment": 14,
-            "blank": 263
+            "blank": 555
           },
           "JSON": {
             "files": 8,
-            "code": 678,
+            "code": 732,
             "comment": 0,
             "blank": 0
           },
           "Markdown": {
-            "files": 17,
-            "code": 563,
+            "files": 19,
+            "code": 719,
             "comment": 11,
-            "blank": 180
+            "blank": 201
           },
           "Python": {
             "files": 1,
@@ -271,15 +272,15 @@
             "comment": 0,
             "blank": 3
           },
-          "XML": {
-            "files": 1,
-            "code": 27,
+          "Text": {
+            "files": 4,
+            "code": 32,
             "comment": 0,
             "blank": 0
           },
-          "Text": {
-            "files": 3,
-            "code": 19,
+          "XML": {
+            "files": 1,
+            "code": 27,
             "comment": 0,
             "blank": 0
           },
@@ -297,41 +298,41 @@
           }
         },
         "totals": {
-          "files": 69,
-          "code": 6304,
+          "files": 101,
+          "code": 13936,
           "comment": 26,
-          "blank": 489
+          "blank": 802
         }
       },
       {
         "repo": "Jerome-Group/academic-os",
-        "head": "11953a8c37cc0e16ca00128ad258ad4430be5e61",
-        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/11953a8c37cc0e16ca00128ad258ad4430be5e61",
-        "archive_files": 967,
+        "head": "e0f2c1d0555cf39811e27fab49ca281e7b503179",
+        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/e0f2c1d0555cf39811e27fab49ca281e7b503179",
+        "archive_files": 860,
         "skipped_links": 0,
-        "uncounted_files": 112,
+        "uncounted_files": 72,
         "by_language": {
           "TypeScript": {
-            "files": 592,
-            "code": 112246,
-            "comment": 215,
-            "blank": 5043
+            "files": 549,
+            "code": 97082,
+            "comment": 158,
+            "blank": 4608
           },
           "JavaScript": {
-            "files": 59,
-            "code": 10206,
-            "comment": 238,
-            "blank": 259
+            "files": 50,
+            "code": 9805,
+            "comment": 233,
+            "blank": 241
           },
           "Markdown": {
-            "files": 100,
-            "code": 6086,
+            "files": 92,
+            "code": 5533,
             "comment": 11,
-            "blank": 1663
+            "blank": 1548
           },
           "JSON": {
-            "files": 42,
-            "code": 5522,
+            "files": 40,
+            "code": 4104,
             "comment": 0,
             "blank": 0
           },
@@ -348,20 +349,20 @@
             "blank": 128
           },
           "TLA+": {
-            "files": 23,
-            "code": 789,
+            "files": 18,
+            "code": 714,
             "comment": 0,
-            "blank": 160
+            "blank": 154
           },
           "Bourne Shell": {
             "files": 2,
-            "code": 224,
+            "code": 217,
             "comment": 0,
             "blank": 31
           },
           "zsh": {
             "files": 2,
-            "code": 56,
+            "code": 55,
             "comment": 0,
             "blank": 11
           },
@@ -379,17 +380,17 @@
           }
         },
         "totals": {
-          "files": 855,
-          "code": 139294,
-          "comment": 591,
-          "blank": 7429
+          "files": 788,
+          "code": 121675,
+          "comment": 529,
+          "blank": 6855
         }
       }
     ],
     "by_language": {
       "Bourne Shell": {
         "files": 4,
-        "code": 268,
+        "code": 261,
         "comment": 0,
         "blank": 34
       },
@@ -400,22 +401,22 @@
         "blank": 6
       },
       "JSON": {
-        "files": 50,
-        "code": 6200,
+        "files": 48,
+        "code": 4836,
         "comment": 0,
         "blank": 0
       },
       "JavaScript": {
-        "files": 60,
-        "code": 10207,
-        "comment": 238,
-        "blank": 259
+        "files": 51,
+        "code": 9806,
+        "comment": 233,
+        "blank": 241
       },
       "Markdown": {
-        "files": 117,
-        "code": 6649,
+        "files": 111,
+        "code": 6252,
         "comment": 22,
-        "blank": 1843
+        "blank": 1749
       },
       "Python": {
         "files": 5,
@@ -424,10 +425,10 @@
         "blank": 148
       },
       "TLA+": {
-        "files": 24,
-        "code": 864,
+        "files": 19,
+        "code": 789,
         "comment": 0,
-        "blank": 172
+        "blank": 166
       },
       "TeX": {
         "files": 26,
@@ -436,16 +437,16 @@
         "blank": 130
       },
       "Text": {
-        "files": 3,
-        "code": 19,
+        "files": 4,
+        "code": 32,
         "comment": 0,
         "blank": 0
       },
       "TypeScript": {
-        "files": 624,
-        "code": 116979,
-        "comment": 229,
-        "blank": 5306
+        "files": 610,
+        "code": 109224,
+        "comment": 172,
+        "blank": 5163
       },
       "XML": {
         "files": 1,
@@ -461,32 +462,32 @@
       },
       "zsh": {
         "files": 2,
-        "code": 56,
+        "code": 55,
         "comment": 0,
         "blank": 11
       }
     },
     "totals": {
-      "files": 924,
-      "code": 145598,
-      "comment": 617,
-      "blank": 7918
+      "files": 889,
+      "code": 135611,
+      "comment": 555,
+      "blank": 7657
     }
   },
   "recent_events": [
     {
-      "url": "https://github.com/Jerome-Group/academic-os/pull/859",
-      "title": "Recognize confirmed exclusions in offering readiness",
-      "repo": "Jerome-Group/academic-os",
-      "number": 859,
+      "url": "https://github.com/Jerome-Group/ntulearn/pull/372",
+      "title": "fix(media): include attached players and standalone clips in the private library",
+      "repo": "Jerome-Group/ntulearn",
+      "number": 372,
       "date": "2026-12-12",
       "action": "opened"
     },
     {
-      "url": "https://github.com/Jerome-Group/academic-os/pull/858",
-      "title": "Use one JSON manifest for cheatsheet releases",
-      "repo": "Jerome-Group/academic-os",
-      "number": 858,
+      "url": "https://github.com/Jerome-Group/ntulearn/pull/371",
+      "title": "fix(media): hide cue labels in private library Text links",
+      "repo": "Jerome-Group/ntulearn",
+      "number": 371,
       "date": "2026-12-12",
       "action": "opened"
     }

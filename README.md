@@ -1,29 +1,29 @@
 # Public work snapshot
 
-Collected 12 Dec 2026 15:42 UTC.
+Collected 13 Dec 2026 14:32 UTC.
 
-Observation interval: 2026-12-12T15:41:22.489364+00:00 to 2026-12-12T15:42:07.758734+00:00. GitHub queries are separate observations, not a transaction at one instant. [Reproducible public input](snapshot.json).
+Observation interval: 2026-12-13T14:32:08.878259+00:00 to 2026-12-13T14:32:54.164710+00:00. GitHub queries are separate observations, not a transaction at one instant. [Reproducible public input](snapshot.json).
 
-- Authored public PRs opened, all time: 701
-- Authored public PRs merged, all time: 682
+- Authored public PRs opened, all time: 709
+- Authored public PRs merged, all time: 690
 - Distinct currently closed public issues linked to those merged PRs: 589
 
 Linked issues must close at or after the PR merge. This measures linked resolution, not who clicked Close or proof that a PR alone caused closure; GitHub can change links retrospectively.
 
 ## Merge cadence
 
-Authored public PRs merged by UTC calendar month, 2026-07 through 2026-12. Current month is partial through 2026-12-12. Across all public repositories, not just the selected projects.
+Authored public PRs merged by UTC calendar month, 2026-07 through 2026-12. Current month is partial through 2026-12-13. Across all public repositories, not just the selected projects.
 
 - 2026-07: 17, including 0 upstream
 - 2026-08: 153, including 1 upstream
 - 2026-09: 133, including 0 upstream
 - 2026-10: 152, including 2 upstream
 - 2026-11: 107, including 13 upstream
-- 2026-12: 120, including 0 upstream
+- 2026-12: 128, including 0 upstream
 
 ## Upstream PR records
 
-Public PRs authored by jerome-queck outside repositories owned by jerome-queck or Jerome-Group. Closed without merge is separate from merged. Open means current state, not an outcome. Observed 2026-12-12T15:42:07.758734+00:00. Search is complete within GitHub's 1000-result bound; a larger result aborts refresh.
+Public PRs authored by jerome-queck outside repositories owned by jerome-queck or Jerome-Group. Closed without merge is separate from merged. Open means current state, not an outcome. Observed 2026-12-13T14:32:54.164710+00:00. Search is complete within GitHub's 1000-result bound; a larger result aborts refresh.
 
 16 merged, 7 open, 4 closed without merge, across 4 repositories with PRs in any state.
 
@@ -38,12 +38,12 @@ Merged PR patch footprint, all time: 16 PRs, 2034 added lines, 560 deleted lines
 
 Open proposal ages count completed 24-hour periods since creation as of the observation endpoint, not review waiting time.
 
+- [openclaw/openclaw#189881](https://github.com/openclaw/openclaw/pull/189881): 42 completed days open
+- [openclaw/openclaw#190269](https://github.com/openclaw/openclaw/pull/190269): 42 completed days open
 - [vorssaint/vorssaint-utils#3734](https://github.com/vorssaint/vorssaint-utils/pull/3734): 42 completed days open
-- [openclaw/openclaw#189881](https://github.com/openclaw/openclaw/pull/189881): 41 completed days open
-- [openclaw/openclaw#190269](https://github.com/openclaw/openclaw/pull/190269): 41 completed days open
-- [openclaw/openclaw#190799](https://github.com/openclaw/openclaw/pull/190799): 40 completed days open
-- [openclaw/openclaw#193128](https://github.com/openclaw/openclaw/pull/193128): 37 completed days open
-- [openclaw/openclaw#194440](https://github.com/openclaw/openclaw/pull/194440): 35 completed days open
+- [openclaw/openclaw#190799](https://github.com/openclaw/openclaw/pull/190799): 41 completed days open
+- [openclaw/openclaw#193128](https://github.com/openclaw/openclaw/pull/193128): 38 completed days open
+- [openclaw/openclaw#194440](https://github.com/openclaw/openclaw/pull/194440): 36 completed days open
 - [openclaw/openclaw#196719](https://github.com/openclaw/openclaw/pull/196719): 32 completed days open
 
 - **MERGED** · [freeCodeCamp/freeCodeCamp#71474: fix(curriculum): align callback review definitions](https://github.com/freeCodeCamp/freeCodeCamp/pull/71474) · merged 2026-10-31T11:09:15Z · patch +2/−2, 2 file changes
@@ -79,13 +79,13 @@ Open proposal ages count completed 24-hour periods since creation as of the obse
 Selected public repositories. Default-branch tip commit and its Git committer date, by any author. Latest published GitHub release includes prereleases, explicitly labelled. Commits and releases do not establish deployment status or Jerome's personal contribution. No published release is a valid empty state, not a failed request. GitHub language bytes cover these repositories only, including any author and generated or vendored code as classified by GitHub. They are not expertise or a measure of personal work.
 
 - **NTULearn Sync** ([repository](https://github.com/Jerome-Group/ntulearn))
-  - Default-branch tip commit: [main · 2026-12-12T12:19:38Z](https://github.com/Jerome-Group/ntulearn/commit/7d1b8dbe593e2470dc11fa007fe40d8a5706a430)
+  - Default-branch tip commit: [main · 2026-12-12T20:43:23Z](https://github.com/Jerome-Group/ntulearn/commit/0ba7c1622dbf8ca59e17678438edf907dec22dc4)
   - No published GitHub release
-  - GitHub language bytes: TypeScript 180,412, Python 4,182, TLA 3,644, Shell 1,477, Mermaid 575, JavaScript 19
+  - GitHub language bytes: TypeScript 475,673, Python 4,182, TLA 3,644, Mermaid 1,496, Shell 1,477, JavaScript 19
 - **Academic OS** ([repository](https://github.com/Jerome-Group/academic-os))
-  - Default-branch tip commit: [main · 2026-12-12T12:44:05Z](https://github.com/Jerome-Group/academic-os/commit/11953a8c37cc0e16ca00128ad258ad4430be5e61)
+  - Default-branch tip commit: [main · 2026-12-12T18:42:03Z](https://github.com/Jerome-Group/academic-os/commit/e0f2c1d0555cf39811e27fab49ca281e7b503179)
   - No published GitHub release
-  - GitHub language bytes: TypeScript 3,921,147, JavaScript 508,816, TeX 375,594, Python 68,238, TLA 38,420, Mermaid 18,093, Shell 11,096
+  - GitHub language bytes: TypeScript 3,396,684, JavaScript 491,929, TeX 375,594, Python 68,238, TLA 34,064, Mermaid 16,381, Shell 10,643
 
 
 ## Classified source lines
@@ -95,32 +95,32 @@ Physical lines at the selected public repositories’ recorded commits, across a
 Counter: [cloc 2.10](https://raw.githubusercontent.com/AlDanial/cloc/eb5cef64db2b2d4380f501568cc584b7cab4ba50/cloc), SHA-256 `bf59272455172108072a0a106379f7509fd4349bdcfd85203bac038ccd286d83`.
 Rules SHA-256: `e891733e8327cf99f3c36ab0b834ca587217b7b0769f4c1b41e7ecc592d7afb4`. Excluded directories: `.git`, `.hg`, `.svn`, `.bzr`, `.cvs`, `.snapshot`, `node_modules`, `vendor`, `dist`, `build`, `.next`, `.open-next`, `.venv`, `venv`, `coverage`, `__pycache__`, `.terraform`, `site-packages`.
 
-Totals: 924 files, 145,598 code, 617 comment, 7,918 blank.
+Totals: 889 files, 135,611 code, 555 comment, 7,657 blank.
 
 | Language | Files | Code | Comments | Blanks |
 | --- | ---: | ---: | ---: | ---: |
-| TypeScript | 624 | 116,979 | 229 | 5,306 |
-| JavaScript | 60 | 10,207 | 238 | 259 |
-| Markdown | 117 | 6,649 | 22 | 1,843 |
-| JSON | 50 | 6,200 | 0 | 0 |
+| TypeScript | 610 | 109,224 | 172 | 5,163 |
+| JavaScript | 51 | 9,806 | 233 | 241 |
+| Markdown | 111 | 6,252 | 22 | 1,749 |
+| JSON | 48 | 4,836 | 0 | 0 |
 | TeX | 26 | 2,927 | 122 | 130 |
 | Python | 5 | 1,269 | 6 | 148 |
-| TLA+ | 24 | 864 | 0 | 172 |
-| Bourne Shell | 4 | 268 | 0 | 34 |
+| TLA+ | 19 | 789 | 0 | 166 |
+| Bourne Shell | 4 | 261 | 0 | 34 |
 | YAML | 6 | 105 | 0 | 9 |
-| zsh | 2 | 56 | 0 | 11 |
+| zsh | 2 | 55 | 0 | 11 |
+| Text | 4 | 32 | 0 | 0 |
 | INI | 2 | 28 | 0 | 6 |
 | XML | 1 | 27 | 0 | 0 |
-| Text | 3 | 19 | 0 | 0 |
 
 ### Source commits
 
-- [Jerome-Group/ntulearn @ 7d1b8dbe593e2470dc11fa007fe40d8a5706a430](https://codeload.github.com/Jerome-Group/ntulearn/tar.gz/7d1b8dbe593e2470dc11fa007fe40d8a5706a430): 69 files, 6,304 code, 26 comment, 489 blank; 9 uncounted files; 0 skipped links.
-- [Jerome-Group/academic-os @ 11953a8c37cc0e16ca00128ad258ad4430be5e61](https://codeload.github.com/Jerome-Group/academic-os/tar.gz/11953a8c37cc0e16ca00128ad258ad4430be5e61): 855 files, 139,294 code, 591 comment, 7,429 blank; 112 uncounted files; 0 skipped links.
+- [Jerome-Group/ntulearn @ 0ba7c1622dbf8ca59e17678438edf907dec22dc4](https://codeload.github.com/Jerome-Group/ntulearn/tar.gz/0ba7c1622dbf8ca59e17678438edf907dec22dc4): 101 files, 13,936 code, 26 comment, 802 blank; 12 uncounted files; 0 skipped links.
+- [Jerome-Group/academic-os @ e0f2c1d0555cf39811e27fab49ca281e7b503179](https://codeload.github.com/Jerome-Group/academic-os/tar.gz/e0f2c1d0555cf39811e27fab49ca281e7b503179): 788 files, 121,675 code, 529 comment, 6,855 blank; 72 uncounted files; 0 skipped links.
 
 ## Public contribution calendar
 
-2026-07-01 through 2026-12-12, reconstructed from public commit, issue, PR, review and repository contribution records. The displayed window begins 1 July 2026. Count is records, not hours or quality. Cell levels are zero, then four nonzero levels relative to the largest daily count in this window. This is not a promise of parity with GitHub's native graph.
+2026-07-01 through 2026-12-13, reconstructed from public commit, issue, PR, review and repository contribution records. The displayed window begins 1 July 2026. Count is records, not hours or quality. Cell levels are zero, then four nonzero levels relative to the largest daily count in this window. This is not a promise of parity with GitHub's native graph.
 
 - 2026-07-01: 1
 - 2026-07-02: 1
@@ -232,18 +232,19 @@ Totals: 924 files, 145,598 code, 617 comment, 7,918 blank.
 - 2026-12-05: 1
 - 2026-12-10: 3
 - 2026-12-11: 14
-- 2026-12-12: 27
+- 2026-12-12: 35
+- 2026-12-13: 14
 
 ### Activity mix
 
-Same public records, 2026-07-01 through 2026-12-12. Commits count commitCount; issues, pull requests, reviews and repository creations count contribution records. Private and restricted records are excluded.
+Same public records, 2026-07-01 through 2026-12-13. Commits count commitCount; issues, pull requests, reviews and repository creations count contribution records. Private and restricted records are excluded.
 
-- commits: 912
+- commits: 925
 - issues: 751
-- pull_requests: 701
+- pull_requests: 709
 - reviews: 11
-- repositories: 8
-- Total: 2383
+- repositories: 9
+- Total: 2405
 
 
 ### Weekday frequency
@@ -255,13 +256,13 @@ Same calendar records grouped by UTC weekday. Counts are frequency, not effort.
 - Wed: 287
 - Thu: 260
 - Fri: 418
-- Sat: 518
-- Sun: 283
+- Sat: 526
+- Sun: 297
 
 ## Recent issue and PR events
 
-- 2026-12-12 · opened · [Jerome-Group/academic-os#859: Recognize confirmed exclusions in offering readiness](https://github.com/Jerome-Group/academic-os/pull/859)
-- 2026-12-12 · opened · [Jerome-Group/academic-os#858: Use one JSON manifest for cheatsheet releases](https://github.com/Jerome-Group/academic-os/pull/858)
+- 2026-12-12 · opened · [Jerome-Group/ntulearn#372: fix(media): include attached players and standalone clips in the private library](https://github.com/Jerome-Group/ntulearn/pull/372)
+- 2026-12-12 · opened · [Jerome-Group/ntulearn#371: fix(media): hide cue labels in private library Text links](https://github.com/Jerome-Group/ntulearn/pull/371)
 
 The profile shows two matching issue/PR events sampled from the latest 300 public GitHub events. GitHub retains at most 30 days of public events. This is not a complete history. Aggregate counts and the calendar include all public projects. Featured exclusions apply to selected projects and the feed. Every source must succeed before publication. Failed refreshes retain the previous published snapshot and timestamp. Scheduled runs can be delayed or disabled by GitHub. One Git commit publishes the payload; CDN caches can refresh separately.
 

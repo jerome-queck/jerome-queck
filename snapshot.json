@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-12-17T07:24:12.495641+00:00",
-  "observed_to": "2026-12-17T07:24:59.099187+00:00",
-  "updated": "17 Dec 2026 07:24 UTC",
+  "observed_from": "2026-12-18T06:44:24.707483+00:00",
+  "observed_to": "2026-12-18T06:45:24.750619+00:00",
+  "updated": "18 Dec 2026 06:45 UTC",
   "counts": [
     709,
     690,
     589
   ],
   "calendar_start": "2026-07-01",
-  "calendar_end": "2026-12-17",
+  "calendar_end": "2026-12-18",
   "calendar_days": {
     "2026-07-26": 25,
     "2026-07-25": 72,
@@ -100,6 +100,8 @@
     "2026-11-23": 2,
     "2026-11-22": 25,
     "2026-12-14": 5,
+    "2026-12-18": 5,
+    "2026-12-17": 1,
     "2026-11-28": 51,
     "2026-11-21": 8,
     "2026-11-16": 1,
@@ -126,8 +128,8 @@
     "2026-11-11": 1
   },
   "calendar_kinds": {
-    "commits": 932,
-    "issues": 751,
+    "commits": 937,
+    "issues": 752,
     "pull_requests": 709,
     "reviews": 11,
     "repositories": 9
@@ -477,18 +479,18 @@
   },
   "recent_events": [
     {
+      "url": "https://github.com/mathcommunity/oai-math-revised/issues/131",
+      "title": "[reference] The Blockwise Alperin Weight Conjecture",
+      "repo": "mathcommunity/oai-math-revised",
+      "number": 131,
+      "date": "2026-12-17",
+      "action": "opened"
+    },
+    {
       "url": "https://github.com/Jerome-Group/ntulearn/pull/372",
       "title": "fix(media): include attached players and standalone clips in the private library",
       "repo": "Jerome-Group/ntulearn",
       "number": 372,
-      "date": "2026-12-12",
-      "action": "opened"
-    },
-    {
-      "url": "https://github.com/Jerome-Group/ntulearn/pull/371",
-      "title": "fix(media): hide cue labels in private library Text links",
-      "repo": "Jerome-Group/ntulearn",
-      "number": 371,
       "date": "2026-12-12",
       "action": "opened"
     }

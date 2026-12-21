@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-12-20T06:33:01.398376+00:00",
-  "observed_to": "2026-12-20T06:33:46.759861+00:00",
-  "updated": "20 Dec 2026 06:33 UTC",
+  "observed_from": "2026-12-21T07:22:39.362390+00:00",
+  "observed_to": "2026-12-21T07:23:28.694833+00:00",
+  "updated": "21 Dec 2026 07:23 UTC",
   "counts": [
-    709,
-    690,
+    712,
+    693,
     589
   ],
   "calendar_start": "2026-07-01",
-  "calendar_end": "2026-12-20",
+  "calendar_end": "2026-12-21",
   "calendar_days": {
     "2026-07-26": 25,
     "2026-07-25": 72,
@@ -100,7 +100,8 @@
     "2026-11-23": 2,
     "2026-11-22": 25,
     "2026-12-14": 5,
-    "2026-12-20": 1,
+    "2026-12-21": 4,
+    "2026-12-20": 3,
     "2026-12-18": 5,
     "2026-12-17": 1,
     "2026-11-28": 51,
@@ -129,9 +130,9 @@
     "2026-11-11": 1
   },
   "calendar_kinds": {
-    "commits": 938,
+    "commits": 941,
     "issues": 752,
-    "pull_requests": 709,
+    "pull_requests": 712,
     "reviews": 11,
     "repositories": 9
   },
@@ -141,7 +142,7 @@
     "2026-09": 133,
     "2026-10": 152,
     "2026-11": 107,
-    "2026-12": 128
+    "2026-12": 131
   },
   "projects": [
     {
@@ -480,19 +481,19 @@
   },
   "recent_events": [
     {
-      "url": "https://github.com/mathcommunity/oai-math-revised/issues/131",
-      "title": "[reference] The Blockwise Alperin Weight Conjecture",
-      "repo": "mathcommunity/oai-math-revised",
-      "number": 131,
-      "date": "2026-12-17",
+      "url": "https://github.com/jerome-queck/alperins-weight-conjecture/pull/3",
+      "title": "Check the original imports in an empty Lean kernel",
+      "repo": "jerome-queck/alperins-weight-conjecture",
+      "number": 3,
+      "date": "2026-12-21",
       "action": "opened"
     },
     {
-      "url": "https://github.com/Jerome-Group/ntulearn/pull/372",
-      "title": "fix(media): include attached players and standalone clips in the private library",
-      "repo": "Jerome-Group/ntulearn",
-      "number": 372,
-      "date": "2026-12-12",
+      "url": "https://github.com/jerome-queck/alperins-weight-conjecture/pull/2",
+      "title": "Publish the revised papers and citation metadata",
+      "repo": "jerome-queck/alperins-weight-conjecture",
+      "number": 2,
+      "date": "2026-12-20",
       "action": "opened"
     }
   ],

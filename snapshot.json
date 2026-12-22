@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-12-21T07:22:39.362390+00:00",
-  "observed_to": "2026-12-21T07:23:28.694833+00:00",
-  "updated": "21 Dec 2026 07:23 UTC",
+  "observed_from": "2026-12-22T07:38:40.833853+00:00",
+  "observed_to": "2026-12-22T07:39:29.457981+00:00",
+  "updated": "22 Dec 2026 07:39 UTC",
   "counts": [
-    712,
-    693,
+    715,
+    694,
     589
   ],
   "calendar_start": "2026-07-01",
-  "calendar_end": "2026-12-21",
+  "calendar_end": "2026-12-22",
   "calendar_days": {
     "2026-07-26": 25,
     "2026-07-25": 72,
@@ -100,7 +100,7 @@
     "2026-11-23": 2,
     "2026-11-22": 25,
     "2026-12-14": 5,
-    "2026-12-21": 4,
+    "2026-12-21": 9,
     "2026-12-20": 3,
     "2026-12-18": 5,
     "2026-12-17": 1,
@@ -130,11 +130,11 @@
     "2026-11-11": 1
   },
   "calendar_kinds": {
-    "commits": 941,
+    "commits": 942,
     "issues": 752,
-    "pull_requests": 712,
+    "pull_requests": 715,
     "reviews": 11,
-    "repositories": 9
+    "repositories": 10
   },
   "merge_months": {
     "2026-07": 17,
@@ -142,7 +142,7 @@
     "2026-09": 133,
     "2026-10": 152,
     "2026-11": 107,
-    "2026-12": 131
+    "2026-12": 132
   },
   "projects": [
     {
@@ -481,19 +481,19 @@
   },
   "recent_events": [
     {
-      "url": "https://github.com/jerome-queck/alperins-weight-conjecture/pull/3",
-      "title": "Check the original imports in an empty Lean kernel",
-      "repo": "jerome-queck/alperins-weight-conjecture",
-      "number": 3,
+      "url": "https://github.com/Moonfin-Client/Moonfin-Core/pull/2948",
+      "title": "Add an optional default speed for movies and episodes",
+      "repo": "Moonfin-Client/Moonfin-Core",
+      "number": 2948,
       "date": "2026-12-21",
       "action": "opened"
     },
     {
-      "url": "https://github.com/jerome-queck/alperins-weight-conjecture/pull/2",
-      "title": "Publish the revised papers and citation metadata",
-      "repo": "jerome-queck/alperins-weight-conjecture",
-      "number": 2,
-      "date": "2026-12-20",
+      "url": "https://github.com/Moonfin-Client/Moonfin-Core/pull/2947",
+      "title": "Open subtitle delay from the player bar and put timing and download first",
+      "repo": "Moonfin-Client/Moonfin-Core",
+      "number": 2947,
+      "date": "2026-12-21",
       "action": "opened"
     }
   ],
@@ -557,6 +557,36 @@
       "title": "test(a2a): Gateway control-ui regression coverage for #193102",
       "url": "https://github.com/HeMiaolin/openclaw/pull/1",
       "state": "MERGED"
+    },
+    {
+      "additions": 592,
+      "deletions": 200,
+      "changed_files": 7,
+      "created_at": "2026-12-21T20:19:10Z",
+      "updated_at": "2026-12-21T21:21:17Z",
+      "merged_at": null,
+      "closed_at": null,
+      "id": "PR_kwDORw4Jj88AAAABY0Bc-Q",
+      "repo": "Moonfin-Client/Moonfin-Core",
+      "number": 2947,
+      "title": "Open subtitle delay from the player bar and put timing and download first",
+      "url": "https://github.com/Moonfin-Client/Moonfin-Core/pull/2947",
+      "state": "OPEN"
+    },
+    {
+      "additions": 1231,
+      "deletions": 250,
+      "changed_files": 29,
+      "created_at": "2026-12-21T20:21:27Z",
+      "updated_at": "2026-12-22T07:21:04Z",
+      "merged_at": null,
+      "closed_at": null,
+      "id": "PR_kwDORw4Jj88AAAABY0DxQg",
+      "repo": "Moonfin-Client/Moonfin-Core",
+      "number": 2948,
+      "title": "Add an optional default speed for movies and episodes",
+      "url": "https://github.com/Moonfin-Client/Moonfin-Core/pull/2948",
+      "state": "OPEN"
     },
     {
       "additions": 408,

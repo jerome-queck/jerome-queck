@@ -1,29 +1,29 @@
 # Public work snapshot
 
-Collected 24 Dec 2026 07:32 UTC.
+Collected 25 Dec 2026 07:46 UTC.
 
-Observation interval: 2026-12-24T07:31:21.253289+00:00 to 2026-12-24T07:32:11.583702+00:00. GitHub queries are separate observations, not a transaction at one instant. [Reproducible public input](snapshot.json).
+Observation interval: 2026-12-25T07:45:14.819867+00:00 to 2026-12-25T07:46:11.686429+00:00. GitHub queries are separate observations, not a transaction at one instant. [Reproducible public input](snapshot.json).
 
-- Authored public PRs opened, all time: 715
-- Authored public PRs merged, all time: 694
+- Authored public PRs opened, all time: 716
+- Authored public PRs merged, all time: 695
 - Distinct currently closed public issues linked to those merged PRs: 589
 
 Linked issues must close at or after the PR merge. This measures linked resolution, not who clicked Close or proof that a PR alone caused closure; GitHub can change links retrospectively.
 
 ## Merge cadence
 
-Authored public PRs merged by UTC calendar month, 2026-07 through 2026-12. Current month is partial through 2026-12-24. Across all public repositories, not just the selected projects.
+Authored public PRs merged by UTC calendar month, 2026-07 through 2026-12. Current month is partial through 2026-12-25. Across all public repositories, not just the selected projects.
 
 - 2026-07: 17, including 0 upstream
 - 2026-08: 153, including 1 upstream
 - 2026-09: 133, including 0 upstream
 - 2026-10: 152, including 2 upstream
 - 2026-11: 107, including 13 upstream
-- 2026-12: 132, including 0 upstream
+- 2026-12: 133, including 0 upstream
 
 ## Upstream PR records
 
-Public PRs authored by jerome-queck outside repositories owned by jerome-queck or Jerome-Group. Closed without merge is separate from merged. Open means current state, not an outcome. Observed 2026-12-24T07:32:11.583702+00:00. Search is complete within GitHub's 1000-result bound; a larger result aborts refresh.
+Public PRs authored by jerome-queck outside repositories owned by jerome-queck or Jerome-Group. Closed without merge is separate from merged. Open means current state, not an outcome. Observed 2026-12-25T07:46:11.686429+00:00. Search is complete within GitHub's 1000-result bound; a larger result aborts refresh.
 
 16 merged, 9 open, 4 closed without merge, across 5 repositories with PRs in any state.
 
@@ -39,15 +39,15 @@ Merged PR patch footprint, all time: 16 PRs, 2034 added lines, 560 deleted lines
 
 Open proposal ages count completed 24-hour periods since creation as of the observation endpoint, not review waiting time.
 
-- [openclaw/openclaw#189881](https://github.com/openclaw/openclaw/pull/189881): 53 completed days open
-- [vorssaint/vorssaint-utils#3734](https://github.com/vorssaint/vorssaint-utils/pull/3734): 53 completed days open
-- [openclaw/openclaw#190269](https://github.com/openclaw/openclaw/pull/190269): 52 completed days open
-- [openclaw/openclaw#190799](https://github.com/openclaw/openclaw/pull/190799): 52 completed days open
-- [openclaw/openclaw#193128](https://github.com/openclaw/openclaw/pull/193128): 49 completed days open
-- [openclaw/openclaw#194440](https://github.com/openclaw/openclaw/pull/194440): 47 completed days open
-- [openclaw/openclaw#196719](https://github.com/openclaw/openclaw/pull/196719): 43 completed days open
-- [Moonfin-Client/Moonfin-Core#2947](https://github.com/Moonfin-Client/Moonfin-Core/pull/2947): 2 completed days open
-- [Moonfin-Client/Moonfin-Core#2948](https://github.com/Moonfin-Client/Moonfin-Core/pull/2948): 2 completed days open
+- [openclaw/openclaw#189881](https://github.com/openclaw/openclaw/pull/189881): 54 completed days open
+- [vorssaint/vorssaint-utils#3734](https://github.com/vorssaint/vorssaint-utils/pull/3734): 54 completed days open
+- [openclaw/openclaw#190269](https://github.com/openclaw/openclaw/pull/190269): 53 completed days open
+- [openclaw/openclaw#190799](https://github.com/openclaw/openclaw/pull/190799): 53 completed days open
+- [openclaw/openclaw#193128](https://github.com/openclaw/openclaw/pull/193128): 50 completed days open
+- [openclaw/openclaw#194440](https://github.com/openclaw/openclaw/pull/194440): 48 completed days open
+- [openclaw/openclaw#196719](https://github.com/openclaw/openclaw/pull/196719): 44 completed days open
+- [Moonfin-Client/Moonfin-Core#2947](https://github.com/Moonfin-Client/Moonfin-Core/pull/2947): 3 completed days open
+- [Moonfin-Client/Moonfin-Core#2948](https://github.com/Moonfin-Client/Moonfin-Core/pull/2948): 3 completed days open
 
 - **MERGED** · [freeCodeCamp/freeCodeCamp#71474: fix(curriculum): align callback review definitions](https://github.com/freeCodeCamp/freeCodeCamp/pull/71474) · merged 2026-10-31T11:09:15Z · patch +2/−2, 2 file changes
 - **MERGED** · [freeCodeCamp/freeCodeCamp#71484: fix(curriculum): handle weather data edge cases](https://github.com/freeCodeCamp/freeCodeCamp/pull/71484) · merged 2026-11-03T09:21:45Z · patch +228/−60, 2 file changes
@@ -125,7 +125,7 @@ Totals: 889 files, 135,611 code, 555 comment, 7,657 blank.
 
 ## Public contribution calendar
 
-2026-07-01 through 2026-12-24, reconstructed from public commit, issue, PR, review and repository contribution records. The displayed window begins 1 July 2026. Count is records, not hours or quality. Cell levels are zero, then four nonzero levels relative to the largest daily count in this window. This is not a promise of parity with GitHub's native graph.
+2026-07-01 through 2026-12-25, reconstructed from public commit, issue, PR, review and repository contribution records. The displayed window begins 1 July 2026. Count is records, not hours or quality. Cell levels are zero, then four nonzero levels relative to the largest daily count in this window. This is not a promise of parity with GitHub's native graph.
 
 - 2026-07-01: 1
 - 2026-07-02: 1
@@ -244,17 +244,18 @@ Totals: 889 files, 135,611 code, 555 comment, 7,657 blank.
 - 2026-12-18: 5
 - 2026-12-20: 3
 - 2026-12-21: 9
+- 2026-12-25: 2
 
 ### Activity mix
 
-Same public records, 2026-07-01 through 2026-12-24. Commits count commitCount; issues, pull requests, reviews and repository creations count contribution records. Private and restricted records are excluded.
+Same public records, 2026-07-01 through 2026-12-25. Commits count commitCount; issues, pull requests, reviews and repository creations count contribution records. Private and restricted records are excluded.
 
-- commits: 942
+- commits: 943
 - issues: 752
-- pull_requests: 715
+- pull_requests: 716
 - reviews: 11
 - repositories: 10
-- Total: 2430
+- Total: 2432
 
 
 ### Weekday frequency
@@ -265,14 +266,14 @@ Same calendar records grouped by UTC weekday. Counts are frequency, not effort.
 - Tue: 366
 - Wed: 287
 - Thu: 261
-- Fri: 423
+- Fri: 425
 - Sat: 526
 - Sun: 302
 
 ## Recent issue and PR events
 
+- 2026-12-25 · opened · [jerome-queck/alperins-weight-conjecture#5: feat: add cyclic equivariance and cyclic MRR 7.3](https://github.com/jerome-queck/alperins-weight-conjecture/pull/5)
 - 2026-12-21 · opened · [Moonfin-Client/Moonfin-Core#2948: Add an optional default speed for movies and episodes](https://github.com/Moonfin-Client/Moonfin-Core/pull/2948)
-- 2026-12-21 · opened · [Moonfin-Client/Moonfin-Core#2947: Open subtitle delay from the player bar and put timing and download first](https://github.com/Moonfin-Client/Moonfin-Core/pull/2947)
 
 The profile shows two matching issue/PR events sampled from the latest 300 public GitHub events. GitHub retains at most 30 days of public events. This is not a complete history. Aggregate counts and the calendar include all public projects. Featured exclusions apply to selected projects and the feed. Every source must succeed before publication. Failed refreshes retain the previous published snapshot and timestamp. Scheduled runs can be delayed or disabled by GitHub. One Git commit publishes the payload; CDN caches can refresh separately.
 

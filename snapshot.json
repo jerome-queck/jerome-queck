@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-12-24T07:31:21.253289+00:00",
-  "observed_to": "2026-12-24T07:32:11.583702+00:00",
-  "updated": "24 Dec 2026 07:32 UTC",
+  "observed_from": "2026-12-25T07:45:14.819867+00:00",
+  "observed_to": "2026-12-25T07:46:11.686429+00:00",
+  "updated": "25 Dec 2026 07:46 UTC",
   "counts": [
-    715,
-    694,
+    716,
+    695,
     589
   ],
   "calendar_start": "2026-07-01",
-  "calendar_end": "2026-12-24",
+  "calendar_end": "2026-12-25",
   "calendar_days": {
     "2026-07-26": 25,
     "2026-07-25": 72,
@@ -100,6 +100,7 @@
     "2026-11-23": 2,
     "2026-11-22": 25,
     "2026-12-14": 5,
+    "2026-12-25": 2,
     "2026-12-21": 9,
     "2026-12-20": 3,
     "2026-12-18": 5,
@@ -130,9 +131,9 @@
     "2026-11-11": 1
   },
   "calendar_kinds": {
-    "commits": 942,
+    "commits": 943,
     "issues": 752,
-    "pull_requests": 715,
+    "pull_requests": 716,
     "reviews": 11,
     "repositories": 10
   },
@@ -142,7 +143,7 @@
     "2026-09": 133,
     "2026-10": 152,
     "2026-11": 107,
-    "2026-12": 132
+    "2026-12": 133
   },
   "projects": [
     {
@@ -481,18 +482,18 @@
   },
   "recent_events": [
     {
+      "url": "https://github.com/jerome-queck/alperins-weight-conjecture/pull/5",
+      "title": "feat: add cyclic equivariance and cyclic MRR 7.3",
+      "repo": "jerome-queck/alperins-weight-conjecture",
+      "number": 5,
+      "date": "2026-12-25",
+      "action": "opened"
+    },
+    {
       "url": "https://github.com/Moonfin-Client/Moonfin-Core/pull/2948",
       "title": "Add an optional default speed for movies and episodes",
       "repo": "Moonfin-Client/Moonfin-Core",
       "number": 2948,
-      "date": "2026-12-21",
-      "action": "opened"
-    },
-    {
-      "url": "https://github.com/Moonfin-Client/Moonfin-Core/pull/2947",
-      "title": "Open subtitle delay from the player bar and put timing and download first",
-      "repo": "Moonfin-Client/Moonfin-Core",
-      "number": 2947,
       "date": "2026-12-21",
       "action": "opened"
     }

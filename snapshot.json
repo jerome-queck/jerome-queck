@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "observed_from": "2026-12-26T07:23:24.442774+00:00",
-  "observed_to": "2026-12-26T07:24:22.146513+00:00",
-  "updated": "26 Dec 2026 07:24 UTC",
+  "observed_from": "2026-12-27T07:22:25.623530+00:00",
+  "observed_to": "2026-12-27T07:23:21.954555+00:00",
+  "updated": "27 Dec 2026 07:23 UTC",
   "counts": [
-    716,
-    695,
+    728,
+    706,
     589
   ],
   "calendar_start": "2026-07-01",
-  "calendar_end": "2026-12-26",
+  "calendar_end": "2026-12-27",
   "calendar_days": {
     "2026-07-26": 25,
     "2026-07-25": 72,
@@ -100,6 +100,8 @@
     "2026-11-23": 2,
     "2026-11-22": 25,
     "2026-12-14": 5,
+    "2026-12-27": 13,
+    "2026-12-26": 11,
     "2026-12-25": 2,
     "2026-12-21": 9,
     "2026-12-20": 3,
@@ -131,9 +133,9 @@
     "2026-11-11": 1
   },
   "calendar_kinds": {
-    "commits": 943,
+    "commits": 955,
     "issues": 752,
-    "pull_requests": 716,
+    "pull_requests": 728,
     "reviews": 11,
     "repositories": 10
   },
@@ -143,7 +145,7 @@
     "2026-09": 133,
     "2026-10": 152,
     "2026-11": 107,
-    "2026-12": 133
+    "2026-12": 144
   },
   "projects": [
     {
@@ -178,18 +180,18 @@
       "repository_url": "https://github.com/Jerome-Group/academic-os",
       "default_branch": "main",
       "head": {
-        "oid": "e0f2c1d0555cf39811e27fab49ca281e7b503179",
-        "committed_at": "2026-12-12T18:42:03Z",
-        "url": "https://github.com/Jerome-Group/academic-os/commit/e0f2c1d0555cf39811e27fab49ca281e7b503179"
+        "oid": "53d93a5905e86fe63d635417ebdd1d11925c6d25",
+        "committed_at": "2026-12-27T07:09:23Z",
+        "url": "https://github.com/Jerome-Group/academic-os/commit/53d93a5905e86fe63d635417ebdd1d11925c6d25"
       },
       "release": null,
       "language_bytes": {
-        "TypeScript": 3396684,
-        "JavaScript": 491929,
-        "TeX": 375594,
-        "Python": 68238,
-        "TLA": 34064,
-        "Mermaid": 16381,
+        "TypeScript": 3545381,
+        "JavaScript": 499392,
+        "TeX": 375600,
+        "Python": 74004,
+        "TLA": 35589,
+        "Mermaid": 17549,
         "Shell": 10643
       }
     }
@@ -312,53 +314,53 @@
       },
       {
         "repo": "Jerome-Group/academic-os",
-        "head": "e0f2c1d0555cf39811e27fab49ca281e7b503179",
-        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/e0f2c1d0555cf39811e27fab49ca281e7b503179",
-        "archive_files": 860,
+        "head": "53d93a5905e86fe63d635417ebdd1d11925c6d25",
+        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/53d93a5905e86fe63d635417ebdd1d11925c6d25",
+        "archive_files": 942,
         "skipped_links": 0,
-        "uncounted_files": 72,
+        "uncounted_files": 84,
         "by_language": {
           "TypeScript": {
-            "files": 549,
-            "code": 97082,
-            "comment": 158,
-            "blank": 4608
+            "files": 599,
+            "code": 124865,
+            "comment": 140,
+            "blank": 5531
           },
           "JavaScript": {
-            "files": 50,
-            "code": 9805,
-            "comment": 233,
-            "blank": 241
+            "files": 56,
+            "code": 12770,
+            "comment": 239,
+            "blank": 368
           },
           "Markdown": {
-            "files": 92,
-            "code": 5533,
+            "files": 103,
+            "code": 6821,
             "comment": 11,
-            "blank": 1548
+            "blank": 1699
           },
           "JSON": {
-            "files": 40,
-            "code": 4104,
+            "files": 41,
+            "code": 4452,
             "comment": 0,
             "blank": 0
           },
           "TeX": {
             "files": 26,
-            "code": 2927,
+            "code": 2930,
             "comment": 122,
-            "blank": 130
+            "blank": 131
           },
           "Python": {
             "files": 4,
-            "code": 1190,
-            "comment": 5,
-            "blank": 128
+            "code": 1284,
+            "comment": 27,
+            "blank": 137
           },
           "TLA+": {
-            "files": 18,
-            "code": 714,
+            "files": 19,
+            "code": 966,
             "comment": 0,
-            "blank": 154
+            "blank": 190
           },
           "Bourne Shell": {
             "files": 2,
@@ -368,28 +370,28 @@
           },
           "zsh": {
             "files": 2,
-            "code": 55,
+            "code": 141,
             "comment": 0,
-            "blank": 11
+            "blank": 18
           },
           "YAML": {
-            "files": 4,
-            "code": 30,
+            "files": 5,
+            "code": 34,
             "comment": 0,
             "blank": 0
           },
           "INI": {
             "files": 1,
-            "code": 18,
+            "code": 15,
             "comment": 0,
             "blank": 4
           }
         },
         "totals": {
-          "files": 788,
-          "code": 121675,
-          "comment": 529,
-          "blank": 6855
+          "files": 858,
+          "code": 154495,
+          "comment": 539,
+          "blank": 8109
         }
       }
     ],
@@ -402,45 +404,45 @@
       },
       "INI": {
         "files": 2,
-        "code": 28,
+        "code": 25,
         "comment": 0,
         "blank": 6
       },
       "JSON": {
-        "files": 48,
-        "code": 4836,
+        "files": 49,
+        "code": 5184,
         "comment": 0,
         "blank": 0
       },
       "JavaScript": {
-        "files": 51,
-        "code": 9806,
-        "comment": 233,
-        "blank": 241
+        "files": 57,
+        "code": 12771,
+        "comment": 239,
+        "blank": 368
       },
       "Markdown": {
-        "files": 111,
-        "code": 6252,
+        "files": 122,
+        "code": 7540,
         "comment": 22,
-        "blank": 1749
+        "blank": 1900
       },
       "Python": {
         "files": 5,
-        "code": 1269,
-        "comment": 6,
-        "blank": 148
+        "code": 1363,
+        "comment": 28,
+        "blank": 157
       },
       "TLA+": {
-        "files": 19,
-        "code": 789,
+        "files": 20,
+        "code": 1041,
         "comment": 0,
-        "blank": 166
+        "blank": 202
       },
       "TeX": {
         "files": 26,
-        "code": 2927,
+        "code": 2930,
         "comment": 122,
-        "blank": 130
+        "blank": 131
       },
       "Text": {
         "files": 4,
@@ -449,10 +451,10 @@
         "blank": 0
       },
       "TypeScript": {
-        "files": 610,
-        "code": 109224,
-        "comment": 172,
-        "blank": 5163
+        "files": 660,
+        "code": 137007,
+        "comment": 154,
+        "blank": 6086
       },
       "XML": {
         "files": 1,
@@ -461,40 +463,40 @@
         "blank": 0
       },
       "YAML": {
-        "files": 6,
-        "code": 105,
+        "files": 7,
+        "code": 109,
         "comment": 0,
         "blank": 9
       },
       "zsh": {
         "files": 2,
-        "code": 55,
+        "code": 141,
         "comment": 0,
-        "blank": 11
+        "blank": 18
       }
     },
     "totals": {
-      "files": 889,
-      "code": 135611,
-      "comment": 555,
-      "blank": 7657
+      "files": 959,
+      "code": 168431,
+      "comment": 565,
+      "blank": 8911
     }
   },
   "recent_events": [
     {
-      "url": "https://github.com/jerome-queck/alperins-weight-conjecture/pull/5",
-      "title": "feat: add cyclic equivariance and cyclic MRR 7.3",
-      "repo": "jerome-queck/alperins-weight-conjecture",
-      "number": 5,
-      "date": "2026-12-25",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/874",
+      "title": "Inspect explicitly selected personal Modules by their Definition",
+      "repo": "Jerome-Group/academic-os",
+      "number": 874,
+      "date": "2026-12-27",
       "action": "opened"
     },
     {
-      "url": "https://github.com/Moonfin-Client/Moonfin-Core/pull/2948",
-      "title": "Add an optional default speed for movies and episodes",
-      "repo": "Moonfin-Client/Moonfin-Core",
-      "number": 2948,
-      "date": "2026-12-21",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/873",
+      "title": "Keep Task register readbacks consistent across interrupted work",
+      "repo": "Jerome-Group/academic-os",
+      "number": 873,
+      "date": "2026-12-27",
       "action": "opened"
     }
   ],

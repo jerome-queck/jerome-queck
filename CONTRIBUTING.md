@@ -1,20 +1,19 @@
 # Contributing
 
-Adapted from the Jerome Group public template for this personal profile repository.
-The workflow rules below apply here; organisation infrastructure is not inherited.
+This is the Jerome Group default. It describes the contribution flow across repositories.
+Repository-specific notes appear at the end.
 
 ## Before you write code
 
-**Open an issue first.** Not as a formality — as the cheaper half of the work. An issue is where
-the shape of a change gets argued, and a pull request that arrives without one is a proposal and
-an implementation fused together, so disagreeing with the proposal means throwing away the
-implementation.
+**External contributors open an issue before implementing a new proposal.**
+Use the issue to agree on the change. Issues are optional for authorized
+engineering.
 
-Pick the form that fits: a **Task** proposes a change you already know you want; a **Bug**
-reports something behaving wrongly. A question about *whether* something should be done at all
-belongs in the repository's own decision record, not here.
+When opening an issue, use the **Bug** form for behavior you can reproduce and
+a task issue to propose a concrete change. Use the repository's decision
+process for open questions about direction.
 
-Every issue lands on `needs-triage` and is then moved to exactly one of:
+Repositories using the shared triage labels move an issue from `needs-triage` to one of the following states.
 
 | Label | What it means |
 |-------|---------------|
@@ -24,35 +23,27 @@ Every issue lands on `needs-triage` and is then moved to exactly one of:
 | `ready-for-human` | Specified, but needs a person — credentials, judgement, or a manual check. |
 | `wontfix` | Deliberately not doing this. The comment says why. |
 
-There is no `in-progress` label. Whether something is being worked on is a question for the
-issue thread.
+If an issue exists, check its thread to see whether someone is working on it.
 
 ## Sending a change
 
-You will be working from a fork unless you have been given push access. Branch from the default
-branch; there is no naming convention to get wrong.
+Work from a fork unless you have push access. Branch from the default branch and follow any
+repository-specific naming convention.
 
-**A change is finished when its pull request is open, not when the commit exists.** That is true
-of a one-line fix as much as of a feature, and it is the job of whoever wrote the change —
-including an agent working unattended, whose own instructions may well stop at "commit". Push the
-branch and open the pull request. Nothing is merged by doing so, and an open pull request is the
-only form in which work here can be looked at at all.
+**Submit a change by opening its pull request.** Push the branch, open the PR and respond
+to review. The repository's maintainers decide when it is ready to merge.
 
-The following are contribution rules; GitHub branch protection has not been configured:
+The pull request shows the target repository's required approvals and checks.
 
 - **A pull request is required.** Nobody pushes to it directly.
-- **Zero approvals are required, and that is not an oversight** — the organisation has one
-  maintainer, so a required approval would be a second reviewer who does not exist. The pull
-  request itself is the review surface.
-- **A repository with CI requires its check to pass.** That is set per repository, once there is
-  a check worth requiring, so whether it applies to yours is visible on the pull request rather
-  than promised here.
+- **Pass the required checks if the repository has configured them.** The
+  checks that apply to this change are visible on its pull request.
 - **Merges are squashes, and history is linear.** Your branch does not need to be tidy; it needs
   to be one coherent change. If it is two changes, send two pull requests.
 - **Every review comment must be resolved before merge**, including your own.
 
-So: keep it small, describe *why* in the body — the diff already says what — and link the issue
-with `Closes #123`.
+Keep the change small and describe *why* in the PR body. If it closes an
+issue, link it with `Closes #123`.
 
 ## Disclosing AI assistance
 
@@ -72,34 +63,33 @@ a guessed address credits a stranger.
 
 Wrote it yourself? Then it is `Assisted-by: none`, and no second trailer. **Every** commit says who
 helped, including the ones where the answer is nobody — because a rule where silence sometimes
-means "a human wrote this" and sometimes means "somebody forgot" discloses nothing either time
-(ADR-0041). It costs a word, and it is the only word this rule has ever asked you to invent.
+means "a human wrote this" and sometimes means "somebody forgot" discloses nothing either time. It costs a word, and it is the only word this rule has ever asked you to invent.
 
-**The commits GitHub writes are not yours, and the rule does not reach them.** It writes two, both
-after every check has passed and neither editable by anybody: the *squash* commit that lands on
-`main`, where an aggregated `Co-authored-by:` block is appended after a `---------` separator and
-your trailers end up mid-message; and the `Merge branch 'main' into …` commit that the **Update
-branch** button writes when your branch has fallen behind. The check skips a merge commit and is
-never run over `main`, so neither is yours to get right — and neither is a licence to leave a
-trailer off a commit you did write.
+**The attribution rule covers commits you write.** GitHub generates its own squash and
+branch-update commits. Include attribution in the PR body and each commit you author.
 
 ## What gets a change rejected
 
-Not much, and none of it is about style — formatting and lint are automated so they are never a
-review topic. The recurring three are: it does something the issue did not ask for; it explains
-in a comment what the code should have said in a name; or it leaves the repository's `MAP.md`
-describing a layout that no longer exists.
+Run the target repository's formatting and lint checks where configured.
+A change can be rejected when it exceeds its agreed scope, uses a comment
+to explain what a name could convey, or leaves the repository's feature map
+describing behavior that no longer exists.
 
 ## Conduct and security
 
-Be respectful. Report sensitive security issues privately to the repository owner; never post
-credentials or exploit details in public issues. This personal repo does not inherit the organisation’s community files.
+Behaviour is governed by our Code of Conduct — conduct@jeromegroup.org. Vulnerabilities go to
+security@jeromegroup.org and never into a public issue. Read the [Code of Conduct](CODE_OF_CONDUCT.md) and
+[security policy](SECURITY.md) for the reporting routes.
 
-Never commit a credential. No conformance workflow is installed here. Any credential pushed
-has reached GitHub and potentially other clones. A force-push does not undo that exposure.
+Never commit a credential. A check that detects one after a push cannot revoke it. By then it may
+have reached GitHub's servers, logs, or clones. A force-push only removes it from the branch.
 
-So the response to that check failing is, in order: **rotate or revoke the credential**, then take
+If a credential was exposed, act in this order: **rotate or revoke the credential**, then take
 it out of the code, then rewrite the branch. The first step is the fix and the other two are
-tidying up. If the value is not a credential at all — a fixture, a documented example — say so on
-the line itself with a `# gitleaks:allow` comment, which is an assertion that the value opens
-nothing, so make sure it does.
+tidying up. For a non-secret fixture or example, verify that it grants no access before using the
+repository's scanner exception process.
+
+## Repository-specific instructions
+
+<!-- repository-specific:start -->
+<!-- repository-specific:end -->

@@ -1,3 +1,0 @@
-fonttools==4.55.3
-uharfbuzz==0.43.0
-Pillow==13.0.0

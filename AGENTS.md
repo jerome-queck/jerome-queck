@@ -1,101 +1,113 @@
-# AGENTS.md — jerome-queck/jerome-queck
+# Working in this repository
 
-> Canonical instruction file for AI agents (Claude Code and others) working in this repo.
-> `CLAUDE.md` is a symlink to this file, so the two can never drift.
+Use `pstack:poteto-mode` for engineering. Find the installed skill by name in
+your agent's skill catalog and invoke it through the host's skill interface.
+Read the repository's own entry points before editing. Define the user
+outcome, the smallest change that delivers it, and an observable check. Own
+routine decisions within the request. Ask the owner about product direction,
+material risk, or major gaps. Prototype an uncertain choice when an
+observable result can settle it. Use `pstack:architect` for consequential
+interfaces, `pstack:figure-it-out` for multi-stage migrations, and Poteto's
+bug-fix playbook for hard regressions.
 
-## What this repo is
+## Start and close out
 
-Jerome Queck’s GitHub profile: mathematics and software, selected public projects, and original visual assets. The root README is the profile surface; exploratory designs remain on prototype branches. Data graphic definitions and regeneration commands live in `docs/design/data-graphics.md`.
+At task start and closeout, account for dirty or diverged checkouts, local and
+remote branches, and open PRs. Keep one branch per active PR, with an owner
+and purpose. Isolate dirty or diverged work and preserve unique work and
+evidence with a verified recovery point. Then fetch and prune remote refs and
+fast-forward clean main to the protected base. Check job and service
+dependencies before retiring branches or checkouts. Verify branch deletion
+locally and on GitHub and sync main after delivery. Record exceptions. Use
+verified external storage where the host requires it and keep credentials and
+private data out of Git.
 
-- **Visibility:** public
-- **Owner:** [jerome-queck](https://github.com/jerome-queck)
-- **Related organisation:** [Jerome-Group](https://github.com/Jerome-Group)
+## Put rules in code
 
-## Getting it running
+Make the safe operation the easy call. Express ownership and boundaries in
+the API, types, directory structure, or dependency rules. When a mistake
+repeats, fix its cause, add an actionable lint, test, or executable constraint,
+and remove the workaround agents could copy. Reproduce failures through normal
+entry points and repair any verifier that missed them. Give temporary
+mitigations an owner and a removal condition. Keep prose for intent,
+operation, and decisions that require judgment.
 
-Python 3 collects public facts and generates contribution/repository panels in GitHub Actions. `data/projects.json` controls the two authored selections. Install the pinned typography dependencies with `python3 -m pip install -r requirements.txt`. Run `python3 -m unittest discover -s tests` and Ruff format/check. Review Markdown and image assets directly. Before publication, validate relative links, image rendering, light/dark appearance and mobile readability on GitHub.
+Issues, specs and ADRs are optional for authorized engineering. Use
+`pstack:no-prose` when substantially revising guidance. Encode repeatable
+constraints first and prune only where matched behavior checks justify it.
 
-## Conventions
+Update README when described behavior changes. During dependency upkeep,
+group and cap routine Dependabot updates, prioritize security fixes, and run
+the checks relevant to the affected dependency or workflow.
 
-- Default branch: `main`.
-- Domain glossary lives in `CONTEXT.md`; decisions are recorded as ADRs in `docs/adr/`.
-- Keep secrets out of the repo. **Never commit a token.** No automated secret scanner is configured yet. A published credential must be rotated
-  first, then removed. The full response is in `CONTRIBUTING.md`.
+## Give agents a way to verify
 
-## Code standards
+This repository owns its runnable driver, feature map, skills, checks and
+pass criteria. Read its discoverable verify skill and the relevant feature
+entry before changing a journey. When the first runnable path exists, add
+or repair the agent CLI, feature map and verify skill together. The CLI must
+start, inspect, drive and verify real behavior with isolated state. The map
+names the entry point, intended outcome and evidence. Use
+`pstack:create-verification-skill` for missing coverage and
+`pstack:maintain-verification-skill` when a journey changes. Keep the underlying
+repo commands callable locally without Pstack or another repository.
+Version the schema, profile, coverage, proof format and capability pointers
+in this repository.
 
-`CODING_STANDARDS.md` is the full version: the burden is on the code, not on docs — names,
-placement and small cohesive units carry the *what*, and docs carry only the *why*. `MAP.md` is
-required at the root and updated in the same pull request as any top-level change.
+Give each real subsystem a dedicated formal skill, source bindings, a
+runnable suite and a named negative control that fails for the expected
+reason. Use `pstack:create-formal-verification-skill` to add missing coverage
+and `pstack:maintain-formal-verification-skill` when covered code changes.
+Chart important user and internal flows, including flows across subsystems.
+Use `pstack:statechart` to compare chart transitions with the executed model and
+real behavior. Replay normal, failure, and recovery cases through the product
+entry point. Record bounds, source identity, counterexamples, unreplayed edges,
+and environment limits. Use runtime evidence suited to the claim. Keep
+model, fixture and live evidence distinct.
+Use a lightweight profile only with the owner's explicit decision.
 
-## How work flows
+## Review, land and check delivery
 
-`CONTRIBUTING.md` here is the full version — the Organisation's, copied so it is a file an agent
-can read. In short: an issue first, then a pull request; no commit lands on `main` directly.
+Review the change and its verification at the exact PR head and protected
+base. Open a focused PR with the reason and evidence. Run local verification,
+confirm the required checks on those same coordinates, and resolve review
+comments. Make an explicit protected squash decision. Read back the merged
+commit and tree, and exercise the deployed or installed result where it
+applies. Record verification and merge timings separately. Report what's
+observed and any blocked checks. Close out the checkout after preserving
+evidence and verified recovery.
 
-**A change to this repository's files is finished when its pull request is open — not when the
-commit exists.** Branch, commit, **push, and open the pull request**, without asking whether to;
-nothing is merged by them. This outranks any instruction that stops earlier — a skill whose last
-step is "commit your work" has described the middle of the job. It reaches file changes and
-nothing else: a session that changes no file owes no pull request, and the only other thing that
-stops you is the author saying, here, that they want the commit alone.
+## Keep the template baseline
 
-Before you stop, every acceptance criterion you satisfied is ticked on the issue and every one you
-did not is left unticked and explained — `docs/agents/acceptance-criteria.md`.
+Use the template versions of AGENTS.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md
+and SECURITY.md. Keep their complete shared text and put repo-specific
+instructions only inside the section each file designates. Preserve the
+repo's recorded LICENSE choice, including absence before a choice.
+Run the template guard using protected-base code and bytes. Review shared
+baseline and license changes explicitly before applying them.
 
-## Commit & PR attribution
+During adoption, start a fresh AGENTS.md by copying the complete approved
+template file verbatim. Read the old AGENTS.md only to extract every
+instruction genuinely specific to this repository. Add those instructions
+only inside the copy's existing repository-specific section. Review agent
+instruction files at every level and their linked guides. Delete inherited
+common rules from local content.
 
-Every commit **you write**, and every pull-request body, ends with an `Assisted-by:` trailer —
-plus a `Co-authored-by:` for a model whose vendor address is verified — as its **last,
-contiguous** lines. Wrote it yourself? Then it is `Assisted-by: none`, never no trailer at all.
-The commits GitHub writes are not yours either: the squash on `main` and the merge the **Update
-branch** button makes are the platform's text, so the check skips a merge commit and is never run
-over `main`. Both are argued in ADR-0040 and ADR-0041 **in the management hub**, whose numbering is
-not this repository's. The full rule and the verified allowlist are in
-`CONTRIBUTING.md`; an effort suffix is recorded only when one is explicitly set, and a mode
-(Ultracode) is never recorded as one.
+Read the [local engineering guide](docs/engineering.md) for the first
+runnable change, verification evidence, or template guard commands. Normal
+product work starts in this checkout and uses its own tools and guidance.
 
-## Agent skills
+## Repository-specific instructions
 
-### The route through the skills
+<!-- repository-specific:start -->
+### Jerome Queck
 
-Where a piece of work starts, what hands on to what, and where research and prototypes live. See
-`docs/agents/workflow.md` before inventing a route.
+The root README and Jerome Group’s profile share their artwork and records.
+Present mathematics and software together. Keep Clarifold and Doomsday Protocol
+off the page until the owner changes that decision. Artwork has no blanket
+license. Leave the generated `profile-data` ref to the shared refresh.
 
-### Issue tracker
-
-GitHub Issues on this repository, via the `gh` CLI. `docs/agents/issue-tracker.md` carries the
-operations, including wayfinding (`/wayfinder` falls back to local markdown without it).
-
-### Labels
-
-Five canonical triage roles, managed in this repository. See `docs/agents/triage-labels.md`.
-This personal repository is not managed by the organisation’s Terraform.
-
-### Acceptance criteria
-
-Ticked on the issue, never falsely; what could not be done is a not-doing line in the pull-request
-body, and the drift block has a fixed shape. See `docs/agents/acceptance-criteria.md`.
-
-### Domain docs
-
-Single-context: `CONTEXT.md` + `docs/adr/` at the repo root. See `docs/agents/domain.md`.
-
-### Dependency updates
-
-Surfaced at both ends of any session that touches a pull request — `docs/agents/dependencies.md`.
-Note its **first** merge condition: this repository auto-merges nothing until it opts in, and a
-skeleton CI has not earned that.
-
-## Repository notes
-
-- Represent mathematics, software and open-source work without presenting Jerome as exclusively a mathematics profile. The visual direction may use mathematical ideas.
-- Do not feature Clarifold or Doomsday Protocol until the Owner changes that decision.
-- Record reversible design choices in `docs/design/decisions.md`; glossary terms only in `CONTEXT.md`.
-- No blanket licence has been selected. Do not assume generated images establish rights or apply a code licence to artwork.
-- Bootstrap exception: the initial empty commit establishes `main`; subsequent file changes use pull requests.
-- Keep graphic text outlined through `scripts/profile_style.py`; preserve native equivalents and full Unicode dynamic titles in the snapshot.
-- Schema 4 requires complete public contribution kinds, upstream PR records with patch counts, selected repository language bytes, and pinned cloc counts at all selected repositories’ recorded public commits. The visible top ten uses physical code lines, including classified data, markup and configuration across all authors. Missing or truncated input must fail, never become a zero-valued chart. Displayed calendar/cadence windows begin in July 2026; all-time counters retain their stated scope.
-- Read `.agents/skills/verify/SKILL.md` before visual acceptance. Actual GitHub desktop/mobile, light/dark, motion and reduced-motion evidence is required; local previews alone do not prove it.
-- Read `.agents/skills/profile-publication/SKILL.md` after changing covered collection, rendering, publication or fixtures. A source-drift failure requires mapping review, not blindly refreshing hashes.
-- Maintain the browser feature map after UI or source changes and the publication model after covered-code changes. Follow the installed pstack maintenance skills, resolve their current paths, and preserve failed evidence. No recurring automation is implied.
+Use `bin/profile-agent features`, `bin/profile-agent schema` and the
+[verify skill](.agents/skills/verify/SKILL.md). Follow the
+[refresh procedure](profile/lifecycle.md) when changing links.
+<!-- repository-specific:end -->

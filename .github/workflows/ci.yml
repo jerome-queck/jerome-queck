@@ -1,19 +1,26 @@
-name: CI
-on: [push, pull_request]
+name: Verify profile
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
 permissions:
   contents: read
 jobs:
-  check:
+  profile:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - run: python3 -m pip install ruff==0.16.6 -r requirements.txt
-      - run: ruff format --check scripts tests formal
-      - run: ruff check scripts tests formal
-      - run: python3 -m unittest discover -s tests
-      - run: python3 formal/check.py
-      - run: npm install --prefix "$RUNNER_TEMP/profile-browser-runtime" --no-audit --no-fund --ignore-scripts --save-exact playwright@1.62.1 pngjs@7.0.0
-      - run: NODE_PATH="$RUNNER_TEMP/profile-browser-runtime/node_modules" node --test .agents/skills/verify/scripts/drive.test.cjs
+      - name: Exercise public examples and replay controls
+        shell: bash
+        run: |
+          set -euo pipefail
+          bin/profile-agent schema
+          bin/profile-agent preview "$RUNNER_TEMP/example"
+          bin/profile-agent check-example "$RUNNER_TEMP/example"
+          bin/profile-agent suite community-files
+          bin/profile-agent suite public-records
+          bin/profile-agent suite profile-rendering

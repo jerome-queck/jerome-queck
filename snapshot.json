@@ -1,942 +1,106 @@
 {
-  "schema_version": 4,
-  "observed_from": "2026-12-29T08:25:51.694655+00:00",
-  "observed_to": "2026-12-29T08:26:48.753716+00:00",
-  "updated": "29 Dec 2026 08:26 UTC",
-  "counts": [
-    774,
-    753,
-    591
-  ],
-  "calendar_start": "2026-07-01",
-  "calendar_end": "2026-12-29",
-  "calendar_days": {
-    "2026-07-26": 25,
-    "2026-07-25": 72,
-    "2026-07-20": 5,
-    "2026-07-11": 7,
-    "2026-07-06": 7,
-    "2026-07-04": 3,
-    "2026-07-03": 4,
-    "2026-07-16": 1,
-    "2026-07-15": 1,
-    "2026-07-10": 1,
-    "2026-07-09": 1,
-    "2026-07-07": 2,
-    "2026-07-05": 1,
-    "2026-07-02": 1,
-    "2026-07-01": 1,
-    "2026-08-25": 18,
-    "2026-08-24": 9,
-    "2026-08-23": 11,
-    "2026-08-22": 32,
-    "2026-08-21": 4,
-    "2026-08-20": 10,
-    "2026-08-19": 20,
-    "2026-08-18": 19,
-    "2026-08-17": 36,
-    "2026-08-16": 27,
-    "2026-08-15": 31,
-    "2026-08-14": 51,
-    "2026-08-13": 51,
-    "2026-08-12": 34,
-    "2026-08-11": 68,
-    "2026-08-10": 58,
-    "2026-08-09": 16,
-    "2026-08-08": 14,
-    "2026-07-29": 2,
-    "2026-09-22": 80,
-    "2026-09-21": 60,
-    "2026-09-20": 12,
-    "2026-09-19": 42,
-    "2026-09-18": 29,
-    "2026-09-17": 26,
-    "2026-09-16": 46,
-    "2026-09-15": 22,
-    "2026-09-14": 7,
-    "2026-09-10": 32,
-    "2026-09-08": 10,
-    "2026-09-06": 2,
-    "2026-08-31": 6,
-    "2026-08-27": 3,
-    "2026-08-26": 11,
-    "2026-08-29": 3,
-    "2026-10-18": 10,
-    "2026-10-10": 8,
-    "2026-10-04": 21,
-    "2026-10-03": 126,
-    "2026-10-02": 91,
-    "2026-10-11": 2,
-    "2026-09-26": 16,
-    "2026-09-23": 1,
-    "2026-10-20": 1,
-    "2026-11-14": 9,
-    "2026-11-13": 26,
-    "2026-11-06": 42,
-    "2026-11-05": 45,
-    "2026-11-03": 9,
-    "2026-11-01": 17,
-    "2026-10-25": 51,
-    "2026-10-24": 21,
-    "2026-10-23": 95,
-    "2026-10-22": 54,
-    "2026-11-12": 6,
-    "2026-11-09": 4,
-    "2026-11-07": 3,
-    "2026-11-02": 5,
-    "2026-10-31": 29,
-    "2026-12-13": 16,
-    "2026-12-12": 35,
-    "2026-12-11": 14,
-    "2026-12-10": 3,
-    "2026-12-05": 1,
-    "2026-12-04": 22,
-    "2026-12-03": 25,
-    "2026-12-02": 163,
-    "2026-12-01": 115,
-    "2026-11-30": 30,
-    "2026-11-29": 58,
-    "2026-11-24": 12,
-    "2026-11-23": 2,
-    "2026-11-22": 25,
-    "2026-12-14": 5,
-    "2026-12-29": 20,
-    "2026-12-28": 10,
-    "2026-12-27": 80,
-    "2026-12-26": 11,
-    "2026-12-25": 2,
-    "2026-12-21": 9,
-    "2026-12-20": 3,
-    "2026-12-18": 5,
-    "2026-12-17": 1,
-    "2026-11-28": 51,
-    "2026-11-21": 8,
-    "2026-11-16": 1,
-    "2026-11-10": 6,
-    "2026-11-04": 5,
-    "2026-10-27": 1,
-    "2026-10-26": 1,
-    "2026-10-17": 12,
-    "2026-10-05": 1,
-    "2026-10-01": 1,
-    "2026-09-30": 1,
-    "2026-09-29": 1,
-    "2026-09-28": 3,
-    "2026-09-27": 1,
-    "2026-09-07": 16,
-    "2026-09-05": 3,
-    "2026-09-04": 1,
-    "2026-09-03": 1,
-    "2026-09-02": 1,
-    "2026-09-01": 2,
-    "2026-08-30": 4,
-    "2026-08-28": 1,
-    "2026-07-24": 37,
-    "2026-11-11": 1
+  "as_of": "2026-12-29T22:35:19Z",
+  "code_lines": 2132827,
+  "languages": {
+    "ANTLR Grammar": 3947,
+    "Bourne Again Shell": 1297,
+    "Bourne Shell": 7469,
+    "C": 213,
+    "C#": 1531,
+    "C++": 852,
+    "CSS": 4527,
+    "CSV": 5944,
+    "Dockerfile": 350,
+    "Go": 680,
+    "HTML": 10123,
+    "INI": 58,
+    "JSON": 1029260,
+    "Java": 95,
+    "JavaScript": 41602,
+    "Jupyter Notebook": 0,
+    "Lean": 117350,
+    "Lua": 3729,
+    "MSBuild script": 43,
+    "Markdown": 147207,
+    "OCaml": 20,
+    "Python": 464403,
+    "Rust": 188,
+    "SQL": 5,
+    "SVG": 362,
+    "Swift": 38579,
+    "TLA+": 9965,
+    "TOML": 579,
+    "TeX": 29581,
+    "Text": 33111,
+    "TypeScript": 173789,
+    "XML": 161,
+    "YAML": 4874,
+    "diff": 674,
+    "make": 83,
+    "zsh": 176
   },
-  "calendar_kinds": {
-    "commits": 1004,
-    "issues": 754,
-    "pull_requests": 774,
-    "reviews": 11,
-    "repositories": 10
+  "merged": 2441,
+  "months": {
+    "2026-07": 89,
+    "2026-08": 396,
+    "2026-09": 341,
+    "2026-10": 473,
+    "2026-11": 281,
+    "2026-12": 861
   },
-  "merge_months": {
-    "2026-07": 17,
-    "2026-08": 153,
-    "2026-09": 133,
-    "2026-10": 152,
-    "2026-11": 107,
-    "2026-12": 191
-  },
-  "projects": [
-    {
-      "repo": "Jerome-Group/ntulearn",
-      "name": "NTULearn Sync",
-      "group": "software",
-      "url": "https://github.com/Jerome-Group/ntulearn",
-      "summary": "Turns course pages and announcements into Markdown and saves attachments in their original formats.",
-      "repository_url": "https://github.com/Jerome-Group/ntulearn",
-      "default_branch": "main",
-      "head": {
-        "oid": "ff794962f418faa7b9b68cd527eed5a955736f11",
-        "committed_at": "2026-12-29T00:34:33Z",
-        "url": "https://github.com/Jerome-Group/ntulearn/commit/ff794962f418faa7b9b68cd527eed5a955736f11"
-      },
-      "release": null,
-      "language_bytes": {
-        "TypeScript": 483326,
-        "Python": 4182,
-        "TLA": 3644,
-        "Mermaid": 1840,
-        "Shell": 1477,
-        "JavaScript": 19
-      }
+  "projects": {
+    "Jerome-Group/academic-os": {
+      "merged": 440,
+      "stars": 0
     },
-    {
-      "repo": "Jerome-Group/academic-os",
-      "name": "Academic OS",
-      "group": "software",
-      "url": "https://github.com/Jerome-Group/academic-os",
-      "summary": "Checks source structure, freshness and missing material alongside tasks and calendars.",
-      "repository_url": "https://github.com/Jerome-Group/academic-os",
-      "default_branch": "main",
-      "head": {
-        "oid": "e031e4eb3b6b9744e9e9cd522cc1969dc7999dde",
-        "committed_at": "2026-12-29T03:12:55Z",
-        "url": "https://github.com/Jerome-Group/academic-os/commit/e031e4eb3b6b9744e9e9cd522cc1969dc7999dde"
-      },
-      "release": null,
-      "language_bytes": {
-        "TypeScript": 4833321,
-        "JavaScript": 763990,
-        "TeX": 375886,
-        "Python": 173017,
-        "TLA": 47844,
-        "Mermaid": 20458,
-        "Shell": 17613
-      }
+    "Jerome-Group/formalith": {
+      "merged": 11,
+      "stars": 0
+    },
+    "Jerome-Group/ntulearn": {
+      "merged": 188,
+      "stars": 0
+    },
+    "jerome-queck/alperins-weight-conjecture": {
+      "merged": 5,
+      "stars": 0
     }
-  ],
-  "source_lines": {
-    "tool": {
-      "name": "cloc",
-      "version": "2.10",
-      "sha256": "bf59272455172108072a0a106379f7509fd4349bdcfd85203bac038ccd286d83",
-      "source": "https://raw.githubusercontent.com/AlDanial/cloc/eb5cef64db2b2d4380f501568cc584b7cab4ba50/cloc"
-    },
-    "rules": {
-      "excluded_dirs": [
-        ".git",
-        ".hg",
-        ".svn",
-        ".bzr",
-        ".cvs",
-        ".snapshot",
-        "node_modules",
-        "vendor",
-        "dist",
-        "build",
-        ".next",
-        ".open-next",
-        ".venv",
-        "venv",
-        "coverage",
-        "__pycache__",
-        ".terraform",
-        "site-packages"
+  },
+  "repositories": 29,
+  "upstream": [
+    {
+      "prs": [
+        130275,
+        189784,
+        189855,
+        189960,
+        189993,
+        190257,
+        190282,
+        190299,
+        191609,
+        192478,
+        192745,
+        196709
       ],
-      "exclude_known_generated": true,
-      "count_duplicate_files": true,
-      "follow_links": false,
-      "sha256": "e891733e8327cf99f3c36ab0b834ca587217b7b0769f4c1b41e7ecc592d7afb4"
-    },
-    "repositories": [
-      {
-        "repo": "Jerome-Group/ntulearn",
-        "head": "ff794962f418faa7b9b68cd527eed5a955736f11",
-        "source_url": "https://codeload.github.com/Jerome-Group/ntulearn/tar.gz/ff794962f418faa7b9b68cd527eed5a955736f11",
-        "archive_files": 116,
-        "skipped_links": 0,
-        "uncounted_files": 14,
-        "by_language": {
-          "TypeScript": {
-            "files": 62,
-            "code": 12321,
-            "comment": 14,
-            "blank": 559
-          },
-          "JSON": {
-            "files": 8,
-            "code": 750,
-            "comment": 0,
-            "blank": 0
-          },
-          "Markdown": {
-            "files": 19,
-            "code": 746,
-            "comment": 11,
-            "blank": 207
-          },
-          "Python": {
-            "files": 1,
-            "code": 79,
-            "comment": 1,
-            "blank": 20
-          },
-          "TLA+": {
-            "files": 1,
-            "code": 75,
-            "comment": 0,
-            "blank": 12
-          },
-          "YAML": {
-            "files": 2,
-            "code": 75,
-            "comment": 0,
-            "blank": 9
-          },
-          "Bourne Shell": {
-            "files": 2,
-            "code": 44,
-            "comment": 0,
-            "blank": 3
-          },
-          "Text": {
-            "files": 4,
-            "code": 32,
-            "comment": 0,
-            "blank": 0
-          },
-          "XML": {
-            "files": 1,
-            "code": 27,
-            "comment": 0,
-            "blank": 0
-          },
-          "INI": {
-            "files": 1,
-            "code": 10,
-            "comment": 0,
-            "blank": 2
-          },
-          "JavaScript": {
-            "files": 1,
-            "code": 1,
-            "comment": 0,
-            "blank": 0
-          }
-        },
-        "totals": {
-          "files": 102,
-          "code": 14160,
-          "comment": 26,
-          "blank": 812
-        }
-      },
-      {
-        "repo": "Jerome-Group/academic-os",
-        "head": "e031e4eb3b6b9744e9e9cd522cc1969dc7999dde",
-        "source_url": "https://codeload.github.com/Jerome-Group/academic-os/tar.gz/e031e4eb3b6b9744e9e9cd522cc1969dc7999dde",
-        "archive_files": 992,
-        "skipped_links": 0,
-        "uncounted_files": 89,
-        "by_language": {
-          "TypeScript": {
-            "files": 619,
-            "code": 138162,
-            "comment": 144,
-            "blank": 5918
-          },
-          "JavaScript": {
-            "files": 72,
-            "code": 17209,
-            "comment": 274,
-            "blank": 513
-          },
-          "Markdown": {
-            "files": 108,
-            "code": 8453,
-            "comment": 11,
-            "blank": 1888
-          },
-          "JSON": {
-            "files": 40,
-            "code": 4555,
-            "comment": 0,
-            "blank": 0
-          },
-          "Python": {
-            "files": 7,
-            "code": 3143,
-            "comment": 130,
-            "blank": 344
-          },
-          "TeX": {
-            "files": 26,
-            "code": 2930,
-            "comment": 122,
-            "blank": 131
-          },
-          "TLA+": {
-            "files": 20,
-            "code": 1039,
-            "comment": 0,
-            "blank": 207
-          },
-          "Bourne Shell": {
-            "files": 3,
-            "code": 315,
-            "comment": 0,
-            "blank": 36
-          },
-          "zsh": {
-            "files": 2,
-            "code": 152,
-            "comment": 0,
-            "blank": 18
-          },
-          "YAML": {
-            "files": 5,
-            "code": 34,
-            "comment": 0,
-            "blank": 0
-          },
-          "INI": {
-            "files": 1,
-            "code": 15,
-            "comment": 0,
-            "blank": 4
-          }
-        },
-        "totals": {
-          "files": 903,
-          "code": 176007,
-          "comment": 681,
-          "blank": 9059
-        }
-      }
-    ],
-    "by_language": {
-      "Bourne Shell": {
-        "files": 5,
-        "code": 359,
-        "comment": 0,
-        "blank": 39
-      },
-      "INI": {
-        "files": 2,
-        "code": 25,
-        "comment": 0,
-        "blank": 6
-      },
-      "JSON": {
-        "files": 48,
-        "code": 5305,
-        "comment": 0,
-        "blank": 0
-      },
-      "JavaScript": {
-        "files": 73,
-        "code": 17210,
-        "comment": 274,
-        "blank": 513
-      },
-      "Markdown": {
-        "files": 127,
-        "code": 9199,
-        "comment": 22,
-        "blank": 2095
-      },
-      "Python": {
-        "files": 8,
-        "code": 3222,
-        "comment": 131,
-        "blank": 364
-      },
-      "TLA+": {
-        "files": 21,
-        "code": 1114,
-        "comment": 0,
-        "blank": 219
-      },
-      "TeX": {
-        "files": 26,
-        "code": 2930,
-        "comment": 122,
-        "blank": 131
-      },
-      "Text": {
-        "files": 4,
-        "code": 32,
-        "comment": 0,
-        "blank": 0
-      },
-      "TypeScript": {
-        "files": 681,
-        "code": 150483,
-        "comment": 158,
-        "blank": 6477
-      },
-      "XML": {
-        "files": 1,
-        "code": 27,
-        "comment": 0,
-        "blank": 0
-      },
-      "YAML": {
-        "files": 7,
-        "code": 109,
-        "comment": 0,
-        "blank": 9
-      },
-      "zsh": {
-        "files": 2,
-        "code": 152,
-        "comment": 0,
-        "blank": 18
-      }
-    },
-    "totals": {
-      "files": 1005,
-      "code": 190167,
-      "comment": 707,
-      "blank": 9871
-    }
-  },
-  "recent_events": [
-    {
-      "url": "https://github.com/Jerome-Group/formalith/pull/4",
-      "title": "fix(mac): honor full screen on delayed activation",
-      "repo": "Jerome-Group/formalith",
-      "number": 4,
-      "date": "2026-12-29",
-      "action": "opened"
+      "repo": "openclaw/openclaw",
+      "stars": 397044
     },
     {
-      "url": "https://github.com/Jerome-Group/formalith/pull/3",
-      "title": "fix(manuscript): report unresolved references from the final LaTeX pass",
-      "repo": "Jerome-Group/formalith",
-      "number": 3,
-      "date": "2026-12-29",
-      "action": "opened"
+      "prs": [
+        71474,
+        71484
+      ],
+      "repo": "freeCodeCamp/freeCodeCamp",
+      "stars": 460708
+    },
+    {
+      "prs": [
+        3737
+      ],
+      "repo": "vorssaint/vorssaint-utils",
+      "stars": 40498
     }
   ],
-  "upstream_prs": [
-    {
-      "additions": 2,
-      "deletions": 2,
-      "changed_files": 2,
-      "created_at": "2026-10-31T02:00:02Z",
-      "updated_at": "2026-10-31T11:09:24Z",
-      "merged_at": "2026-10-31T11:09:15Z",
-      "closed_at": "2026-10-31T11:09:15Z",
-      "id": "PR_kwDOAbI7X88AAAABL5grNQ",
-      "repo": "freeCodeCamp/freeCodeCamp",
-      "number": 71474,
-      "title": "fix(curriculum): align callback review definitions",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/71474",
-      "state": "MERGED"
-    },
-    {
-      "additions": 228,
-      "deletions": 60,
-      "changed_files": 2,
-      "created_at": "2026-10-31T11:35:43Z",
-      "updated_at": "2026-11-03T09:21:54Z",
-      "merged_at": "2026-11-03T09:21:45Z",
-      "closed_at": "2026-11-03T09:21:45Z",
-      "id": "PR_kwDOAbI7X88AAAABL9AqzQ",
-      "repo": "freeCodeCamp/freeCodeCamp",
-      "number": 71484,
-      "title": "fix(curriculum): handle weather data edge cases",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/71484",
-      "state": "MERGED"
-    },
-    {
-      "additions": 17,
-      "deletions": 17,
-      "changed_files": 1,
-      "created_at": "2026-10-31T14:59:20Z",
-      "updated_at": "2026-11-18T20:12:34Z",
-      "merged_at": null,
-      "closed_at": "2026-11-18T20:12:17Z",
-      "id": "PR_kwDOAbI7X88AAAABL-fX_w",
-      "repo": "freeCodeCamp/freeCodeCamp",
-      "number": 71496,
-      "title": "fix(curriculum): accept valid enums in digital pet game tests",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/71496",
-      "state": "CLOSED"
-    },
-    {
-      "additions": 215,
-      "deletions": 0,
-      "changed_files": 3,
-      "created_at": "2026-11-05T17:39:06Z",
-      "updated_at": "2026-11-17T01:25:33Z",
-      "merged_at": "2026-11-17T01:25:24Z",
-      "closed_at": "2026-11-17T01:25:24Z",
-      "id": "PR_kwDOS8Fiac8AAAABNIMN0Q",
-      "repo": "HeMiaolin/openclaw",
-      "number": 1,
-      "title": "test(a2a): Gateway control-ui regression coverage for #193102",
-      "url": "https://github.com/HeMiaolin/openclaw/pull/1",
-      "state": "MERGED"
-    },
-    {
-      "additions": 592,
-      "deletions": 200,
-      "changed_files": 7,
-      "created_at": "2026-12-21T20:19:10Z",
-      "updated_at": "2026-12-21T21:21:17Z",
-      "merged_at": null,
-      "closed_at": null,
-      "id": "PR_kwDORw4Jj88AAAABY0Bc-Q",
-      "repo": "Moonfin-Client/Moonfin-Core",
-      "number": 2947,
-      "title": "Open subtitle delay from the player bar and put timing and download first",
-      "url": "https://github.com/Moonfin-Client/Moonfin-Core/pull/2947",
-      "state": "OPEN"
-    },
-    {
-      "additions": 1231,
-      "deletions": 250,
-      "changed_files": 29,
-      "created_at": "2026-12-21T20:21:27Z",
-      "updated_at": "2026-12-22T07:21:04Z",
-      "merged_at": null,
-      "closed_at": null,
-      "id": "PR_kwDORw4Jj88AAAABY0DxQg",
-      "repo": "Moonfin-Client/Moonfin-Core",
-      "number": 2948,
-      "title": "Add an optional default speed for movies and episodes",
-      "url": "https://github.com/Moonfin-Client/Moonfin-Core/pull/2948",
-      "state": "OPEN"
-    },
-    {
-      "additions": 408,
-      "deletions": 23,
-      "changed_files": 13,
-      "created_at": "2026-08-26T18:02:36Z",
-      "updated_at": "2026-08-29T14:13:05Z",
-      "merged_at": "2026-08-28T20:49:11Z",
-      "closed_at": "2026-08-28T20:49:11Z",
-      "id": "PR_kwDOQb6kR88AAAABBHIU1Q",
-      "repo": "openclaw/openclaw",
-      "number": 130275,
-      "title": "fix(failover): oversized Groq requests stall the session with unusable rate-limit advice",
-      "url": "https://github.com/openclaw/openclaw/pull/130275",
-      "state": "MERGED"
-    },
-    {
-      "additions": 188,
-      "deletions": 4,
-      "changed_files": 2,
-      "created_at": "2026-10-31T15:19:11Z",
-      "updated_at": "2026-10-31T22:32:46Z",
-      "merged_at": null,
-      "closed_at": "2026-10-31T22:32:46Z",
-      "id": "PR_kwDOQb6kR88AAAABL-pmbg",
-      "repo": "openclaw/openclaw",
-      "number": 189499,
-      "title": "fix: macOS gateway discovery truncates names and TXT values that contain spaces",
-      "url": "https://github.com/openclaw/openclaw/pull/189499",
-      "state": "CLOSED"
-    },
-    {
-      "additions": 72,
-      "deletions": 51,
-      "changed_files": 5,
-      "created_at": "2026-10-31T21:42:18Z",
-      "updated_at": "2026-10-31T23:38:19Z",
-      "merged_at": "2026-10-31T23:38:15Z",
-      "closed_at": "2026-10-31T23:38:15Z",
-      "id": "PR_kwDOQb6kR88AAAABMBcVNw",
-      "repo": "openclaw/openclaw",
-      "number": 189784,
-      "title": "fix(oc-path): follow YAML aliases in path resolve, find and set",
-      "url": "https://github.com/openclaw/openclaw/pull/189784",
-      "state": "MERGED"
-    },
-    {
-      "additions": 87,
-      "deletions": 33,
-      "changed_files": 10,
-      "created_at": "2026-10-31T23:15:30Z",
-      "updated_at": "2026-11-01T00:42:48Z",
-      "merged_at": "2026-11-01T00:42:44Z",
-      "closed_at": "2026-11-01T00:42:44Z",
-      "id": "PR_kwDOQb6kR88AAAABMCETaQ",
-      "repo": "openclaw/openclaw",
-      "number": 189855,
-      "title": "fix(oc-path): use last duplicate JSON key to match runtime parsing",
-      "url": "https://github.com/openclaw/openclaw/pull/189855",
-      "state": "MERGED"
-    },
-    {
-      "additions": 112,
-      "deletions": 3,
-      "changed_files": 4,
-      "created_at": "2026-10-31T23:59:35Z",
-      "updated_at": "2026-11-06T01:14:20Z",
-      "merged_at": null,
-      "closed_at": "2026-11-06T01:14:20Z",
-      "id": "PR_kwDOQb6kR88AAAABMCUwkg",
-      "repo": "openclaw/openclaw",
-      "number": 189880,
-      "title": "fix(sandbox): resolve bundled channel in sandbox explain (companion to #189343)",
-      "url": "https://github.com/openclaw/openclaw/pull/189880",
-      "state": "CLOSED"
-    },
-    {
-      "additions": 182,
-      "deletions": 2,
-      "changed_files": 3,
-      "created_at": "2026-10-31T23:59:40Z",
-      "updated_at": "2026-11-02T21:25:25Z",
-      "merged_at": null,
-      "closed_at": null,
-      "id": "PR_kwDOQb6kR88AAAABMCUyTA",
-      "repo": "openclaw/openclaw",
-      "number": 189881,
-      "title": "doctor: warn on undeliverable cron alerts (companion to #188946, proof)",
-      "url": "https://github.com/openclaw/openclaw/pull/189881",
-      "state": "OPEN"
-    },
-    {
-      "additions": 22,
-      "deletions": 4,
-      "changed_files": 4,
-      "created_at": "2026-11-01T02:06:09Z",
-      "updated_at": "2026-11-01T02:54:43Z",
-      "merged_at": "2026-11-01T02:54:39Z",
-      "closed_at": "2026-11-01T02:54:39Z",
-      "id": "PR_kwDOQb6kR88AAAABMDG1Sw",
-      "repo": "openclaw/openclaw",
-      "number": 189960,
-      "title": "fix(oc-path): descend into JSONL line values when ** spans the line slot",
-      "url": "https://github.com/openclaw/openclaw/pull/189960",
-      "state": "MERGED"
-    },
-    {
-      "additions": 162,
-      "deletions": 151,
-      "changed_files": 62,
-      "created_at": "2026-11-01T02:48:40Z",
-      "updated_at": "2026-11-02T02:37:04Z",
-      "merged_at": "2026-11-02T02:37:00Z",
-      "closed_at": "2026-11-02T02:37:00Z",
-      "id": "PR_kwDOQb6kR88AAAABMDW_uQ",
-      "repo": "openclaw/openclaw",
-      "number": 189993,
-      "title": "fix(cli): show the reason for invalid numeric flag values",
-      "url": "https://github.com/openclaw/openclaw/pull/189993",
-      "state": "MERGED"
-    },
-    {
-      "additions": 169,
-      "deletions": 25,
-      "changed_files": 14,
-      "created_at": "2026-11-01T11:00:18Z",
-      "updated_at": "2026-11-08T20:50:24Z",
-      "merged_at": "2026-11-08T20:50:18Z",
-      "closed_at": "2026-11-08T20:50:18Z",
-      "id": "PR_kwDOQb6kR88AAAABMGISjg",
-      "repo": "openclaw/openclaw",
-      "number": 190257,
-      "title": "fix(cli): stop status/channels list/doctor emitting Matrix SDK deprecation warnings",
-      "url": "https://github.com/openclaw/openclaw/pull/190257",
-      "state": "MERGED"
-    },
-    {
-      "additions": 344,
-      "deletions": 1,
-      "changed_files": 5,
-      "created_at": "2026-11-01T11:16:18Z",
-      "updated_at": "2026-11-05T13:20:18Z",
-      "merged_at": null,
-      "closed_at": null,
-      "id": "PR_kwDOQb6kR88AAAABMGPyeA",
-      "repo": "openclaw/openclaw",
-      "number": 190269,
-      "title": "fix(config): warn when an empty tool allow list is the whole policy",
-      "url": "https://github.com/openclaw/openclaw/pull/190269",
-      "state": "OPEN"
-    },
-    {
-      "additions": 270,
-      "deletions": 23,
-      "changed_files": 4,
-      "created_at": "2026-11-01T11:28:25Z",
-      "updated_at": "2026-11-08T20:48:27Z",
-      "merged_at": "2026-11-08T20:48:22Z",
-      "closed_at": "2026-11-08T20:48:22Z",
-      "id": "PR_kwDOQb6kR88AAAABMGUxQw",
-      "repo": "openclaw/openclaw",
-      "number": 190282,
-      "title": "fix(infra): name the lock path in gateway lock errors (companion to #159614)",
-      "url": "https://github.com/openclaw/openclaw/pull/190282",
-      "state": "MERGED"
-    },
-    {
-      "additions": 68,
-      "deletions": 18,
-      "changed_files": 4,
-      "created_at": "2026-11-01T12:03:40Z",
-      "updated_at": "2026-11-08T20:37:37Z",
-      "merged_at": "2026-11-08T20:37:30Z",
-      "closed_at": "2026-11-08T20:37:30Z",
-      "id": "PR_kwDOQb6kR88AAAABMGjFvA",
-      "repo": "openclaw/openclaw",
-      "number": 190299,
-      "title": "fix(cli): explain unknown ids in devices reject and remove",
-      "url": "https://github.com/openclaw/openclaw/pull/190299",
-      "state": "MERGED"
-    },
-    {
-      "additions": 257,
-      "deletions": 5,
-      "changed_files": 4,
-      "created_at": "2026-11-02T02:23:51Z",
-      "updated_at": "2026-11-03T16:09:16Z",
-      "merged_at": null,
-      "closed_at": null,
-      "id": "PR_kwDOQb6kR88AAAABMNE1YQ",
-      "repo": "openclaw/openclaw",
-      "number": 190799,
-      "title": "fix(msteams): broadcast entries split group chat sessions and ignore the documented key form",
-      "url": "https://github.com/openclaw/openclaw/pull/190799",
-      "state": "OPEN"
-    },
-    {
-      "additions": 38,
-      "deletions": 25,
-      "changed_files": 3,
-      "created_at": "2026-11-03T02:18:44Z",
-      "updated_at": "2026-11-03T03:31:44Z",
-      "merged_at": "2026-11-03T03:31:41Z",
-      "closed_at": "2026-11-03T03:31:41Z",
-      "id": "PR_kwDOQb6kR88AAAABMdFzcw",
-      "repo": "openclaw/openclaw",
-      "number": 191609,
-      "title": "fix(models): Gateway model picker keeps retired Qwen Token Plan models after discovery succeeds",
-      "url": "https://github.com/openclaw/openclaw/pull/191609",
-      "state": "MERGED"
-    },
-    {
-      "additions": 288,
-      "deletions": 3,
-      "changed_files": 3,
-      "created_at": "2026-11-04T01:45:52Z",
-      "updated_at": "2026-11-04T10:37:55Z",
-      "merged_at": null,
-      "closed_at": "2026-11-04T10:26:36Z",
-      "id": "PR_kwDOQb6kR88AAAABMs9XLA",
-      "repo": "openclaw/openclaw",
-      "number": 192458,
-      "title": "fix(agents): transcode provider-unsupported images within limits",
-      "url": "https://github.com/openclaw/openclaw/pull/192458",
-      "state": "CLOSED"
-    },
-    {
-      "additions": 40,
-      "deletions": 13,
-      "changed_files": 3,
-      "created_at": "2026-11-04T02:23:49Z",
-      "updated_at": "2026-11-04T17:50:17Z",
-      "merged_at": "2026-11-04T17:49:59Z",
-      "closed_at": "2026-11-04T17:49:59Z",
-      "id": "PR_kwDOQb6kR88AAAABMtSKVg",
-      "repo": "openclaw/openclaw",
-      "number": 192478,
-      "title": "fix(cli): gateway restart flag conflicts print only \"The CLI command failed.\"",
-      "url": "https://github.com/openclaw/openclaw/pull/192478",
-      "state": "MERGED"
-    },
-    {
-      "additions": 135,
-      "deletions": 78,
-      "changed_files": 4,
-      "created_at": "2026-11-04T11:27:45Z",
-      "updated_at": "2026-11-07T12:52:15Z",
-      "merged_at": "2026-11-07T12:52:12Z",
-      "closed_at": "2026-11-07T12:52:12Z",
-      "id": "PR_kwDOQb6kR88AAAABMyrXmQ",
-      "repo": "openclaw/openclaw",
-      "number": 192745,
-      "title": "fix(gateway): validate run flags before the startup config guard",
-      "url": "https://github.com/openclaw/openclaw/pull/192745",
-      "state": "MERGED"
-    },
-    {
-      "additions": 310,
-      "deletions": 14,
-      "changed_files": 11,
-      "created_at": "2026-11-05T01:57:39Z",
-      "updated_at": "2026-11-06T18:42:46Z",
-      "merged_at": null,
-      "closed_at": null,
-      "id": "PR_kwDOQb6kR88AAAABM9fojQ",
-      "repo": "openclaw/openclaw",
-      "number": 193128,
-      "title": "fix(a2a): return JSON 404 for unsupported /a2a/v1 paths",
-      "url": "https://github.com/openclaw/openclaw/pull/193128",
-      "state": "OPEN"
-    },
-    {
-      "additions": 357,
-      "deletions": 22,
-      "changed_files": 8,
-      "created_at": "2026-11-07T03:43:12Z",
-      "updated_at": "2026-12-11T19:28:56Z",
-      "merged_at": null,
-      "closed_at": null,
-      "id": "PR_kwDOQb6kR88AAAABNdS1pw",
-      "repo": "openclaw/openclaw",
-      "number": 194440,
-      "title": "test: cover stale quarantine hashing and Doctor cleanup",
-      "url": "https://github.com/openclaw/openclaw/pull/194440",
-      "state": "OPEN"
-    },
-    {
-      "additions": 45,
-      "deletions": 27,
-      "changed_files": 4,
-      "created_at": "2026-11-10T14:38:38Z",
-      "updated_at": "2026-11-10T16:44:55Z",
-      "merged_at": "2026-11-10T16:44:50Z",
-      "closed_at": "2026-11-10T16:44:50Z",
-      "id": "PR_kwDOQb6kR88AAAABOIRpKw",
-      "repo": "openclaw/openclaw",
-      "number": 196709,
-      "title": "fix(mcp): mcp serve reports invalid flags as a Gateway startup failure",
-      "url": "https://github.com/openclaw/openclaw/pull/196709",
-      "state": "MERGED"
-    },
-    {
-      "additions": 101,
-      "deletions": 6,
-      "changed_files": 4,
-      "created_at": "2026-11-10T15:08:02Z",
-      "updated_at": "2026-11-11T06:01:46Z",
-      "merged_at": null,
-      "closed_at": null,
-      "id": "PR_kwDOQb6kR88AAAABOIueHA",
-      "repo": "openclaw/openclaw",
-      "number": 196719,
-      "title": "fix(state): CLI reads fail while another CLI holds a schema lease",
-      "url": "https://github.com/openclaw/openclaw/pull/196719",
-      "state": "OPEN"
-    },
-    {
-      "additions": 46,
-      "deletions": 2,
-      "changed_files": 2,
-      "created_at": "2026-10-31T15:08:45Z",
-      "updated_at": "2026-11-29T08:36:47Z",
-      "merged_at": null,
-      "closed_at": null,
-      "id": "PR_kwDOS4xLO88AAAABL-j8vw",
-      "repo": "vorssaint/vorssaint-utils",
-      "number": 3734,
-      "title": "fix(agents): match today's hour bars to the local day",
-      "url": "https://github.com/vorssaint/vorssaint-utils/pull/3734",
-      "state": "OPEN"
-    },
-    {
-      "additions": 73,
-      "deletions": 27,
-      "changed_files": 2,
-      "created_at": "2026-10-31T15:20:35Z",
-      "updated_at": "2026-11-04T19:34:36Z",
-      "merged_at": "2026-11-04T19:34:36Z",
-      "closed_at": "2026-11-04T19:34:36Z",
-      "id": "PR_kwDOS4xLO88AAAABL-qNfw",
-      "repo": "vorssaint/vorssaint-utils",
-      "number": 3737,
-      "title": "fix(mouse): focus without raising again when the no-raise path fails",
-      "url": "https://github.com/vorssaint/vorssaint-utils/pull/3737",
-      "state": "MERGED"
-    }
-  ]
+  "version": 2
 }

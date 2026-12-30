@@ -29,41 +29,83 @@ class Anchors(HTMLParser):
         self.captions = []
         self.sources = []
         self.width = 0
-        self.inside = False
-        self.rows = 1
+        self.inside = None
+        self.fold = "before"
+        self.rows = 0
+        self.pairs = []
+        self.row = []
+
+    def finish_row(self):
+        if self.width != 100:
+            raise ValueError("Unfilled row")
+        if self.fold == "before" and len(self.row) == 2:
+            self.pairs.append(self.row)
+        self.rows += 1
+        self.width = 0
+        self.row = []
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        if tag == "a":
-            if self.inside:
+        if tag == "details":
+            if self.fold != "before" or "open" in a:
+                raise ValueError("Contribution list must start collapsed")
+            self.fold = "heading"
+        if tag in ("a", "summary"):
+            if self.inside or (tag == "summary") != (self.fold == "heading"):
                 raise ValueError("Nested link")
-            self.inside = True
-            self.hrefs.append(a["href"])
+            self.inside = tag
+            self.image = False
+            if tag == "a":
+                self.hrefs.append(a["href"])
         if tag == "source":
             self.sources.append((a["media"], a["srcset"]))
         if tag == "img":
-            if not self.inside or not a["alt"].strip() or a["align"] != "top":
+            if (
+                not self.inside
+                or self.image
+                or not a["alt"].strip()
+                or a["align"] != "top"
+            ):
                 raise ValueError("Missing link or caption")
-            self.width += int(a["width"].removesuffix("%"))
+            self.image = True
+            width = int(a["width"].removesuffix("%"))
+            self.width += width
+            self.row.append((a["src"].rsplit("/", 1)[1].rsplit("-", 1)[0], width))
+            if ("/ocean-" in a["src"]) != (self.inside == "summary"):
+                raise ValueError("Missing contribution control")
+            if ("/index-" in a["src"]) != (self.fold == "list"):
+                raise ValueError("Contributions outside disclosure")
             self.captions.append(a["src"])
         if tag == "br":
-            if self.width != 100:
-                raise ValueError("Unfilled row")
-            self.rows += 1
-            self.width = 0
+            self.finish_row()
 
     def handle_endtag(self, tag):
-        if tag == "a":
-            if len(self.hrefs) != len(self.captions):
+        if tag in ("a", "summary"):
+            if self.inside != tag or not self.image:
                 raise ValueError("Image and link counts differ")
-            self.inside = False
+            self.inside = None
+        if tag == "summary":
+            self.finish_row()
+            self.fold = "list"
+        if tag == "details":
+            if self.fold != "list":
+                raise ValueError("Missing contribution control")
+            self.fold = "after"
+        if tag == "p" and self.row:
+            self.finish_row()
 
 
 def inspect(page, mode, groups):
     observed = Anchors()
     observed.feed(page)
-    if observed.inside or observed.width != 100:
+    if observed.inside or observed.width or observed.fold != "after":
         raise ValueError("Incomplete page")
+    if observed.pairs != [
+        [("academic-os", 50), ("formalith", 50)],
+        [("ntulearn", 50), ("alperin", 50)],
+        [("clock", 50), ("languages", 50)],
+    ]:
+        raise ValueError("Missing overview columns")
     for target in [*SOCIALS.values(), *["https://github.com/" + k for k in PROJECTS]]:
         if observed.hrefs.count(target) != 1:
             raise ValueError("Missing project or social link")
@@ -114,11 +156,25 @@ def verify(root):
         if mode == "auto" and layout.page_groups(page) != groups:
             raise ValueError("Generated links failed round trip")
         trace.add(("Assembled", "Readable", "validate"))
-        if result.rows != 12 + (count + 2) // 3:
+        if result.rows != 9 + (count + 2) // 3:
             raise ValueError("Unexpected row count")
         for fault, value in [
             ("Stale anchor", page.replace('/pull/1"', '/pull/0"', 1)),
             ("Unfilled row", page.replace('width="25%"', 'width="20%"', 1)),
+            (
+                "Contribution list must start collapsed",
+                page.replace("<details>", "<details open>"),
+            ),
+            (
+                "Nested link",
+                page.replace("<summary>", '<summary><a href="https://github.com/">'),
+            ),
+            (
+                "Missing overview columns",
+                page.replace('width="50%"', 'width="49%"', 1).replace(
+                    'width="50%"', 'width="51%"', 1
+                ),
+            ),
             (
                 "Missing link or caption",
                 page.replace('alt="Automatic theme"', 'alt=""', 1),
@@ -155,7 +211,7 @@ def verify(root):
         json.dumps(
             dict(
                 pages=tests,
-                mutations=tests * 3 + 1,
+                mutations=tests * 6 + 1,
                 transitions=sorted(trace),
                 unreplayed=[],
             )

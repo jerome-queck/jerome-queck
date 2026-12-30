@@ -32,9 +32,10 @@ SELECTION = Path(__file__).with_name("links.json")
 
 class Link(NamedTuple):
     name: str
-    url: str
+    url: str | None
     alt: str
     width: int = 100
+    full_plate: bool = False
 
 
 def check_groups(groups):
@@ -113,37 +114,44 @@ def rows(groups, mode):
             "Jerome Queck · Jerome Group. Mathematics & software. Updated in UTC and SGT. Open the dated record.",
         )
     ]
+    projects = []
     for slug, (repo, (name, why)) in zip(
         ("academic-os", "formalith", "ntulearn", "alperin"),
         PROJECTS.items(),
         strict=True,
     ):
-        yield [
+        projects.append(
             Link(
                 slug,
                 "https://github.com/" + repo,
                 f"{name}. {why} View project, merged PRs and stars.",
+                50,
+                full_plate=True,
             )
-        ]
+        )
+    yield projects[:2]
+    yield projects[2:]
     yield [
         Link(
             "clock",
             TEXT + "#pull-requests",
             "All merged pull requests across both owners, public and private, excluding forks. Six-month UTC merge clock including this month. Open exact counts.",
-        )
-    ]
-    yield [
+            50,
+            full_plate=True,
+        ),
         Link(
             "languages",
             TEXT + "#languages",
             "Code lines by language across the same repositories. Open the complete table.",
-        )
+            50,
+            full_plate=True,
+        ),
     ]
     yield [
         Link(
             "ocean",
-            PUBLISHED + "auto.md",
-            "Open-source contributions. Open the full current index of merged pull requests.",
+            None,
+            f"Open-source contributions · {sum(len(group['prs']) for group in groups):,} merged. Show or hide repositories, stars and pull requests.",
         )
     ]
     for group in groups:
@@ -192,16 +200,40 @@ def tile(link, mode):
     )
     if mode == "auto":
         img = f'<picture><source media="(prefers-color-scheme: dark)" srcset="{url("night")}"><source media="(prefers-color-scheme: light)" srcset="{url("day")}">{img}</picture>'
+    elif link.url is None:
+        img = f"<picture>{img}</picture>"
+    if link.url is None:
+        return f"<summary>{img}</summary>"
     return f'<a href="{escape(link.url)}">{img}</a>'
 
 
 def page(groups, mode="auto"):
-    parts = []
+    header, contributions, footer = [], [], []
+    parts = header
     for row in rows(groups, mode):
         if sum(link.width for link in row) != 100:
             raise ValueError("Each row must fill the profile")
+        if row[0].name == "ocean":
+            summary = tile(row[0], mode)
+            parts = contributions
+            continue
+        if row[0].name == "social-0":
+            parts = footer
         parts.append("".join(tile(link, mode) for link in row))
-    return '<p align="center">\n' + "<br>\n".join(parts) + "\n</p>\n"
+
+    def block(items):
+        return '<p align="center">\n' + "<br>\n".join(items) + "\n</p>\n"
+
+    detail = block(contributions or ["No merged contributions yet."])
+    return (
+        block(header)
+        + "<details>\n"
+        + summary
+        + "\n"
+        + detail
+        + "</details>\n"
+        + block(footer)
+    )
 
 
 def page_groups(text):
@@ -227,7 +259,7 @@ def articles(data):
 def assets(data):
     groups = current(data)
     return {
-        f"{link.name}-{theme}.svg": link.width
+        f"{link.name}-{theme}.svg": 100 if link.full_plate else link.width
         for mode in MODES
         for row in rows(groups, mode)
         for link in row

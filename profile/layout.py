@@ -1,10 +1,10 @@
 """Generate GitHub-native links for one continuous image in three viewing modes."""
 
 import hashlib
-from html import escape
 import json
-from pathlib import Path
 import re
+from html import escape
+from pathlib import Path
 from typing import NamedTuple
 
 from records import (
@@ -15,9 +15,9 @@ from records import (
     exact,
     order,
     owner,
+    timestamp,
     validate,
     window,
-    timestamp,
 )
 
 REPO = "https://github.com/Jerome-Group/.github"
@@ -94,6 +94,19 @@ def shelf(repo):
     return "index-" + hashlib.sha256(repo.casefold().encode()).hexdigest()[:16]
 
 
+def pull_links(slug, url, repo, numbers, span):
+    size = len(numbers)
+    return [
+        Link(
+            f"{slug}-{number}",
+            f"{url}/pull/{number}",
+            f"{repo} #{number}",
+            round((index + 1) * span / size) - round(index * span / size),
+        )
+        for index, number in enumerate(numbers)
+    ]
+
+
 def rows(groups, mode):
     check_groups(groups)
     active = MODES.index(mode)
@@ -151,42 +164,41 @@ def rows(groups, mode):
         Link(
             "ocean",
             None,
-            f"Open-source contributions · {sum(len(group['prs']) for group in groups):,} merged. Show or hide repositories, stars and pull requests.",
+            f"Open-source contributions · {sum(len(group['prs']) for group in groups):,} merged.",
         )
     ]
     for group in groups:
         repo = group["repo"]
         slug = shelf(repo)
         url = "https://github.com/" + repo
+        numbers = group["prs"]
         yield [
             Link(
                 slug,
                 url,
                 f"{repo} · Merged contributions and stars. View project.",
-            )
+                49,
+            ),
+            *pull_links(slug, url, repo, numbers[:3], 51),
         ]
-        numbers = group["prs"]
-        for start in range(0, len(numbers), 3):
-            chunk = numbers[start : start + 3]
-            widths = {1: (100,), 2: (50, 50), 3: (37, 26, 37)}[len(chunk)]
-            yield [
-                Link(f"{slug}-{n}", f"{url}/pull/{n}", f"{repo} #{n}", width)
-                for width, n in zip(widths, chunk, strict=True)
-            ]
+        for start in range(3, len(numbers), 6):
+            yield pull_links(slug, url, repo, numbers[start : start + 6], 100)
     yield [
-        Link(f"social-{i}", value, key, 25)
-        for i, (key, value) in enumerate(SOCIALS.items())
-    ]
-    yield [
-        Link(f"policy-{i}", REPO + "/blob/main/" + name, label, w)
-        for i, (name, label, w) in enumerate(
-            zip(
-                POLICIES,
-                ("Contributing", "Code of conduct", "Security"),
-                (34, 38, 28),
-                strict=True,
+        *(
+            Link(f"social-{i}", value, key, 11)
+            for i, (key, value) in enumerate(SOCIALS.items())
+        ),
+        *(
+            Link(f"policy-{i}", REPO + "/blob/main/" + name, label, w)
+            for i, (name, label, w) in enumerate(
+                zip(
+                    POLICIES,
+                    ("Contributing", "Code of conduct", "Security"),
+                    (19, 22, 15),
+                    strict=True,
+                )
             )
-        )
+        ),
     ]
 
 
@@ -203,37 +215,17 @@ def tile(link, mode):
     elif link.url is None:
         img = f"<picture>{img}</picture>"
     if link.url is None:
-        return f"<summary>{img}</summary>"
+        return img
     return f'<a href="{escape(link.url)}">{img}</a>'
 
 
 def page(groups, mode="auto"):
-    header, contributions, footer = [], [], []
-    parts = header
+    parts = []
     for row in rows(groups, mode):
         if sum(link.width for link in row) != 100:
             raise ValueError("Each row must fill the profile")
-        if row[0].name == "ocean":
-            summary = tile(row[0], mode)
-            parts = contributions
-            continue
-        if row[0].name == "social-0":
-            parts = footer
         parts.append("".join(tile(link, mode) for link in row))
-
-    def block(items):
-        return '<p align="center">\n' + "<br>\n".join(items) + "\n</p>\n"
-
-    detail = block(contributions or ["No merged contributions yet."])
-    return (
-        block(header)
-        + "<details>\n"
-        + summary
-        + "\n"
-        + detail
-        + "</details>\n"
-        + block(footer)
-    )
+    return '<p align="center">\n' + "<br>\n".join(parts) + "\n</p>\n"
 
 
 def page_groups(text):
